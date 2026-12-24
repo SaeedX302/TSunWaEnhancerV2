@@ -28,11 +28,12 @@ public final class TestRestartTargetPolicy {
         Set<String> scope = new LinkedHashSet<>(Arrays.asList(args));
         // The module's own package appears in xposed_scope and must be excluded.
         reject("com.waenhancer", scope);
+        reject("com.tsunstudio.tsunenhancer", scope);
         reject("com.waenhancer.internal", scope);
         check(RestartTargetPolicy.isSupportedTarget("com.whatsapp", null), "official fallback");
         check(RestartTargetPolicy.isSupportedTarget("com.whatsapp.w4b", null), "business fallback");
         for (String packageName : scope) {
-            if (packageName.equals("com.waenhancer")) continue;
+            if (packageName.equals("com.waenhancer") || packageName.equals("com.tsunstudio.tsunenhancer")) continue;
             check(RestartTargetPolicy.isSupportedTarget(packageName, scope), "declared clone: " + packageName);
             check(RestartTargetPolicy.forceStopCommand(packageName, scope, 10).equals(
                     "am force-stop --user 10 '" + packageName + "'"), "force-stop shell quoting");

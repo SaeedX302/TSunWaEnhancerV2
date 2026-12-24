@@ -78,7 +78,7 @@ class WaexApp : Application() {
         lateinit var instance: WaexApp
             private set
 
-        private val PREFERENCES_URI: Uri = Uri.parse("content://com.waenhancer.hookprovider/preferences")
+        private val PREFERENCES_URI: Uri = Uri.parse("content://com.tsunstudio.tsunenhancer.hookprovider/preferences")
         private const val PREFERENCES_CHANGED_ACTION = "com.waenhancer.action.PREFERENCES_CHANGED"
     }
 }

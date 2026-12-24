@@ -35,7 +35,7 @@ import java.util.concurrent.atomic.AtomicInteger;
  */
 public final class PreferenceBridgeClient implements SharedPreferences {
 
-    public static final String AUTHORITY = "com.waenhancer.hookprovider";
+    public static final String AUTHORITY = "com.tsunstudio.tsunenhancer.hookprovider";
     public static final Uri PREFS_URI = Uri.parse("content://" + AUTHORITY + "/preferences");
     private static final Object REMOVED = new Object();
 

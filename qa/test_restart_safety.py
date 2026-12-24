@@ -218,7 +218,7 @@ hook = (ROOT/'app/src/main/java/com/waenhancer/xposed/MainHook.java').read_text(
 manifest = (ROOT/'app/src/main/AndroidManifest.xml').read_text()
 checks = {
     'signature protection in manifest': 'android:protectionLevel="signature"' in manifest,
-    'module owns restart permission': 'android:name="com.waenhancer.permission.RESTART_TARGET"' in manifest,
+    'module owns restart permission': 'android:name="com.tsunstudio.tsunenhancer.permission.RESTART_TARGET"' in manifest,
     'receiver permission in hook': 'appContext.registerReceiver(receiver, filter, RESTART_PERMISSION' in hook,
     'exact target check in hook': 'packageName.equals(pkg)' in hook,
     'package-scoped sender': 'restart.setPackage(packageName)' in app,

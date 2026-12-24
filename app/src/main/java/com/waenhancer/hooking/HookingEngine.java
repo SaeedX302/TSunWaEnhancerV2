@@ -28,7 +28,8 @@ public final class HookingEngine {
 
     @NonNull
     public static Installation effectiveInstallation(@Nullable FeaturePolicy policy, @NonNull String mode) {
-        if (HookingModePolicy.LIGHTWEIGHT.equals(mode)) return Installation.LAZY_HOME;
+        // Every mode installs at startup. Deferred installers miss features when WhatsApp
+        // opens straight into a chat, and this edition does not ship the private lazy map.
         return Installation.STARTUP;
     }
 

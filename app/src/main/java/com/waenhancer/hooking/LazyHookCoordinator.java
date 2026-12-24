@@ -14,11 +14,13 @@ public final class LazyHookCoordinator {
 
     private final Map<Screen, List<Runnable>> installers = new EnumMap<>(Screen.class);
     private final Map<Screen, List<Consumer<Activity>>> disposers = new EnumMap<>(Screen.class);
+    private final Map<Screen, Boolean> installed = new EnumMap<>(Screen.class);
 
     public LazyHookCoordinator() {
         for (Screen screen : Screen.values()) {
             installers.put(screen, new ArrayList<>());
             disposers.put(screen, new ArrayList<>());
+            installed.put(screen, false);
         }
     }
 
@@ -34,13 +36,13 @@ public final class LazyHookCoordinator {
 
     public void onActivityResumed(@NonNull Activity activity) {
         Screen screen = screenOf(activity);
+        if (Boolean.TRUE.equals(installed.get(screen))) return;
         List<Runnable> pending = installers.get(screen);
         if (pending == null || pending.isEmpty()) return;
-        List<Runnable> copy = new ArrayList<>(pending);
-        pending.clear();
-        for (Runnable runnable : copy) {
+        for (Runnable runnable : new ArrayList<>(pending)) {
             try { runnable.run(); } catch (Throwable ignored) {}
         }
+        installed.put(screen, true);
     }
 
     public void onActivityDestroyed(@NonNull Activity activity) {
@@ -50,6 +52,7 @@ public final class LazyHookCoordinator {
         for (Consumer<Activity> disposer : list) {
             try { disposer.accept(activity); } catch (Throwable ignored) {}
         }
+        installed.put(screen, false);
     }
 
     private static Screen screenOf(@NonNull Activity activity) {

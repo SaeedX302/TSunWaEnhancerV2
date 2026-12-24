@@ -41,7 +41,7 @@ import com.waenhancer.xposed.utils.HookErrors;
  */
 public class HookProvider extends ContentProvider {
 
-    public static final String AUTHORITY = "com.waenhancer.hookprovider";
+    public static final String AUTHORITY = "com.tsunstudio.tsunenhancer.hookprovider";
     public static final String KEY_VALUES = "values";
     public static final String KEY_SETS = "sets";
     @Override

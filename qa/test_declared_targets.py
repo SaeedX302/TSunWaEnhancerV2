@@ -20,7 +20,7 @@ def body(text, marker):
 def main():
     for tool in ('javac', 'java', 'kotlinc'):
         if not shutil.which(tool): raise SystemExit('Required tool missing: ' + tool)
-    scope = [x.text for x in ET.parse(ROOT/'app/src/main/res/values/arrays.xml').find("string-array[@name='xposed_scope']") if x.tag == 'item' and x.text != 'com.waenhancer']
+    scope = [x.text for x in ET.parse(ROOT/'app/src/main/res/values/arrays.xml').find("string-array[@name='xposed_scope']") if x.tag == 'item' and x.text not in ('com.waenhancer', 'com.tsunstudio.tsunenhancer')]
     assert len(scope) == len(set(scope)), 'Duplicate declared scope'
     detector = (SRC/'utils/WhatsAppPackageDetector.kt').read_text()
     first = detector.index('    /** Declared targets')

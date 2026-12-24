@@ -632,17 +632,6 @@ fun MainContainerScreen() {
                         )
 
                         NavigationDrawerItem(
-                            label = { Text(text = stringResource(R.string.title_bootloader_spoofer), style = typography.bodyMd) },
-                            icon = { Icon(WaexIcons.Security, contentDescription = null, tint = colors.primary, modifier = Modifier.size(20.dp)) },
-                            selected = currentScreen == Screen.BootloaderSpoofer,
-                            onClick = {
-                                coroutineScope.launch { drawerState.close() }
-                                navController.navigateTo(Screen.BootloaderSpoofer)
-                            },
-                            modifier = Modifier.padding(NavigationDrawerItemDefaults.ItemPadding)
-                        )
-
-                        NavigationDrawerItem(
                             label = { Text(text = stringResource(R.string.report_issue_title), style = typography.bodyMd) },
                             icon = { Icon(Icons.Rounded.BugReport, contentDescription = null, tint = colors.primary, modifier = Modifier.size(20.dp)) },
                             selected = false,

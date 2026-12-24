@@ -28,7 +28,7 @@ final class ReceiptToastText {
             }
             int resource = kind == ReceiptObservationPolicy.Kind.STATUS
                     ? R.string.receipt_observed_status : R.string.receipt_observed_message;
-            String expected = "com.waenhancer:string/" + (kind == ReceiptObservationPolicy.Kind.STATUS
+            String expected = "com.tsunstudio.tsunenhancer:string/" + (kind == ReceiptObservationPolicy.Kind.STATUS
                     ? "receipt_observed_status" : "receipt_observed_message");
             boolean moduleContext = "com.tsunstudio.tsunenhancer".equals(localized.getPackageName());
             String actual = localized.getResources().getResourceName(resource);
