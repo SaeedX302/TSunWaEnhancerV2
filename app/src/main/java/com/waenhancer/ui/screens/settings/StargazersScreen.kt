@@ -482,7 +482,7 @@ fun StargazersScreen() {
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Text(
-                            text = UiText.get(R.string.waex_ui_be_the_first_supporter_featured_here_b, "Be the first supporter featured here by starring WaEnhancerX on GitHub."),
+                            text = UiText.get(R.string.waex_ui_be_the_first_supporter_featured_here_b, "Be the first supporter featured here by starring TSun Enhancer on GitHub."),
                             style = typography.bodyLg,
                             color = colors.onSurfaceVariant,
                             textAlign = TextAlign.Center
@@ -963,6 +963,10 @@ private fun loadStargazers(context: Context, forceRefresh: Boolean = false): Res
             .header("Cache-Control", "no-cache, no-store")
             .build()
         val json = OkHttpClient().newCall(request).execute().use { response ->
+            // GitHub now requires auth for this endpoint. Do not ship a token in the APK.
+            if (response.code == 401 || response.code == 403) {
+                return@runCatching StargazersSnapshot(emptyList(), "", 0)
+            }
             if (!response.isSuccessful) error("Stargazer data returned ${response.code}")
             response.body?.string().orEmpty().also { parseStargazers(it) }
         }

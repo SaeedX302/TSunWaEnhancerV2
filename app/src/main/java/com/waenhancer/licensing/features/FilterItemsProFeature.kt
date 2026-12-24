@@ -13,12 +13,13 @@ object FilterItemsProFeature {
         scale: Float,
         prefs: SharedPreferences
     ) {
-        val alpha = (opacity.coerceIn(0, 100)) / 100f
-        target.alpha = alpha
-        if (scale > 0f) {
-            target.scaleX = scale
-            target.scaleY = scale
+        when (behavior) {
+            "color" -> if (color != 0) target.setBackgroundColor(color)
+            "opacity" -> target.alpha = (opacity.coerceIn(0, 100)) / 100f
+            "resize" -> if (scale > 0f) {
+                target.scaleX = scale
+                target.scaleY = scale
+            }
         }
-        if (color != 0) target.setBackgroundColor(color)
     }
 }
