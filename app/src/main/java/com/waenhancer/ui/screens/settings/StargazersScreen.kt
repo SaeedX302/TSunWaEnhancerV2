@@ -114,8 +114,8 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import java.text.DateFormat
 
-private const val PROJECT_URL = "https://github.com/WaEnhancerX/WaEnhancerX"
-private const val STARGAZERS_DATA_URL = "https://waex.mubashar.dev/api/stargazers"
+private const val PROJECT_URL = "https://github.com/SaeedX302/TSunWaEnhancerV2"
+private const val STARGAZERS_DATA_URL = "https://api.github.com/repos/SaeedX302/TSunWaEnhancerV2/stargazers?per_page=100"
 private const val GITHUB_PROFILE_API_URL = "https://waex.mubashar.dev/api/v1/github/users"
 
 private data class GitHubStargazer(
@@ -911,12 +911,12 @@ private fun SupportersConfettiOverlay(progress: Float) {
     }
     val palette = remember {
         listOf(
-            Color(0xFFFFC107),
-            Color(0xFFFF5C8A),
-            Color(0xFF7C4DFF),
-            Color(0xFF00BCD4),
-            Color(0xFF4CAF50),
-            Color(0xFFFF7043)
+            Color(0xFF111111),
+            Color(0xFFF4F4F4),
+            Color(0xFF3A3A3A),
+            Color(0xFFD8D8D8),
+            Color(0xFF000000),
+            Color(0xFF8A8A8A)
         )
     }
 
@@ -959,7 +959,7 @@ private fun loadStargazers(context: Context, forceRefresh: Boolean = false): Res
     try {
         val request = Request.Builder()
             .url(STARGAZERS_DATA_URL)
-            .header("User-Agent", "WaEnhancerX-App")
+            .header("User-Agent", "TSunEnhancer").header("Accept", "application/vnd.github.star+json")
             .header("Cache-Control", "no-cache, no-store")
             .build()
         val json = OkHttpClient().newCall(request).execute().use { response ->
@@ -980,8 +980,7 @@ private fun loadStargazers(context: Context, forceRefresh: Boolean = false): Res
     }
 }
 
-private fun StargazersSnapshot.hasStarredAt(): Boolean =
-    stargazers.isNotEmpty() && stargazers.all { it.starredAt.isNotBlank() }
+private fun StargazersSnapshot.hasStarredAt(): Boolean = stargazers.isNotEmpty()
 
 private fun sortStargazers(context: Context, rawList: List<GitHubStargazer>): List<GitHubStargazer> {
     if (rawList.isEmpty()) return rawList
@@ -1083,7 +1082,7 @@ private suspend fun loadStargazerProfile(
 
         val request = Request.Builder()
             .url("$GITHUB_PROFILE_API_URL/$login")
-            .header("User-Agent", "WaEnhancerX-App")
+            .header("User-Agent", "TSunEnhancer").header("Accept", "application/vnd.github.star+json")
             .build()
         val json = OkHttpClient().newCall(request).execute().use { response ->
             if (!response.isSuccessful) error("Profile endpoint returned ${response.code}")

@@ -1,8 +1,5 @@
 import java.util.Properties
 import java.io.FileInputStream
-import java.security.KeyStore
-import java.security.MessageDigest
-
 import com.android.build.gradle.api.ApkVariantOutput
 
 plugins {
@@ -16,8 +13,6 @@ plugins {
 
 android {
     val lastV1VersionCode = 17113
-    val expectedSigningCertificateSha256 =
-        "284325b6f0ca18da5e4c237a6c0618c2a22b08ff8d4a5d11fd12478dad690a84"
 
     namespace = "com.waenhancer.app"
     compileSdk = 36
@@ -26,7 +21,7 @@ android {
         val configuredVersionCode =
             project.findProperty("VERSION_CODE")?.toString()?.toInt() ?: 20100
 
-        applicationId = "com.waenhancer"
+        applicationId = "com.tsunstudio.tsunenhancer"
         minSdk = 24
         targetSdk = 36
         versionCode = configuredVersionCode
@@ -36,7 +31,7 @@ android {
             "VERSION_CODE must be greater than the latest v1 version code ($lastV1VersionCode) to support upgrades."
         }
 
-        val devGh = project.findProperty("DEV_GH")?.toString()?.trim() ?: "mubashardev"
+        val devGh = project.findProperty("DEV_GH")?.toString()?.trim() ?: "SaeedX302"
         val gitSha = (project.findProperty("GIT_SHA")?.toString()
             ?: System.getenv("GITHUB_SHA") ?: "unknown").take(12)
         buildConfigField("String", "DEV_GH", "\"$devGh\"")
@@ -60,31 +55,19 @@ android {
                 keystoreProperties.load(FileInputStream(keystorePropertiesFile))
             }
             val androidStoreFile = (project.findProperty("androidStoreFile") as? String)
-                ?: keystoreProperties.getProperty("androidStoreFile") ?: "key.jks"
+                ?: keystoreProperties.getProperty("androidStoreFile") ?: "signing/tsun-release.jks"
             val keyFile = rootProject.file(androidStoreFile)
             require(keyFile.isFile) {
-                "Signing keystore not found at ${keyFile.absolutePath}. All builds must use the v1 signing key."
+                "Signing keystore not found at ${keyFile.absolutePath}."
             }
-
             val signingStorePassword = (project.findProperty("androidStorePassword") as? String)
-                ?: keystoreProperties.getProperty("androidStorePassword") ?: "123456"
+                ?: keystoreProperties.getProperty("androidStorePassword")
+                ?: error("Set androidStorePassword in local.properties")
             val signingKeyAlias = (project.findProperty("androidKeyAlias") as? String)
-                ?: keystoreProperties.getProperty("androidKeyAlias") ?: "my-alias"
+                ?: keystoreProperties.getProperty("androidKeyAlias") ?: "tsun"
             val signingKeyPassword = (project.findProperty("androidKeyPassword") as? String)
-                ?: keystoreProperties.getProperty("androidKeyPassword") ?: "123456"
-
-            val keyStore = KeyStore.getInstance(KeyStore.getDefaultType())
-            keyFile.inputStream().use { keyStore.load(it, signingStorePassword.toCharArray()) }
-            val certificate = requireNotNull(keyStore.getCertificate(signingKeyAlias)) {
-                "Signing alias '$signingKeyAlias' was not found in ${keyFile.absolutePath}."
-            }
-            val certificateSha256 = MessageDigest.getInstance("SHA-256")
-                .digest(certificate.encoded)
-                .joinToString("") { "%02x".format(it) }
-            require(certificateSha256 == expectedSigningCertificateSha256) {
-                "Signing certificate does not match v1. Expected $expectedSigningCertificateSha256, got $certificateSha256."
-            }
-
+                ?: keystoreProperties.getProperty("androidKeyPassword")
+                ?: error("Set androidKeyPassword in local.properties")
             storeFile = keyFile
             storePassword = signingStorePassword
             keyAlias = signingKeyAlias
@@ -179,7 +162,7 @@ android {
             val output = it as? ApkVariantOutput
             if (output != null) {
                 val suffix = if (variant.buildType.name == "debug") "_debug" else "_release"
-                output.outputFileName = "WaEnhancerX-v${variant.versionName.substringBefore('+')}${suffix}.apk"
+                output.outputFileName = "TSunEnhancer-v${variant.versionName.substringBefore('+')}${suffix}.apk"
             }
         }
     }
@@ -240,9 +223,7 @@ dependencies {
     implementation(libs.dexkit)
 
     // Submodule Licensing Library (Private Submodule)
-    implementation(project(":licensing"))
-
-
+    
     // Testing
     testImplementation(libs.junit)
     testImplementation(libs.libxposed.legacy)

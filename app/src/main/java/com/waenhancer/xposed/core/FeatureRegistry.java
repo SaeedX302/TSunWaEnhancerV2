@@ -3,7 +3,6 @@ package com.waenhancer.xposed.core;
 import android.app.Activity;
 import android.content.Context;
 import android.content.SharedPreferences;
-import android.net.Uri;
 import android.os.Bundle;
 import androidx.annotation.NonNull;
 import com.waenhancer.config.HookingModePolicy;
@@ -25,18 +24,23 @@ import com.waenhancer.licensing.features.StatusSplitterFeature;
 import com.waenhancer.licensing.features.UnlockWaPlusFeature;
 import com.waenhancer.xposed.core.devkit.DexCacheManager;
 import com.waenhancer.xposed.core.devkit.DexSearchEngine;
+import com.waenhancer.xposed.bridge.client.HookProviderIpc;
 import com.waenhancer.xposed.utils.ActivityTracker;
 import com.waenhancer.xposed.features.automation.PresenceToastsHook;
 import com.waenhancer.xposed.features.automation.TaskerIntegrationHook;
 import com.waenhancer.xposed.features.conversation.AntiEditMessagesHook;
+import com.waenhancer.xposed.features.conversation.BroadcastTagHook;
 import com.waenhancer.xposed.features.conversation.ChatBubbleColorsHook;
 import com.waenhancer.xposed.features.conversation.ChatLimitsBypassHook;
+import com.waenhancer.xposed.features.conversation.CopyStampRemovalHook;
 import com.waenhancer.xposed.features.conversation.CopyStatusTextHook;
 import com.waenhancer.xposed.features.conversation.DoubleTapReactionHook;
 import com.waenhancer.xposed.features.conversation.JumpFirstMessageHook;
 import com.waenhancer.xposed.features.conversation.MessageDeviceSourceHook;
+import com.waenhancer.xposed.features.conversation.SeenTraceHook;
 import com.waenhancer.xposed.features.conversation.MinorFixesHook;
 import com.waenhancer.xposed.features.conversation.PreserveDeleteForMeHook;
+import com.waenhancer.xposed.features.conversation.RemoveSeeMoreHook;
 import com.waenhancer.xposed.features.conversation.StickerConfirmHook;
 import com.waenhancer.xposed.features.conversation.StickerOutlineHook;
 import com.waenhancer.xposed.features.customization.ChannelRecommendationsFilterHook;
@@ -67,6 +71,8 @@ import com.waenhancer.xposed.features.media.StatusDownloadHook;
 import com.waenhancer.xposed.features.media.VoiceDictationHook;
 import com.waenhancer.xposed.features.media.VoiceNoteRowTranscriptHook;
 import com.waenhancer.xposed.features.media.VoiceNoteTranscriptionHook;
+import com.waenhancer.xposed.core.privacy.PrivacyPrefs;
+import com.waenhancer.xposed.core.privacy.PrivacyToggle;
 import com.waenhancer.xposed.features.privacy.AlwaysOnlineHook;
 import com.waenhancer.xposed.features.privacy.AntiDisappearingMessagesHook;
 import com.waenhancer.xposed.features.privacy.AntiRevokeHook;
@@ -91,6 +97,9 @@ import org.json.JSONArray;
 import org.json.JSONObject;
 
 import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.HashSet;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
@@ -195,25 +204,8 @@ public final class FeatureRegistry {
                 }
             } catch (Throwable ignored) { HookErrors.swallowed("FeatureRegistry", ignored); }
         }
-        try {
-            BootloaderSpooferFeature.install(context, classLoader, prefs);
-            features.add(new FeatureEntry("Bootloader Spoofing & Integrity", "BootloaderSpooferFeature", "Licensing", "ACTIVE"));
-        } catch (Throwable t) {
-            FeatureEntry entry = new FeatureEntry("Bootloader Spoofing & Integrity", "BootloaderSpooferFeature", "Licensing", "FAILED");
-            entry.error = t.getMessage();
-            features.add(entry);
-        }
-
-        try {
-            if (prefs.getBoolean(BootloaderSpooferFeature.ENABLED, true)) {
-                PlayIntegrityBypassHook.install(context, classLoader, prefs);
-                features.add(new FeatureEntry("Play Integrity & Roadblock Bypass", "PlayIntegrityBypassHook", "Licensing", "ACTIVE"));
-            }
-        } catch (Throwable t) {
-            FeatureEntry entry = new FeatureEntry("Play Integrity & Roadblock Bypass", "PlayIntegrityBypassHook", "Licensing", "FAILED");
-            entry.error = t.getMessage();
-            features.add(entry);
-        }
+        features.add(new FeatureEntry("Bootloader Spoofing & Integrity", "BootloaderSpooferFeature", "Licensing", "DISABLED"));
+        features.add(new FeatureEntry("Play Integrity & Roadblock Bypass", "PlayIntegrityBypassHook", "Licensing", "DISABLED"));
 
         // ==========================================
         // Unified Global Feature & Policy Registry
@@ -221,8 +213,13 @@ public final class FeatureRegistry {
         // ==========================================
 
         // Privacy & Seen Controls
+        // A privacy hook is installed whenever its toggle is *available*: on now, offered as a
+        // runtime switch (quick actions / Ghost Mode), or reachable through a per-contact rule.
+        // The hooks read PrivacyPrefs live, so switching a toggle later needs no restart.
+        final PrivacyPrefs privacy = new PrivacyPrefs(prefs, reportingPackage);
+
         registerFeature(AntiViewOnceHook.class, "Privacy",
-                () -> prefs.getBoolean("anti_view_once", false) || prefs.getBoolean("viewonce", false),
+                () -> privacy.isAvailable(PrivacyToggle.ANTI_VIEW_ONCE),
                 () -> new AntiViewOnceHook(context, classLoader, prefs));
 
         registerFeature(ScreenshotRestrictionBypassHook.class, "Privacy",
@@ -230,48 +227,49 @@ public final class FeatureRegistry {
                 () -> new ScreenshotRestrictionBypassHook(context, classLoader, prefs));
 
         registerFeature(TypingPrivacyHook.class, "Privacy",
-                () -> prefs.getBoolean("typing_privacy", false) || prefs.getBoolean("hide_typing", false)
-                        || prefs.getBoolean("hide_recording", false) || prefs.getBoolean("ghostmode_t", false)
-                        || prefs.getBoolean("ghostmode_r", false),
+                () -> privacy.anyAvailable(PrivacyToggle.HIDE_TYPING, PrivacyToggle.HIDE_RECORDING)
+                        || privacy.hasContactRules(),
                 () -> new TypingPrivacyHook(context, classLoader, prefs));
 
         registerFeature(FreezeLastSeenHook.class, "Privacy",
-                () -> prefs.getBoolean("freeze_last_seen", false)
-                        || prefs.getBoolean("freeze_last_seen_active", false)
-                        || prefs.getBoolean("ghostmode_active", false)
-                        || prefs.getBoolean("online_status_indicator", false),
+                () -> privacy.isAvailable(PrivacyToggle.FREEZE_LAST_SEEN),
                 () -> new FreezeLastSeenHook(context, classLoader, prefs));
 
         registerFeature(AlwaysOnlineHook.class, "Privacy",
-                () -> prefs.getBoolean("always_online", false),
+                () -> privacy.isAvailable(PrivacyToggle.ALWAYS_ONLINE),
                 () -> new AlwaysOnlineHook(context, classLoader, prefs));
 
         registerFeature(HideReceiptsHook.class, "Privacy",
-                () -> prefs.getBoolean("hide_read_receipts", false) || prefs.getBoolean("hideread", false)
-                        || prefs.getBoolean("hideread_group", false)
-                        || prefs.getBoolean("hide_delivery_receipts", false) || prefs.getBoolean("hidereceipt", false)
-                        || prefs.getBoolean("hide_seen_receipts", false) || prefs.getBoolean("hideaudioseen", false)
-                        || prefs.getBoolean("hideonceseen", false) || prefs.getBoolean("ghostmode_active", false)
-                        || prefs.getBoolean("stealth_status_view", false) || prefs.getBoolean("hidestatusview", false),
+                () -> privacy.anyAvailable(PrivacyToggle.HIDE_READ, PrivacyToggle.HIDE_READ_GROUP,
+                        PrivacyToggle.HIDE_DELIVERY, PrivacyToggle.HIDE_VOICE_PLAYED,
+                        PrivacyToggle.HIDE_VIEW_ONCE_OPENED, PrivacyToggle.STEALTH_STATUS)
+                        || privacy.hasContactRules(),
                 () -> new HideReceiptsHook(context, classLoader, prefs));
 
         // These hooks observe transport/database/call events. They must be installed at process
         // startup: a notification, revoke, receipt, or call can arrive on any screen.
         registerFeature(BlueOnReplyHook.class, "Privacy",
-                () -> prefs.getBoolean("blueonreply", false)
-                        || prefs.getBoolean("manual_status_seen", false),
+                // Reply sending, the manual "Send blue tick" button and manual status seen all live
+                // in this hook; it must be installed when any of them is enabled.
+                // Also whenever read receipts can be withheld, so turning Blue-on-reply or the
+                // button on later works without restarting WhatsApp (both are checked live).
+                () -> privacy.flag("blueonreply") || privacy.flag("seentick")
+                        || privacy.flag("manual_status_seen")
+                        || privacy.anyAvailable(PrivacyToggle.HIDE_READ, PrivacyToggle.HIDE_READ_GROUP,
+                                PrivacyToggle.HIDE_DELIVERY),
                 () -> new BlueOnReplyHook(context, classLoader, prefs));
 
         registerFeature(CallPrivacyHook.class, "Privacy",
                 () -> !"0".equals(prefs.getString("call_privacy", "0"))
                         || prefs.getBoolean("call_privacy_enabled", false)
-                        || prefs.getBoolean("call_info", false),
+                        || prefs.getBoolean("call_info", false)
+                        || privacy.hasContactRules(),
                 () -> new CallPrivacyHook(context, classLoader, prefs));
 
         registerFeature(AntiRevokeHook.class, "Privacy",
                 () -> prefs.getBoolean("anti_revoke", false)
                         || prefs.getBoolean("preserve_own_revoke", false)
-                        || prefs.getBoolean("antirevokestatus", false),
+                        || privacy.flag("antirevokestatus"),
                 () -> new AntiRevokeHook(context, classLoader, prefs));
 
         registerFeature(HideForwardedTagHook.class, "Privacy",
@@ -321,6 +319,18 @@ public final class FeatureRegistry {
         registerFeature(StickerOutlineHook.class, "Conversation",
                 () -> prefs.getBoolean(StickerOutlineHook.PREF_KEY, false),
                 () -> new StickerOutlineHook(context, classLoader, prefs));
+
+        registerFeature(RemoveSeeMoreHook.class, "Conversation",
+                () -> prefs.getBoolean(RemoveSeeMoreHook.PREF_KEY, false),
+                () -> new RemoveSeeMoreHook(context, classLoader, prefs));
+
+        registerFeature(CopyStampRemovalHook.class, "Conversation",
+                () -> prefs.getBoolean(CopyStampRemovalHook.PREF_KEY, false),
+                () -> new CopyStampRemovalHook(context, classLoader, prefs));
+
+        registerFeature(BroadcastTagHook.class, "Conversation",
+                () -> prefs.getBoolean(BroadcastTagHook.PREF_KEY, false),
+                () -> new BroadcastTagHook(context, classLoader, prefs));
 
         registerFeature(JumpFirstMessageHook.class, "Conversation",
                 () -> prefs.getBoolean("jump_to_first_message", false),
@@ -382,6 +392,10 @@ public final class FeatureRegistry {
                 () -> prefs.getBoolean("message_device_source", false),
                 () -> new MessageDeviceSourceHook(context, classLoader, prefs));
 
+        registerFeature(SeenTraceHook.class, "Conversation",
+                () -> prefs.getBoolean("seen_trace", false),
+                () -> new SeenTraceHook(context, classLoader, prefs));
+
         registerFeature(MinorFixesHook.class, "Conversation",
                 () -> new MinorFixesHook(context, classLoader, prefs));
 
@@ -394,14 +408,7 @@ public final class FeatureRegistry {
             entry.error = t.getMessage();
             features.add(entry);
         }
-        try {
-            MessageBomberFeature.install(context, classLoader, prefs);
-            features.add(new FeatureEntry("Message Bomber", "MessageBomberFeature", "Conversation", "ACTIVE"));
-        } catch (Throwable t) {
-            FeatureEntry entry = new FeatureEntry("Message Bomber", "MessageBomberFeature", "Conversation", "FAILED");
-            entry.error = t.getMessage();
-            features.add(entry);
-        }
+        features.add(new FeatureEntry("Message Bomber", "MessageBomberFeature", "Conversation", "DISABLED"));
 
         // Homescreen & Layout Controls
         registerFeature(HomeScreenHeaderActionsHook.class, "Customization",
@@ -480,14 +487,7 @@ public final class FeatureRegistry {
             entry.error = t.getMessage();
             features.add(entry);
         }
-        try {
-            FileSizeSpooferFeature.install(context, classLoader, prefs);
-            features.add(new FeatureEntry("File Size Spoofer", "FileSizeSpooferFeature", "Media", "ACTIVE"));
-        } catch (Throwable t) {
-            FeatureEntry entry = new FeatureEntry("File Size Spoofer", "FileSizeSpooferFeature", "Media", "FAILED");
-            entry.error = t.getMessage();
-            features.add(entry);
-        }
+        features.add(new FeatureEntry("File Size Spoofer", "FileSizeSpooferFeature", "Media", "DISABLED"));
 
         // Automation & Notification Controls
         registerFeature(PresenceToastsHook.class, "Automation",
@@ -561,15 +561,20 @@ public final class FeatureRegistry {
                 },
                 () -> new FilterItemsHook(context, classLoader, prefs));
 
-        try {
-            UnlockWaPlusFeature.install(context, classLoader, prefs);
-            features.add(new FeatureEntry("Unlock WA Plus", "UnlockWaPlusFeature", "Customization", "ACTIVE"));
-        } catch (Throwable t) {
-            FeatureEntry entry = new FeatureEntry("Unlock WA Plus", "UnlockWaPlusFeature", "Customization", "FAILED");
-            entry.error = t.getMessage();
-            features.add(entry);
-        }
+        features.add(new FeatureEntry("Unlock WA Plus", "UnlockWaPlusFeature", "Customization", "DISABLED"));
     }
+
+    /**
+     * Privacy hooks that act on network traffic (receipts, presence, typing, calls, revokes,
+     * incoming messages). Those events arrive on any screen, so the hooks must be live from
+     * process start in every hooking mode; a lazy install would silently leak receipts or let
+     * calls through until a particular screen was opened. Matched by class, which survives R8.
+     */
+    private static final Set<Class<? extends BaseFeature>> TRANSPORT_PRIVACY_FEATURES =
+            Collections.unmodifiableSet(new HashSet<>(Arrays.asList(
+                    HideReceiptsHook.class, BlueOnReplyHook.class, TypingPrivacyHook.class,
+                    FreezeLastSeenHook.class, AlwaysOnlineHook.class, CallPrivacyHook.class,
+                    AntiRevokeHook.class, AntiViewOnceHook.class, DndModeHook.class)));
 
     private void registerFeature(Class<? extends BaseFeature> type, String category,
                                  FeatureFactory factory) {
@@ -581,7 +586,9 @@ public final class FeatureRegistry {
                                  FeatureFactory factory) {
         String className = type.getSimpleName();
         FeaturePolicy policy = HookingEngine.policyFor(className);
-        Installation effectiveInstallation = effectiveInstallation(policy, className, category);
+        Installation effectiveInstallation = TRANSPORT_PRIVACY_FEATURES.contains(type)
+                ? Installation.STARTUP
+                : effectiveInstallation(policy, className, category);
         FeatureEntry entry = new FeatureEntry(className, category,
                 effectiveInstallation, policy, enabled, factory);
         features.add(entry);
@@ -634,7 +641,7 @@ public final class FeatureRegistry {
                 }
             }
         } finally {
-            if (showProgress) FeatureLoadingNotifier.finish(reportingContext);
+            FeatureLoadingNotifier.finish(reportingContext);
         }
         // DexKit's native index is only required while a feature is resolving its targets.
         // Lazy features reopen it on their first matching screen and close it again afterwards.
@@ -659,6 +666,11 @@ public final class FeatureRegistry {
         if (current != null) lazyHooks.onActivityResumed(current);
     }
 
+    /** Further Meta AI surfaces: search, voice, image generation and their entry points. */
+    private static final int[] META_AI_SURFACE_GATES = {
+            7413, 10034, 11827, 12048, 12595, 12597, 13054, 14210, 16358, 17382
+    };
+
     private void applyUiPreHooks() {
         // This prop bridge must run before the deferred NewSettingsStyleHook installs.
         boolean newSettingsEnabled = prefs.getBoolean("novaconfig", false);
@@ -674,6 +686,9 @@ public final class FeatureRegistry {
         PropsOverrideHook.setBooleanOverride(6251, metaAiFullyDisabled, false);
         PropsOverrideHook.setBooleanOverride(8026, metaAiFullyDisabled, false);
         PropsOverrideHook.setBooleanOverride(14886, metaAiFullyDisabled, false);
+        for (int gate : META_AI_SURFACE_GATES) {
+            PropsOverrideHook.setBooleanOverride(gate, metaAiFullyDisabled, false);
+        }
         MediaQualityBypassHook.configurePropertyOverrides(
                 prefs.getBoolean("imagequality", false));
         for (FeatureEntry entry : features) {
@@ -730,6 +745,7 @@ public final class FeatureRegistry {
             }
             entry.error = null; // A successful retry must not retain an earlier failure.
             entry.status = "ACTIVE";
+            if (entry.installation != Installation.STARTUP) refreshVisibleMenu();
         } catch (Throwable t) {
             if (entry.feature != null) entry.feature.unhookAll();
             entry.feature = null;
@@ -750,6 +766,21 @@ public final class FeatureRegistry {
             // Reporting it for every STARTUP entry duplicates JSON serialization and
             // synchronous provider IPC on the target's initialization thread.
         }
+    }
+
+    /**
+     * A lazy feature is installed when its screen opens, often after that screen already built
+     * its options menu. Ask the visible screen to rebuild it so menu-based features (download
+     * buttons, extra actions) appear on this screen too, not only on the next one.
+     */
+    private static void refreshVisibleMenu() {
+        Activity activity = ActivityTracker.getCurrentActivity();
+        if (activity == null || activity.isFinishing() || activity.isDestroyed()) return;
+        activity.runOnUiThread(() -> {
+            try {
+                if (!activity.isFinishing() && !activity.isDestroyed()) activity.invalidateOptionsMenu();
+            } catch (Throwable ignored) { HookErrors.swallowed("FeatureRegistry", ignored); }
+        });
     }
 
     private void disposeLazyEntry(FeatureEntry entry, @NonNull Activity activity) {
@@ -840,7 +871,6 @@ public final class FeatureRegistry {
                 array.put(obj);
             }
 
-            Uri uri = Uri.parse("content://com.waenhancer.hookprovider");
             Bundle extras = new Bundle();
             extras.putString("package", packageName);
             extras.putString("hooks_json", array.toString());
@@ -851,7 +881,7 @@ public final class FeatureRegistry {
             // lazy installs report from the UI thread while a screen is opening.
             HOOK_REPORT_EXECUTOR.execute(() -> {
                 try {
-                    context.getContentResolver().call(uri, "register_injected_hooks", packageName, extras);
+                    HookProviderIpc.call(context, "register_injected_hooks", packageName, extras);
                 } catch (Throwable t) {
                     XposedBridge.log("[WAEX] Failed to report injected hooks: " + t.getMessage());
                 }

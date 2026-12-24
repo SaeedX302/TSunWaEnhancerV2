@@ -783,7 +783,7 @@ public final class VoiceNoteRowTranscriptHook extends BaseFeature {
                 .setPositiveButton(UiText.get(R.string.waex_ui_fix, "Fix"), (dialog, which) -> {
                     try {
                         Intent intent = new Intent();
-                        intent.setClassName("com.waenhancer", "com.waenhancer.app.MainActivity");
+                        intent.setClassName("com.tsunstudio.tsunenhancer", "com.waenhancer.app.MainActivity");
                         intent.putExtra("target_screen", "audio_transcription");
                         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
                                 | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);

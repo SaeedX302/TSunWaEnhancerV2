@@ -82,7 +82,7 @@ object WhatsAppUpdateSheet {
                     .setPositiveButton(UiText.get(R.string.waex_ui_update_now, "Update Now")) { dialog, _ ->
                         try {
                             val intent = Intent().apply {
-                                setClassName("com.waenhancer", "com.waenhancer.app.MainActivity")
+                                setClassName("com.tsunstudio.tsunenhancer", "com.waenhancer.app.MainActivity")
                                 putExtra("release_tag", availableTag)
                                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
                             }

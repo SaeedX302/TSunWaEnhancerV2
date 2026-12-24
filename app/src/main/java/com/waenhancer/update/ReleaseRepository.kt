@@ -60,19 +60,19 @@ data class WaexRelease(
 
 object ReleaseRepository {
     /** Repositories whose release assets and pages may be trusted. */
-    internal val ALLOWED_REPOSITORIES = listOf("WaEnhancerX/WaEnhancerX", "Xposed-Modules-Repo/com.waenhancer")
+    internal val ALLOWED_REPOSITORIES = listOf("SaeedX302/TSunWaEnhancerV2")
 
     /**
      * Repository serving each channel through the GitHub Releases API fallback: stable and beta
      * live in the Xposed module repository, nightly only in WaEnhancerX/WaEnhancerX.
      */
     internal val CHANNEL_REPOSITORIES = mapOf(
-        UpdateChannel.STABLE to "Xposed-Modules-Repo/com.waenhancer",
-        UpdateChannel.BETA to "Xposed-Modules-Repo/com.waenhancer",
-        UpdateChannel.NIGHTLY to "WaEnhancerX/WaEnhancerX",
+        UpdateChannel.STABLE to "SaeedX302/TSunWaEnhancerV2",
+        UpdateChannel.BETA to "SaeedX302/TSunWaEnhancerV2",
+        UpdateChannel.NIGHTLY to "SaeedX302/TSunWaEnhancerV2",
     )
-    internal const val INDEX_BASE_URL = "https://raw.githubusercontent.com/WaEnhancerX/WaEnhancerX/release-index/"
-    const val RELEASES_URL = "https://github.com/WaEnhancerX/WaEnhancerX/releases"
+    internal const val INDEX_BASE_URL = "https://raw.githubusercontent.com/SaeedX302/TSunWaEnhancerV2/release-index/"
+    const val RELEASES_URL = "https://github.com/SaeedX302/TSunWaEnhancerV2/releases"
     private const val CACHE_TTL_MS = 3600_000L
     private const val API_MAX_PAGES = 3
     private const val API_WANTED_MATCHES = 30
@@ -183,7 +183,7 @@ object ReleaseRepository {
     }
 
     private fun fetchIndex(channel: UpdateChannel, etag: String?): IndexResult = try {
-        val request = Request.Builder().url(indexUrl(channel)).header("User-Agent", "WaEnhancer X")
+        val request = Request.Builder().url(indexUrl(channel)).header("User-Agent", "TSun Enhancer")
             .apply { if (etag != null) header("If-None-Match", etag) }.build()
         client.newCall(request).execute().use { response ->
             when {
@@ -212,7 +212,7 @@ object ReleaseRepository {
                 .url(apiUrl(channel, page))
                 .header("Accept", "application/vnd.github+json")
                 .header("X-GitHub-Api-Version", "2022-11-28")
-                .header("User-Agent", "WaEnhancer X")
+                .header("User-Agent", "TSun Enhancer")
                 .build()
             val items = client.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) {

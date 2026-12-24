@@ -18,7 +18,7 @@ final class ReceiptToastText {
     synchronized String format(ReceiptObservationPolicy.Kind kind, String name) {
         String contact = name == null || name.isEmpty() ? "A contact" : name;
         try {
-            if (module == null) module = host.createPackageContext("com.waenhancer", 0);
+            if (module == null) module = host.createPackageContext("com.tsunstudio.tsunenhancer", 0);
             Configuration desired = host.getResources().getConfiguration();
             if (localized == null || !desired.equals(configuration)) {
                 Configuration next = new Configuration(desired);
@@ -30,7 +30,7 @@ final class ReceiptToastText {
                     ? R.string.receipt_observed_status : R.string.receipt_observed_message;
             String expected = "com.waenhancer:string/" + (kind == ReceiptObservationPolicy.Kind.STATUS
                     ? "receipt_observed_status" : "receipt_observed_message");
-            boolean moduleContext = "com.waenhancer".equals(localized.getPackageName());
+            boolean moduleContext = "com.tsunstudio.tsunenhancer".equals(localized.getPackageName());
             String actual = localized.getResources().getResourceName(resource);
             if (moduleContext && expected.equals(actual)) return localized.getString(resource, contact);
         } catch (PackageManager.NameNotFoundException | Resources.NotFoundException | SecurityException unavailable) {

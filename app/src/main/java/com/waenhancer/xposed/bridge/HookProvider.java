@@ -346,17 +346,7 @@ public class HookProvider extends ContentProvider {
                 }
                 all.put("waex_pro_active", "ACTIVE".equalsIgnoreCase(
                         LicenseManager.getProStatus(context)));
-                // Keybox material is private at rest and is exposed only in this in-memory IPC
-                // response to the scoped hooked process when the free feature is enabled.
-                if (prefs.getBoolean(BootloaderSpooferFeature.ENABLED, true)) {
-                    SharedPreferences privatePrefs = context.getSharedPreferences("private_config", Context.MODE_PRIVATE);
-                    boolean custom = prefs.getBoolean(BootloaderSpooferFeature.CUSTOM_ENABLED, false);
-                    all.put(BootloaderSpooferFeature.CUSTOM_XML,
-                            privatePrefs.getString(custom ? BootloaderSpooferFeature.CUSTOM_XML
-                                     : BootloaderSpooferFeature.DEFAULT_XML, ""));
-                    all.put(BootloaderSpooferFeature.DEFAULT_XML,
-                            privatePrefs.getString(BootloaderSpooferFeature.DEFAULT_XML, ""));
-                }
+                // TSun Enhancer does not forward keybox material into WhatsApp.
                 boolean audioToVoiceEntitled = ProFeatureGate.isEntitled(
                         context, ProFeatureGate.AUDIO_TO_VOICE_STATUS);
                 all.put(ProFeatureGate.AUDIO_TO_VOICE_STATUS_ENTITLEMENT, audioToVoiceEntitled);
@@ -385,16 +375,21 @@ public class HookProvider extends ContentProvider {
                         context, ProFeatureGate.UNLOCK_WA_PLUS);
                 all.put(ProFeatureGate.UNLOCK_WA_PLUS_ENTITLEMENT, unlockWaPlusEntitled);
                 if (!unlockWaPlusEntitled) all.put(ProFeatureGate.UNLOCK_WA_PLUS_PREF, false);
+                if (callerUid != context.getApplicationInfo().uid) {
+                    all = ProviderPreferenceScopePolicy.filterTargetNamespaces(
+                            all, WhatsAppPackageDetector.getSupportedPackages(context));
+                }
                 return encodePreferences(all);
             }
 
             if ("get_preference".equals(method) && extras != null) {
                 String key = extras.getString("key");
                 Bundle result = new Bundle();
-                if (key != null) {
+                if (ProviderPreferenceScopePolicy.mayReadKey(
+                        key, callerUid == context.getApplicationInfo().uid)) {
                     Object value = prefs.getAll().get(key);
                     String callerPackage = targetPackageForCaller(context, callerUid);
-                    if (callerPackage != null && !"module_config_mode".equals(key)
+                    if (callerPackage != null && !PreferenceSchema.isGlobalOnly(key)
                             && "Per Target App".equals(prefs.getString("module_config_mode", "Universal"))) {
                         // A target only ever sees its own override, never another target's value.
                         Object scopedValue = prefs.getAll().get(callerPackage + ":" + key);
@@ -529,6 +524,8 @@ public class HookProvider extends ContentProvider {
             String key = op.getString("key");
             String type = op.getString("type");
             if (key == null || key.isEmpty() || key.length() > 200 || type == null) return writeResult(false);
+            if (!ProviderPreferenceScopePolicy.mayWriteKey(
+                    key, callerUid == context.getApplicationInfo().uid)) return writeResult(false);
             if (!ProviderDerivedKeyPolicy.allowsGenericWrite(key)) return writeResult(false);
             PreferenceSchema.Entry entry = PreferenceSchema.entry(key);
             if (entry != null && entry.store == PreferenceSchema.Store.PRIVATE) return writeResult(false);
@@ -551,7 +548,7 @@ public class HookProvider extends ContentProvider {
         if (clear) editor.clear();
         for (Bundle op : operations) {
             String key = op.getString("key");
-            if (scoped && !"module_config_mode".equals(key)) key = targetPackage + ":" + key;
+            if (scoped && !PreferenceSchema.isGlobalOnly(key)) key = targetPackage + ":" + key;
             switch (op.getString("type")) {
                 case "remove": editor.remove(key); break;
                 case "string": editor.putString(key, op.getString("value")); break;

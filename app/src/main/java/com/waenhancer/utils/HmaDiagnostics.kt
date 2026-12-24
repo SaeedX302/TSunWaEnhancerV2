@@ -98,7 +98,7 @@ object HmaDiagnostics {
 
         // Known module package identifiers to check for concealment
         val currentPackage = context.packageName
-        val moduleSignatures = setOf(currentPackage, "com.waenhancer", "com.waenhancer.debug")
+        val moduleSignatures = setOf(currentPackage, "com.tsunstudio.tsunenhancer", "com.waenhancer.debug")
 
         val details = mutableListOf<TargetIsolationDetail>()
         val blockedList = mutableListOf<String>()
@@ -331,7 +331,7 @@ object HmaDiagnostics {
 
         val moduleSignatures = setOf(
             context.packageName,
-            "com.waenhancer",
+            "com.tsunstudio.tsunenhancer",
             "com.waenhancer.debug"
         )
 
