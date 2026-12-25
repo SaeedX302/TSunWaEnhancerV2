@@ -345,7 +345,7 @@ fun AboutScreen() {
 
             val client = OkHttpClient()
             val request = Request.Builder()
-                .url("https://api.github.com/repos/Xposed-Modules-Repo/com.waenhancer/releases/stats/contributors")
+                .url("https://api.github.com/repos/SaeedX302/TSunWaEnhancerV2/stats/contributors")
                 .header("User-Agent", "WaEnhancerX-App")
                 .header(UiText.get(R.string.waex_ui_accept, "Accept"), "application/vnd.github.v3+json")
                 .build()
@@ -939,23 +939,21 @@ fun AboutScreen() {
                                 }
                             }
 
-                            if (user.contributions > 0) {
-                                Button(
-                                    onClick = { loadContributionStats(user.login) },
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .height(42.dp),
-                                    shape = radius.buttonShape,
-                                    colors = ButtonDefaults.buttonColors(
-                                        containerColor = colors.primary,
-                                        contentColor = colors.onPrimary
-                                    )
-                                ) {
-                                    Text(
-                                        text = UiText.get(R.string.waex_ui_view_detailed_contributions, "View Detailed Contributions"),
-                                        fontWeight = FontWeight.Bold
-                                    )
-                                }
+                            Button(
+                                onClick = { loadContributionStats(user.login) },
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(42.dp),
+                                shape = radius.buttonShape,
+                                colors = ButtonDefaults.buttonColors(
+                                    containerColor = colors.primary,
+                                    contentColor = colors.onPrimary
+                                )
+                            ) {
+                                Text(
+                                    text = UiText.get(R.string.waex_ui_view_detailed_contributions, "View Detailed Contributions"),
+                                    fontWeight = FontWeight.Bold
+                                )
                             }
                         }
                     }

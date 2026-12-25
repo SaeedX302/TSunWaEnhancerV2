@@ -1063,6 +1063,7 @@ fun MainContainerScreen() {
                     if (screenToShow.isRootScreen) {
                         HorizontalPager(
                             state = pagerState,
+                            beyondViewportPageCount = 0,
                             modifier = Modifier.fillMaxSize()
                         ) { pageIndex ->
                             val pageScreen = when (pageIndex) {
