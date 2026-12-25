@@ -12,7 +12,7 @@ import java.util.LinkedHashSet
  */
 object UniversalVersionValidator {
 
-    private const val MODULE_PACKAGE = "com.waenhancer"
+    private const val MODULE_PACKAGE = "com.tsunstudio.tsunenhancer"
 
     enum class Decision(val allowed: Boolean) {
         BUILTIN_RULE(true), CUSTOM_RULE(true), EXPLICIT_BYPASS(true),

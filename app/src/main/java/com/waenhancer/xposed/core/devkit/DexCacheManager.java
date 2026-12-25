@@ -29,7 +29,7 @@ import java.util.concurrent.atomic.AtomicLong;
 public final class DexCacheManager {
 
     private static final String STORE_NAME = "waex_dex_cache";
-    private static final String MODULE_PACKAGE = "com.waenhancer";
+    private static final String MODULE_PACKAGE = "com.tsunstudio.tsunenhancer";
     private static final long CACHE_SCHEMA_VERSION = 2L;
     private static final String META_PREFIX = "__meta__.";
     private static final String META_HOST_VERSION = META_PREFIX + "host_version_code";

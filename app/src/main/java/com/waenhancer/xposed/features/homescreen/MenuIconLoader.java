@@ -13,7 +13,7 @@ import de.robv.android.xposed.XposedBridge;
  */
 public final class MenuIconLoader {
 
-    private static final String MODULE_PACKAGE = "com.waenhancer";
+    private static final String MODULE_PACKAGE = "com.tsunstudio.tsunenhancer";
 
     private MenuIconLoader() {}
 

@@ -33,69 +33,68 @@ data class WaexColors(
 ) {
     val isDark: Boolean get() = !isLight
 
-    val success: Color get() = if (isLight) Color(0xFF256B3B) else Color(0xFF8DD99A)
-    val onSuccess: Color get() = if (isLight) Color.White else Color(0xFF073917)
-    val successContainer: Color get() = if (isLight) Color(0xFFB8F2C5) else Color(0xFF174D29)
-    val onSuccessContainer: Color get() = if (isLight) Color(0xFF002109) else Color(0xFFA8F5B5)
-
-    val warning: Color get() = if (isLight) Color(0xFF765A00) else Color(0xFFF2C66D)
-    val onWarning: Color get() = if (isLight) Color.White else Color(0xFF3E2E00)
-    val warningContainer: Color get() = if (isLight) Color(0xFFFFE08A) else Color(0xFF594500)
-    val onWarningContainer: Color get() = if (isLight) Color(0xFF241A00) else Color(0xFFFFE29A)
+    val success: Color get() = if (isLight) Color(0xFF1A1A1A) else Color(0xFFE8E8E8)
+    val onSuccess: Color get() = if (isLight) Color(0xFFF7F7F5) else Color(0xFF111111)
+    val successContainer: Color get() = if (isLight) Color(0xFFE6E6E6) else Color(0xFF2A2A2A)
+    val onSuccessContainer: Color get() = if (isLight) Color(0xFF111111) else Color(0xFFF4F4F4)
+    val warning: Color get() = if (isLight) Color(0xFF3A3A3A) else Color(0xFFCFCFCF)
+    val onWarning: Color get() = if (isLight) Color(0xFFF7F7F5) else Color(0xFF111111)
+    val warningContainer: Color get() = if (isLight) Color(0xFFEDEDED) else Color(0xFF333333)
+    val onWarningContainer: Color get() = if (isLight) Color(0xFF1A1A1A) else Color(0xFFF4F4F4)
 }
 
+/** Paper and ink. No brand color. */
 val lightColors = WaexColors(
-    // WhatsApp design spec: brand teal for actions, warm neutral surfaces.
-    primary = Color(0xFF1DAA61), // filled controls, FAB, switch track
-    primaryContainer = Color(0xFFD9FDD3), // sent-bubble / selected-chip green
-    onPrimary = Color(0xFFFFFFFF),
-    background = Color(0xFFFFFFFF),
-    onBackground = Color(0xFF12181C),
-    surface = Color(0xFFFFFFFF),
-    onSurface = Color(0xFF0A1014),
-    surfaceDim = Color(0xFFF7F5F3),
-    surfaceContainerLow = Color(0xFFF7F5F3),
-    surfaceContainer = Color(0xFFF7F5F3),
-    surfaceContainerHigh = Color(0xFFF6F5F4), // search bar fill
-    surfaceContainerHighest = Color(0xFFE9E5DF),
-    onSurfaceVariant = Color(0xFF5B6368),
-    outline = Color(0xFF8D9599),
-    outlineVariant = Color(0xFFE7E8E8),
-    error = Color(0xFFEA0038),
-    errorContainer = Color(0xFFFFDAD9),
-    onError = Color(0xFFFFFFFF),
-    onErrorContainer = Color(0xFF8A0023),
-    secondary = Color(0xFF5B6368),
-    onSecondary = Color(0xFFFFFFFF),
-    secondaryContainer = Color(0xFFF1F2F4),
-    onSecondaryContainer = Color(0xFF12181C),
+    primary = Color(0xFF111111),
+    primaryContainer = Color(0xFFE8E8E6),
+    onPrimary = Color(0xFFF7F7F5),
+    background = Color(0xFFF7F7F5),
+    onBackground = Color(0xFF111111),
+    surface = Color(0xFFFFFDFC),
+    onSurface = Color(0xFF111111),
+    surfaceDim = Color(0xFFEFEFEA),
+    surfaceContainerLow = Color(0xFFF3F3F0),
+    surfaceContainer = Color(0xFFEFEFEA),
+    surfaceContainerHigh = Color(0xFFE7E7E2),
+    surfaceContainerHighest = Color(0xFFDCDCD6),
+    onSurfaceVariant = Color(0xFF5C5C58),
+    outline = Color(0xFF2B2B2B),
+    outlineVariant = Color(0xFFD5D5D0),
+    error = Color(0xFF1A1A1A),
+    errorContainer = Color(0xFFE4E4E4),
+    onError = Color(0xFFF7F7F5),
+    onErrorContainer = Color(0xFF111111),
+    secondary = Color(0xFF3F3F3C),
+    onSecondary = Color(0xFFF7F7F5),
+    secondaryContainer = Color(0xFFE8E8E4),
+    onSecondaryContainer = Color(0xFF111111),
     isLight = true
 )
 
 val darkColors = WaexColors(
-    primary = Color(0xFF21C063),
-    primaryContainer = Color(0xFF103529),
-    onPrimary = Color(0xFF0A1014),
-    background = Color(0xFF0A1014),
-    onBackground = Color(0xFFEAEDEE),
-    surface = Color(0xFF0A1014),
-    onSurface = Color(0xFFF7F8FA),
-    surfaceDim = Color(0xFF0A1014),
-    surfaceContainerLow = Color(0xFF12181C),
-    surfaceContainer = Color(0xFF12181C),
-    surfaceContainerHigh = Color(0xFF23282C),
-    surfaceContainerHighest = Color(0xFF2B3338),
-    onSurfaceVariant = Color(0xFF8D9599),
-    outline = Color(0xFF6C757A),
-    outlineVariant = Color(0xFF23282C),
-    error = Color(0xFFFB5061),
-    errorContainer = Color(0xFF5C0A1A),
-    onError = Color(0xFF0A1014),
-    onErrorContainer = Color(0xFFFFDAD9),
-    secondary = Color(0xFF8D9599),
-    onSecondary = Color(0xFF0A1014),
-    secondaryContainer = Color(0xFF20272B),
-    onSecondaryContainer = Color(0xFFEAEDEE),
+    primary = Color(0xFFF4F4F4),
+    primaryContainer = Color(0xFF2A2A2A),
+    onPrimary = Color(0xFF111111),
+    background = Color(0xFF0E0E0E),
+    onBackground = Color(0xFFF3F3F3),
+    surface = Color(0xFF141414),
+    onSurface = Color(0xFFF7F7F7),
+    surfaceDim = Color(0xFF0E0E0E),
+    surfaceContainerLow = Color(0xFF171717),
+    surfaceContainer = Color(0xFF1C1C1C),
+    surfaceContainerHigh = Color(0xFF242424),
+    surfaceContainerHighest = Color(0xFF2E2E2E),
+    onSurfaceVariant = Color(0xFFB5B5B5),
+    outline = Color(0xFFE6E6E6),
+    outlineVariant = Color(0xFF3A3A3A),
+    error = Color(0xFFF2F2F2),
+    errorContainer = Color(0xFF2A2A2A),
+    onError = Color(0xFF111111),
+    onErrorContainer = Color(0xFFF4F4F4),
+    secondary = Color(0xFFC8C8C8),
+    onSecondary = Color(0xFF111111),
+    secondaryContainer = Color(0xFF2A2A2A),
+    onSecondaryContainer = Color(0xFFF3F3F3),
     isLight = false
 )
 

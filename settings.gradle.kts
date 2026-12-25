@@ -34,7 +34,6 @@ plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 
-rootProject.name = "Wa Enhancer X"
+rootProject.name = "TSun Enhancer"
 include(":app")
-include(":licensing")
 
