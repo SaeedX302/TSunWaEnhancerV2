@@ -165,7 +165,6 @@ public final class InternalLabels {
             case "Media Status": return UiText.get(R.string.waex_ui_media_status, "Media Status");
             case "Not installed": return UiText.get(R.string.waex_runtime_status_not_installed, "Not installed");
             case "Module inactive": return UiText.get(R.string.waex_runtime_status_module_inactive, "Module inactive");
-            case "Installed • Not in LSPosed scope": return UiText.get(R.string.waex_runtime_status_not_in_scope, "Installed • Not in LSPosed scope");
             case "Injection confirmed": return UiText.get(R.string.waex_runtime_status_injection_confirmed, "Injection confirmed");
             case "Injection unconfirmed: boot identity unavailable": return UiText.get(R.string.waex_runtime_status_boot_identity_unavailable, "Injection unconfirmed: boot identity unavailable");
             case "Injection unconfirmed: report from another boot": return UiText.get(R.string.waex_runtime_status_report_from_another_boot, "Injection unconfirmed: report from another boot");

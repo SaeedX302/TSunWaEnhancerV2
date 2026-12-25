@@ -18,7 +18,6 @@ import com.waenhancer.xposed.bridge.client.HookProviderIpc
 import com.waenhancer.xposed.utils.ModuleStatus
 import org.json.JSONArray
 import java.io.File
-import java.util.LinkedHashSet
 
 data class InjectedHookItem(
     val name: String,
@@ -241,30 +240,19 @@ object WhatsAppPackageDetector {
     }.getOrDefault(emptySet())
 
     /**
-     * Installed declared targets, plus anything already scoped or previously reported.
-     * An unreadable LSPosed scope must not hide an installed WhatsApp: the home screen
-     * would otherwise say no target is installed.
+     * Candidate targets: the fixed supported list, narrowed to apps the module's LSPosed scope
+     * contains (or that reported injection from inside their own process), and installed.
+     * Scoped apps outside the supported list are never targets.
      */
     @JvmStatic
     fun candidatePackages(context: Context, scope: LsposedScopeSnapshot?): List<String> {
         val pm = context.packageManager
-        val installed = DeclaredWhatsAppTargets.packages().filter { pkg ->
-            pkg != MODULE_PACKAGE && runCatching { pm.getPackageInfo(pkg, 0) }.isSuccess
-        }
-        return visibleTargets(scope?.packages.orEmpty(), reportedPackages(context), installed)
+        return selectCandidates(scope?.packages.orEmpty(), reportedPackages(context))
+            .filter { runCatching { pm.getPackageInfo(it, 0) }.isSuccess }
     }
 
     internal fun selectCandidates(scoped: Set<String>, reported: Set<String>): List<String> =
         (scoped + reported).filter { DeclaredWhatsAppTargets.contains(it) && it != MODULE_PACKAGE }
-
-    /** Scope and reports first, then every installed declared target that is not already listed. */
-    internal fun visibleTargets(scoped: Set<String>, reported: Set<String>, installed: Collection<String>): List<String> {
-        val chosen = LinkedHashSet(selectCandidates(scoped, reported))
-        for (pkg in installed) {
-            if (pkg != MODULE_PACKAGE && DeclaredWhatsAppTargets.contains(pkg)) chosen.add(pkg)
-        }
-        return chosen.toList()
-    }
 
     /**
      * Discovers the active target apps: installed apps from the fixed supported list that are in the
@@ -306,6 +294,8 @@ object WhatsAppPackageDetector {
             )
             val isInjected = evidence == InjectionEvidence.CURRENT
             val scopeState = classifyScope(pkg, scope, isInjected)
+            if (scopeState == TargetScopeState.NOT_IN_SCOPE) continue
+
             result.add(
                 HookedAppInfo(
                     packageName = pkg,
@@ -321,7 +311,7 @@ object WhatsAppPackageDetector {
                     initializationError = prefs.getString("runtime_error_$pkg", null),
                     injectionEvidence = evidence,
                     processObservedAtElapsed = runtimeSnapshot?.observedAtElapsed ?: -1L,
-                    inLsposedScope = scopeState != TargetScopeState.NOT_IN_SCOPE,
+                    inLsposedScope = true,
                     scopeState = scopeState
                 )
             )
