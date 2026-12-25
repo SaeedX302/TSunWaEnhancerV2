@@ -92,4 +92,11 @@ class TargetScopeStateTest {
         val out = WhatsAppPackageDetector.selectCandidates(emptySet(), setOf("com.whatsapp.w4b", "com.evil.app"))
         assertEquals(listOf("com.whatsapp.w4b"), out)
     }
+
+    @Test fun `installed targets stay visible when scope was not read`() {
+        val out = WhatsAppPackageDetector.visibleTargets(
+            emptySet(), emptySet(), listOf("com.whatsapp", "com.whatsapp.w4b", "com.evil.app")
+        )
+        assertEquals(listOf("com.whatsapp", "com.whatsapp.w4b"), out)
+    }
 }

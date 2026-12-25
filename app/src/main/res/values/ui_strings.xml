@@ -1040,6 +1040,7 @@
     <string name="waex_l10n_detail_bridge">"Injected • Bridge: %1$s"</string>
     <string name="waex_runtime_status_not_installed">"Not installed"</string>
     <string name="waex_runtime_status_module_inactive">"Module inactive"</string>
+    <string name="waex_runtime_status_not_in_scope">"Installed • Not in LSPosed scope"</string>
     <string name="waex_runtime_status_injection_confirmed">"Injection confirmed"</string>
     <string name="waex_runtime_status_boot_identity_unavailable">"Injection unconfirmed: boot identity unavailable"</string>
     <string name="waex_runtime_status_report_from_another_boot">"Injection unconfirmed: report from another boot"</string>
