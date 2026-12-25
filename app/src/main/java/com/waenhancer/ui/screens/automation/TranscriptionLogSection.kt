@@ -236,7 +236,7 @@ fun TranscriptionLogSection() {
                         IconButton(
                             onClick = {
                                 val clipboard = context.getSystemService(ClipboardManager::class.java)
-                                clipboard?.setPrimaryClip(ClipData.newPlainText("WAEX Transcription Log", logText))
+                                clipboard?.setPrimaryClip(ClipData.newPlainText("TSWE Transcription Log", logText))
                                 Toast.makeText(context, UiText.get(R.string.waex_ui_log_copied, "Log copied"), Toast.LENGTH_SHORT).show()
                             },
                             enabled = logText.isNotBlank(),

@@ -178,7 +178,7 @@ fun LicenseActivationModal(
         ) {
             if (licenseKey.isEmpty()) {
                 Text(
-                    text = "WAEX-XXXX-XXXX-XXXX",
+                    text = "TSWE-XXXX-XXXX-XXXX",
                     style = typography.bodyLg.copy(
                         fontFamily = FontFamily.Monospace,
                         fontSize = 15.sp,
@@ -243,7 +243,7 @@ fun LicenseActivationModal(
                 }
                 if (!LicenseManager.isValidLicensePattern(trimmedKey)) {
                     verifyState = "error"
-                    errorMessage = UiText.get(R.string.waex_ui_invalid_key_format_expected_waex_xxxx, "Invalid key format. Expected: WAEX-XXXX-XXXX-XXXX")
+                    errorMessage = UiText.get(R.string.waex_ui_invalid_key_format_expected_waex_xxxx, "Invalid key format. Expected: TSWE-XXXX-XXXX-XXXX")
                     return@Button
                 }
 

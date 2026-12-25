@@ -260,7 +260,7 @@ public final class CallRecordingHook extends BaseFeature {
             request.putLong("started_at", expected.startedAt);
             Bundle response = HookProviderIpc.call(context,
                     "create_call_recording", null, request);
-            if (response == null) throw new IllegalStateException("WAEX storage bridge unavailable");
+            if (response == null) throw new IllegalStateException("TSWE storage bridge unavailable");
             destination = Build.VERSION.SDK_INT >= 33
                     ? response.getParcelable("descriptor", ParcelFileDescriptor.class)
                     : response.getParcelable("descriptor");

@@ -33,7 +33,7 @@
     <string name="nav_search">Rechercher</string>
     <string name="module_settings_title">Paramètres des modules</string>
     <string name="app_theme_title">Thème de l\'application</string>
-    <string name="app_theme_desc">Choisissez à quoi ressemble WAEX</string>
+    <string name="app_theme_desc">Choisissez à quoi ressemble TSWE</string>
     <string name="choose_app_theme">Choisir le thème de l\'application</string>
     <string name="theme_follow_system">Suivre le système</string>
     <string name="theme_light">Lumière</string>
@@ -154,7 +154,7 @@
     <string name="feat_show_dndmode_desc">Afficher le bouton pour le mode NPD sur la barre d\'outils de l\'écran d\'accueil</string>
     <string name="feat_restartbutton_title">Activer le bouton de redémarrage</string>
     <string name="feat_restartbutton_desc">Ajouter un bouton sur l\'écran d\'accueil pour redémarrer l\'application</string>
-    <string name="feat_open_wae_title">Activer le bouton WAEX</string>
+    <string name="feat_open_wae_title">Activer le bouton TSWE</string>
     <string name="feat_open_wae_desc">Ajouter un bouton dans l\'écran d\'accueil ou dans les paramètres WhatsApp pour ouvrir Wa Enhancer</string>
     <string name="feat_message_bomber_title">Bombardier à messages</string>
     <string name="feat_message_bomber_desc">Envoyer une séquence courte et différée de messages depuis un chat WhatsApp</string>
@@ -440,7 +440,7 @@
     <string name="waex_ui_github_rate_limited_desc" formatted="false">Limite de l\'API GitHub atteinte. Tirez pour actualiser ou réessayez dans quelques minutes.</string>
     <string name="waex_ui_native_igstatus" formatted="false">IGStatus natif</string>
     <string name="waex_ui_network_timeout_message" formatted="false">La requête a pris trop de temps. Vérifiez votre connexion et réessayez.</string>
-    <string name="waex_ui_network_unreachable_message" formatted="false">WAEX n\'a pas pu joindre le service. Vérifiez votre connexion et réessayez.</string>
+    <string name="waex_ui_network_unreachable_message" formatted="false">TSWE n\'a pas pu joindre le service. Vérifiez votre connexion et réessayez.</string>
     <string name="waex_ui_show_as_deleted" formatted="false">Afficher comme message supprimé</string>
     <string name="waex_ui_show_as_deleted_desc" formatted="false">Afficher les messages supprimés avec la mise en page native de WhatsApp</string>
 </resources>

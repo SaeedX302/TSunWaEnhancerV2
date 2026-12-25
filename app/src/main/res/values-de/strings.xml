@@ -33,7 +33,7 @@
     <string name="nav_search">Suchen</string>
     <string name="module_settings_title">Moduleinstellungen</string>
     <string name="app_theme_title">App-Theme</string>
-    <string name="app_theme_desc">Wählen Sie, wie WAEX aussieht</string>
+    <string name="app_theme_desc">Wählen Sie, wie TSWE aussieht</string>
     <string name="choose_app_theme">Wählen Sie das App-Thema</string>
     <string name="theme_follow_system">Folgen Sie dem System</string>
     <string name="theme_light">Licht</string>
@@ -154,7 +154,7 @@
     <string name="feat_show_dndmode_desc">Schaltfläche für den DND-Modus in der Symbolleiste des Startbildschirms anzeigen</string>
     <string name="feat_restartbutton_title">Schaltfläche „Neustart“ aktivieren</string>
     <string name="feat_restartbutton_desc">Schaltfläche im Startbildschirm hinzufügen, um die App neu zu starten</string>
-    <string name="feat_open_wae_title">WAEX-Taste aktivieren</string>
+    <string name="feat_open_wae_title">TSWE-Taste aktivieren</string>
     <string name="feat_open_wae_desc">Schaltfläche „Hinzufügen“ im Startbildschirm oder in den WhatsApp-Einstellungen, um Wa Enhancer zu öffnen</string>
     <string name="feat_message_bomber_title">Nachrichtenbomber</string>
     <string name="feat_message_bomber_desc">Senden Sie eine kurze, verzögerte Nachrichtenfolge aus einem WhatsApp-Chat heraus</string>
@@ -440,7 +440,7 @@
     <string name="waex_ui_github_rate_limited_desc" formatted="false">GitHub-API-Limit erreicht. Zum Aktualisieren nach unten wischen oder in einigen Minuten erneut versuchen.</string>
     <string name="waex_ui_native_igstatus" formatted="false">Natives IGStatus</string>
     <string name="waex_ui_network_timeout_message" formatted="false">Die Anfrage hat zu lange gedauert. Überprüfe deine Verbindung und versuche es erneut.</string>
-    <string name="waex_ui_network_unreachable_message" formatted="false">WAEX konnte den Dienst nicht erreichen. Überprüfe deine Verbindung und versuche es erneut.</string>
+    <string name="waex_ui_network_unreachable_message" formatted="false">TSWE konnte den Dienst nicht erreichen. Überprüfe deine Verbindung und versuche es erneut.</string>
     <string name="waex_ui_show_as_deleted" formatted="false">Als gelöschte Nachricht anzeigen</string>
     <string name="waex_ui_show_as_deleted_desc" formatted="false">Gelöschte Nachrichten im nativen WhatsApp-Design für gelöschte Nachrichten anzeigen</string>
 </resources>

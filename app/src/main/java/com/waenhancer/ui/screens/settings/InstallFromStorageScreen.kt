@@ -175,7 +175,7 @@ fun InstallFromStorageScreen(packageName: String, filePath: String? = null) {
                             Text(
                                 text = UiText.get(
                                     R.string.waex_ui_install_storage_official_body,
-                                    "WAEX strictly checks the signature of every file before installing. Only an official, unmodified WhatsApp file signed by WhatsApp is installed. Any modified, patched, cloned or repacked APK is rejected."
+                                    "TSWE strictly checks the signature of every file before installing. Only an official, unmodified WhatsApp file signed by WhatsApp is installed. Any modified, patched, cloned or repacked APK is rejected."
                                 ),
                                 style = typography.labelSm,
                                 color = colors.onSurfaceVariant
@@ -221,7 +221,7 @@ fun InstallFromStorageScreen(packageName: String, filePath: String? = null) {
                         listOf(
                             UiText.get(R.string.waex_ui_install_storage_step1, "Download the APK, APKM or XAPK in your browser from a source you trust."),
                             UiText.get(R.string.waex_ui_install_storage_step2, "Choose the file here."),
-                            UiText.get(R.string.waex_ui_install_storage_step3, "WAEX verifies the package, the version range and WhatsApp's signature."),
+                            UiText.get(R.string.waex_ui_install_storage_step3, "TSWE verifies the package, the version range and WhatsApp's signature."),
                             UiText.get(R.string.waex_ui_install_storage_step4, "If everything matches, it installs with root. Upgrading and downgrading both work.")
                         ).forEachIndexed { index, step ->
                             Text(
@@ -317,8 +317,8 @@ private fun VerificationResult(
                 )
             }
             Text(
-                text = if (check.passed) UiText.get(R.string.waex_ui_verify_passed_hint, "All checks passed. WAEX will install this file with root.")
-                else UiText.get(R.string.waex_ui_verify_failed_hint, "Rejected: this file failed verification and will not be installed. WAEX only installs official WhatsApp files."),
+                text = if (check.passed) UiText.get(R.string.waex_ui_verify_passed_hint, "All checks passed. TSWE will install this file with root.")
+                else UiText.get(R.string.waex_ui_verify_failed_hint, "Rejected: this file failed verification and will not be installed. TSWE only installs official WhatsApp files."),
                 style = typography.bodyMd,
                 fontWeight = FontWeight.SemiBold,
                 color = if (check.passed) colors.success else colors.error

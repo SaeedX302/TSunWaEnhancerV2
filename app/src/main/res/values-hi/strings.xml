@@ -33,7 +33,7 @@
     <string name="nav_search">खोजें</string>
     <string name="module_settings_title">मॉड्यूल सेटिंग्स</string>
     <string name="app_theme_title">ऐप थीम</string>
-    <string name="app_theme_desc">चुनें कि WAEX कैसा दिखेगा</string>
+    <string name="app_theme_desc">चुनें कि TSWE कैसा दिखेगा</string>
     <string name="choose_app_theme">ऐप थीम चुनें</string>
     <string name="theme_follow_system">सिस्टम का पालन करें</string>
     <string name="theme_light">प्रकाश</string>
@@ -154,7 +154,7 @@
     <string name="feat_show_dndmode_desc">होम स्क्रीन टूलबार पर डीएनडी मोड के लिए बटन दिखाएं</string>
     <string name="feat_restartbutton_title">रीस्टार्ट बटन सक्षम करें</string>
     <string name="feat_restartbutton_desc">ऐप को रीस्टार्ट करने के लिए होम स्क्रीन में बटन जोड़ें</string>
-    <string name="feat_open_wae_title">WAEX बटन सक्षम करें</string>
+    <string name="feat_open_wae_title">TSWE बटन सक्षम करें</string>
     <string name="feat_open_wae_desc">वा एन्हांसर खोलने के लिए होम स्क्रीन या व्हाट्सएप सेटिंग्स में बटन जोड़ें</string>
     <string name="feat_message_bomber_title">संदेश बॉम्बर</string>
     <string name="feat_message_bomber_desc">व्हाट्सएप चैट के अंदर से संदेशों का एक संक्षिप्त, विलंबित क्रम भेजें</string>
@@ -440,7 +440,7 @@
     <string name="waex_ui_github_rate_limited_desc" formatted="false">GitHub API सीमा समाप्त हो गई। ताज़ा करने के लिए नीचे खींचें या कुछ मिनटों बाद पुनः प्रयास करें।</string>
     <string name="waex_ui_native_igstatus" formatted="false">Native IGStatus</string>
     <string name="waex_ui_network_timeout_message" formatted="false">अनुरोध में बहुत अधिक समय लगा। अपना कनेक्शन जांचें और पुनः प्रयास करें।</string>
-    <string name="waex_ui_network_unreachable_message" formatted="false">WAEX सेवा तक नहीं पहुंच सका। अपना कनेक्शन जांचें और पुनः प्रयास करें।</string>
+    <string name="waex_ui_network_unreachable_message" formatted="false">TSWE सेवा तक नहीं पहुंच सका। अपना कनेक्शन जांचें और पुनः प्रयास करें।</string>
     <string name="waex_ui_show_as_deleted" formatted="false">हटाए गए संदेश के रूप में दिखाएं</string>
     <string name="waex_ui_show_as_deleted_desc" formatted="false">हटाए गए संदेशों को WhatsApp के मूल लेआउट के साथ प्रदर्शित करें</string>
 </resources>

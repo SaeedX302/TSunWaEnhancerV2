@@ -56,7 +56,7 @@ import java.lang.reflect.Method;
  * Dynamically injects quick toggles and shortcuts into WhatsApp's 3-dots options menu.
  *
  * Supports three display modes controlled by the "waex_menu_style" preference:
- *   "grouped"  (default) — items nested under a "WAEX" submenu entry
+ *   "grouped"  (default) — items nested under a "TSWE" submenu entry
  *   "separate"            — items injected directly in the root options menu
  *   "icons"               — items shown as action icons in the app bar
  */
@@ -471,11 +471,11 @@ public class HomeScreenHeaderActionsHook extends BaseFeature {
         menu.removeItem(MENU_ID_LOCKED);
     }
 
-    /** Grouped mode: all WAEX items nested inside a single "WAEX" submenu entry in the 3-dots menu. */
+    /** Grouped mode: all WAEX items nested inside a single "TSWE" submenu entry in the 3-dots menu. */
     private void addItemsGrouped(Menu menu, Activity activity) {
         if (!hasAnyActiveItem()) return;
 
-        SubMenu sub = menu.addSubMenu(Menu.NONE, MENU_ID_WAEX_GROUP, Menu.NONE, "WAEX");
+        SubMenu sub = menu.addSubMenu(Menu.NONE, MENU_ID_WAEX_GROUP, Menu.NONE, "TSWE");
         sub.getItem().setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER);
 
         appendWaexItems(sub, activity, MenuItem.SHOW_AS_ACTION_NEVER);
@@ -489,7 +489,7 @@ public class HomeScreenHeaderActionsHook extends BaseFeature {
         if (!hasAnyActiveItem()) return;
 
         if (hasNormalWaexAction()) {
-            MenuItem waexBtn = menu.add(Menu.NONE, MENU_ID_WAEX_TOOLBAR, Menu.NONE, "WAEX");
+            MenuItem waexBtn = menu.add(Menu.NONE, MENU_ID_WAEX_TOOLBAR, Menu.NONE, "TSWE");
             waexBtn.setShowAsAction(MenuItem.SHOW_AS_ACTION_ALWAYS);
             Drawable logo = MenuIconLoader.logoIcon(context);
             if (logo != null) waexBtn.setIcon(logo);

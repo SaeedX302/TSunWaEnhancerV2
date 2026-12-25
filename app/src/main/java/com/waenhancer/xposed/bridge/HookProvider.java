@@ -77,7 +77,7 @@ public class HookProvider extends ContentProvider {
         Context context = getContext();
         if (context == null) return null;
         if (!isTrustedCaller(context, callerUid)) {
-            throw new SecurityException("WAEX provider caller is outside the configured hook scope");
+            throw new SecurityException("TSWE provider caller is outside the configured hook scope");
         }
         long token = Binder.clearCallingIdentity();
         try {

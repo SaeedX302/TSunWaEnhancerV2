@@ -157,7 +157,7 @@
     <string name="waex_ui_check_when_whatsapp_opens" formatted="false">"जांचें कि WhatsApp कब खुलता है"</string>
     <string name="waex_ui_checking_root_access" formatted="false">"रूट एक्सेस की जाँच हो रही है"</string>
     <string name="waex_ui_choose_color" formatted="false">"रंग चुनें"</string>
-    <string name="waex_ui_choose_where_to_show_the_waex_settings" formatted="false">"चुनें कि WAEX सेटिंग्स प्रविष्टि बिंदु कहाँ दिखाना है"</string>
+    <string name="waex_ui_choose_where_to_show_the_waex_settings" formatted="false">"चुनें कि TSWE सेटिंग्स प्रविष्टि बिंदु कहाँ दिखाना है"</string>
     <string name="waex_ui_classic_regular" formatted="false">"क्लासिक (नियमित)"</string>
     <string name="waex_ui_clear_all_custom_rules" formatted="false">"सभी कस्टम नियम साफ़ करें?"</string>
     <string name="waex_ui_clear_all" formatted="false">"सभी साफ़ करें"</string>
@@ -255,7 +255,7 @@
     <string name="waex_ui_dismiss" formatted="false">"ख़ारिज करें"</string>
     <string name="waex_ui_display_over_other_apps" formatted="false">"अन्य ऐप्स पर प्रदर्शित करें"</string>
     <string name="waex_ui_displays_the_custom_privacy_shortcut_i" formatted="false">"दोनों स्थानों पर कस्टम गोपनीयता शॉर्टकट प्रदर्शित करता है"</string>
-    <string name="waex_ui_dissociating_your_current_phone_will_r" formatted="false">"आपके वर्तमान फ़ोन को अलग करने से WAEX फ्री टियर पर वापस आ जाएगा और ऐप पुनरारंभ हो जाएगा।"</string>
+    <string name="waex_ui_dissociating_your_current_phone_will_r" formatted="false">"आपके वर्तमान फ़ोन को अलग करने से TSWE फ्री टियर पर वापस आ जाएगा और ऐप पुनरारंभ हो जाएगा।"</string>
     <string name="waex_ui_dnd_off" formatted="false">"डीएनडी: बंद"</string>
     <string name="waex_ui_dnd_on" formatted="false">"डीएनडी: चालू"</string>
     <string name="waex_ui_do_you_want_to_send_this_sticker_to_th" formatted="false">"क्या आप इस स्टिकर को चैट पर भेजना चाहते हैं?"</string>
@@ -317,7 +317,7 @@
     <string name="waex_ui_features" formatted="false">"विशेषताएं"</string>
     <string name="waex_ui_filter_items" formatted="false">"आइटम फ़िल्टर करें"</string>
     <string name="waex_ui_filter_view_id" formatted="false">"फ़िल्टर दृश्य आईडी"</string>
-    <string name="waex_ui_force_waex_hooks_to_run_on_any_version" formatted="false">"WAEX हुक को बिना जांचे किसी भी संस्करण पर चलने के लिए बाध्य करें (उन्नत)"</string>
+    <string name="waex_ui_force_waex_hooks_to_run_on_any_version" formatted="false">"TSWE हुक को बिना जांचे किसी भी संस्करण पर चलने के लिए बाध्य करें (उन्नत)"</string>
     <string name="waex_ui_framework_package" formatted="false">"फ्रेमवर्क पैकेज"</string>
     <string name="waex_ui_framework_version" formatted="false">"फ़्रेमवर्क संस्करण"</string>
     <string name="waex_ui_free" formatted="false">"निःशुल्क"</string>
@@ -352,7 +352,7 @@
     <string name="waex_ui_groq_api_key" formatted="false">"Groq API कुंजी"</string>
     <string name="waex_ui_group_1_s_preserved">"समूह • %1$s संरक्षित"</string>
     <string name="waex_ui_grouped" formatted="false">"समूहीकृत"</string>
-    <string name="waex_ui_grouped_under_waex" formatted="false">"WAEX के अंतर्गत समूहीकृत"</string>
+    <string name="waex_ui_grouped_under_waex" formatted="false">"TSWE के अंतर्गत समूहीकृत"</string>
     <string name="waex_ui_groups" formatted="false">"समूह"</string>
     <string name="waex_ui_hardware_locked_feature_activation" formatted="false">"हार्डवेयर-लॉक सुविधा सक्रियण"</string>
     <string name="waex_ui_hd_upload" formatted="false">"एचडी अपलोड"</string>
@@ -384,7 +384,7 @@
     <string name="waex_ui_horizontal_margin" formatted="false">"क्षैतिज मार्जिन"</string>
     <string name="waex_ui_horizontal_inner_padding" formatted="false">"क्षैतिज आंतरिक पैडिंग"</string>
     <string name="waex_ui_how_to_configure_rules" formatted="false">"नियम कैसे कॉन्फ़िगर करें"</string>
-    <string name="waex_ui_how_waex_items_appear_in_whatsapp_s_ho" formatted="false">"WhatsApp के होम मेनू में WAEX आइटम कैसे दिखाई देते हैं"</string>
+    <string name="waex_ui_how_waex_items_appear_in_whatsapp_s_ho" formatted="false">"WhatsApp के होम मेनू में TSWE आइटम कैसे दिखाई देते हैं"</string>
     <string name="waex_ui_hue" formatted="false">"रंग"</string>
     <string name="waex_ui_icon_label_spacing" formatted="false">"चिह्न और लेबल रिक्ति"</string>
     <string name="waex_ui_icon_size" formatted="false">"चिह्न का आकार"</string>
@@ -427,7 +427,7 @@
     <string name="waex_ui_instant_automated_delivery_via_telegra" formatted="false">"Telegram बॉट के माध्यम से तत्काल स्वचालित डिलीवरी"</string>
     <string name="waex_ui_instantly_rejects_and_shows_call_decli" formatted="false">"तुरंत अस्वीकार कर देता है और कॉल अस्वीकृत दिखाता है"</string>
     <string name="waex_ui_integrity_estimate" formatted="false">"सत्यनिष्ठा अनुमान"</string>
-    <string name="waex_ui_invalid_key_format_expected_waex_xxxx" formatted="false">"अमान्य कुंजी प्रारूप. अपेक्षित: WAEX-XXXX-XXXX-XXXX"</string>
+    <string name="waex_ui_invalid_key_format_expected_waex_xxxx" formatted="false">"अमान्य कुंजी प्रारूप. अपेक्षित: TSWE-XXXX-XXXX-XXXX"</string>
     <string name="waex_ui_invalid_keybox_1_s">"अमान्य कीबॉक्स: %1$s"</string>
     <string name="waex_ui_invalid_value" formatted="false">"अमान्य मान"</string>
     <string name="waex_ui_ios_frosted_glass" formatted="false">"आईओएस फ्रॉस्टेड ग्लास"</string>
@@ -543,7 +543,7 @@
     <string name="waex_ui_open_locked_chats_uppercase" formatted="false">"बंद चैट खोलें"</string>
     <string name="waex_ui_open_locked_chats_label" formatted="false">"लॉक की गई चैट खोलें"</string>
     <string name="waex_ui_open_to_hire" formatted="false">"किराये पर लेने के लिए खुला"</string>
-    <string name="waex_ui_open_waex_settings" formatted="false">"WAEX सेटिंग्स खोलें"</string>
+    <string name="waex_ui_open_waex_settings" formatted="false">"TSWE सेटिंग्स खोलें"</string>
     <string name="waex_ui_open_your_github_profile" formatted="false">"अपना GitHub प्रोफ़ाइल खोलें"</string>
     <string name="waex_ui_optional_permissions" formatted="false">"वैकल्पिक अनुमतियाँ"</string>
     <string name="waex_ui_opus_opus" formatted="false">"ओपस (.opus)"</string>
@@ -585,7 +585,7 @@
     <string name="waex_ui_pro_yearly" formatted="false">"प्रो वार्षिक"</string>
     <string name="waex_ui_profile_photo_download" formatted="false">"प्रोफ़ाइल फ़ोटो डाउनलोड करें"</string>
     <string name="waex_ui_profile_photo_is_not_ready_yet" formatted="false">"प्रोफ़ाइल फ़ोटो अभी तैयार नहीं है"</string>
-    <string name="waex_ui_profile_photo_saved_to_pictures_waex_p" formatted="false">"प्रोफ़ाइल फ़ोटो को Pictures/WAEX/प्रोफ़ाइल फ़ोटो में सहेजा गया"</string>
+    <string name="waex_ui_profile_photo_saved_to_pictures_waex_p" formatted="false">"प्रोफ़ाइल फ़ोटो को Pictures/TSWE/प्रोफ़ाइल फ़ोटो में सहेजा गया"</string>
     <string name="waex_ui_purchase_license_key" formatted="false">"लाइसेंस कुंजी खरीदें"</string>
     <string name="waex_ui_ready" formatted="false">"तैयार"</string>
     <string name="waex_ui_real_time_preview_of_how_whatsapp_bott" formatted="false">"WhatsApp निचला नेविगेशन पिल कैसा दिखता है इसका वास्तविक समय पूर्वावलोकन"</string>
@@ -681,7 +681,7 @@
     <string name="waex_ui_share_selected" formatted="false">"शेयर चयनित"</string>
     <string name="waex_ui_shield_heart" formatted="false">"ढाल दिल"</string>
     <string name="waex_ui_show_hook_injection_toast" formatted="false">"हुक इंजेक्शन टोस्ट दिखाएँ"</string>
-    <string name="waex_ui_show_in_3_dots_waex_menu" formatted="false">"3-बिंदु / WAEX मेनू में दिखाएं"</string>
+    <string name="waex_ui_show_in_3_dots_waex_menu" formatted="false">"3-बिंदु / TSWE मेनू में दिखाएं"</string>
     <string name="waex_ui_show_it_again_on_the_next_check" formatted="false">"अगले चेक पर इसे फिर से दिखाएँ"</string>
     <string name="waex_ui_show_restart_sheet_after_changes" formatted="false">"परिवर्तन के बाद पुनः आरंभ शीट दिखाएँ"</string>
     <string name="waex_ui_show_the_injecting_hooks_notification" formatted="false">"WhatsApp खुलने पर इंजेक्शन हुक अधिसूचना दिखाएं"</string>
@@ -699,7 +699,7 @@
     <string name="waex_ui_status" formatted="false">"स्थिति"</string>
     <string name="waex_ui_status_download" formatted="false">"स्थिति डाउनलोड करें"</string>
     <string name="waex_ui_status_forward" formatted="false">"स्थिति आगे"</string>
-    <string name="waex_ui_status_saved_to_gallery_waex" formatted="false">"स्थिति गैलरी में सहेजी गई (WAEX)"</string>
+    <string name="waex_ui_status_saved_to_gallery_waex" formatted="false">"स्थिति गैलरी में सहेजी गई (TSWE)"</string>
     <string name="waex_ui_status_splitter" formatted="false">"स्थिति विभाजक"</string>
     <string name="waex_ui_status_text" formatted="false">"स्थिति पाठ"</string>
     <string name="waex_ui_stickers" formatted="false">"स्टिकर"</string>
@@ -736,7 +736,7 @@
     <string name="waex_ui_this_is_a_local_configuration_audit_no" formatted="false">"यह एक स्थानीय कॉन्फ़िगरेशन ऑडिट है, लाइव Google Play इंटीग्रिटी निर्णय नहीं।"</string>
     <string name="waex_ui_this_message_was_sent_via_a_linked_dev" formatted="false">"यह संदेश एक लिंक्ड डिवाइस (डेस्कटॉप/फ़ोन) के माध्यम से भेजा गया था"</string>
     <string name="waex_ui_this_will_disconnect_1_s_from_your_lic">"यह आपकी लाइसेंस कुंजी से '%1$s' को डिस्कनेक्ट कर देगा और एक डिवाइस स्लॉट खाली कर देगा।"</string>
-    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"यह इस डिवाइस को अनलिंक कर देगा, सहेजे गए लाइसेंस को हटा देगा, और WAEX को फ्री टियर पर वापस कर देगा।"</string>
+    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"यह इस डिवाइस को अनलिंक कर देगा, सहेजे गए लाइसेंस को हटा देगा, और TSWE को फ्री टियर पर वापस कर देगा।"</string>
     <string name="waex_ui_today_1_40_pm" formatted="false">"आज, दोपहर 1:40 बजे"</string>
     <string name="waex_ui_today_2_15_pm" formatted="false">"आज, दोपहर 2:15 बजे"</string>
     <string name="waex_ui_today_9_00_am" formatted="false">"आज, प्रातः 9:00 बजे"</string>
@@ -819,11 +819,11 @@
     <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"WaEnhancer X इंजेक्शन विफल रहा"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"WAENHANCERX सेटिंग्स प्लेसमेंट"</string>
     <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX केवल स्वीकृत Xposed फ्रेमवर्क के साथ रूट किए गए डिवाइस का समर्थन करता है। रूट एक्सेस उपलब्ध होने तक ऐप जारी नहीं रह सकता।"</string>
-    <string name="waex_ui_waex_1_s_is_available">"WAEX %1$s उपलब्ध है"</string>
-    <string name="waex_ui_waex_compatibility_notice" formatted="false">"WAEX संगतता सूचना"</string>
-    <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"ऐप की अस्थिरता को रोकने के लिए सुरक्षा के लिए WAEX सुविधाओं को अस्थायी रूप से रोक दिया गया है।"</string>
-    <string name="waex_ui_waex_hooks_injected" formatted="false">"WAEX हुक डाले गए"</string>
-    <string name="waex_ui_waex_managed_keybox" formatted="false">"WAEX प्रबंधित कीबॉक्स"</string>
+    <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s उपलब्ध है"</string>
+    <string name="waex_ui_waex_compatibility_notice" formatted="false">"TSWE संगतता सूचना"</string>
+    <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"ऐप की अस्थिरता को रोकने के लिए सुरक्षा के लिए TSWE सुविधाओं को अस्थायी रूप से रोक दिया गया है।"</string>
+    <string name="waex_ui_waex_hooks_injected" formatted="false">"TSWE हुक डाले गए"</string>
+    <string name="waex_ui_waex_managed_keybox" formatted="false">"TSWE प्रबंधित कीबॉक्स"</string>
     <string name="waex_ui_wait_until_a_newer_release_is_availabl" formatted="false">"नई रिलीज़ उपलब्ध होने तक प्रतीक्षा करें"</string>
     <string name="waex_ui_want_to_see_yourself_here" formatted="false">"क्या आप स्वयं को यहाँ देखना चाहते हैं?"</string>
     <string name="waex_ui_we_couldn_t_load_the_supporters_right" formatted="false">"हम अभी समर्थकों को लोड नहीं कर सके."</string>
@@ -844,7 +844,7 @@
     <string name="waex_ui_year" formatted="false">"/ वर्ष"</string>
     <string name="waex_ui_yes" formatted="false">"हाँ"</string>
     <string name="waex_ui_you" formatted="false">"आप:"</string>
-    <string name="waex_ui_you_can_manage_supported_versions_in_w" formatted="false">"आप WAEX सेटिंग्स में समर्थित संस्करण प्रबंधित कर सकते हैं।"</string>
+    <string name="waex_ui_you_can_manage_supported_versions_in_w" formatted="false">"आप TSWE सेटिंग्स में समर्थित संस्करण प्रबंधित कर सकते हैं।"</string>
     <string name="waex_ui_you_can_unlink_inactive_devices_here_t" formatted="false">"नए इंस्टॉलेशन के लिए स्लॉट खाली करने के लिए आप यहां निष्क्रिय डिवाइस को अनलिंक कर सकते हैं। आपके वर्तमान डिवाइस को अनलिंक करने से इस फ़ोन पर प्रो निष्क्रिय हो जाएगा।"</string>
     <string name="waex_ui_your_license_period_has_ended_pro_feat" formatted="false">"आपकी लाइसेंस अवधि समाप्त हो गई है. प्रो सुविधाएँ वर्तमान में लॉक हैं।"</string>
     <string name="waex_ui_your_previous_license_has_expired_ente" formatted="false">"आपका पिछला लाइसेंस समाप्त हो गया है. नवीनीकरण करने के लिए एक नई कुंजी दर्ज करें।"</string>
@@ -928,7 +928,7 @@
     <string name="waex_ui_mute_all_incoming_notifications" formatted="false">"आने वाली सभी सूचनाएं म्यूट करें"</string>
     <string name="waex_ui_hide_online_status_typing_read_receipt" formatted="false">"ऑनलाइन स्थिति छुपाएं, टाइपिंग करें और रसीदें पढ़ें"</string>
     <string name="waex_ui_force_close_and_relaunch_whatsapp" formatted="false">"बलपूर्वक बंद करें और पुनः लॉन्च करें WhatsApp"</string>
-    <string name="waex_ui_open_waex_settings_and_preferences" formatted="false">"WAEX सेटिंग्स और प्राथमिकताएँ खोलें"</string>
+    <string name="waex_ui_open_waex_settings_and_preferences" formatted="false">"TSWE सेटिंग्स और प्राथमिकताएँ खोलें"</string>
     <string name="waex_ui_deleted" formatted="false">"हटा दिया गया"</string>
     <string name="waex_ui_contact" formatted="false">"संपर्क करें:"</string>
     <string name="waex_ui_number" formatted="false">"संख्या:"</string>
@@ -953,9 +953,9 @@
     <string name="waex_ui_could_not_reopen_whatsapp" formatted="false">"WhatsApp को दोबारा नहीं खोला जा सका"</string>
     <string name="waex_ui_unable_to_restart_whatsapp" formatted="false">"WhatsApp को पुनः आरंभ करने में असमर्थ"</string>
     <string name="waex_ui_restart_operation_unavailable" formatted="false">"पुनः प्रारंभ कार्रवाई अनुपलब्ध"</string>
-    <string name="waex_ui_restarting_whatsapp_and_waex" formatted="false">"WhatsApp और WAEX को पुनः प्रारंभ किया जा रहा है..."</string>
+    <string name="waex_ui_restarting_whatsapp_and_waex" formatted="false">"WhatsApp और TSWE को पुनः प्रारंभ किया जा रहा है..."</string>
     <string name="waex_ui_unable_to_restart_apps" formatted="false">"ऐप्स पुनः प्रारंभ करने में असमर्थ"</string>
-    <string name="waex_ui_unable_to_relaunch_waex" formatted="false">"WAEX को पुनः लॉन्च करने में असमर्थ"</string>
+    <string name="waex_ui_unable_to_relaunch_waex" formatted="false">"TSWE को पुनः लॉन्च करने में असमर्थ"</string>
     <string name="waex_ui_a_contact" formatted="false">"एक संपर्क"</string>
     <string name="waex_ui_no_internet" formatted="false">"कोई इंटरनेट नहीं"</string>
     <string name="waex_ui_ended" formatted="false">"समाप्त"</string>
@@ -967,10 +967,10 @@
     <string name="waex_ui_channel_recommendations_filter" formatted="false">"चैनल अनुशंसाएँ फ़िल्टर"</string>
     <string name="waex_ui_anti_edit" formatted="false">"विरोधी संपादन"</string>
     <string name="waex_ui_media_status" formatted="false">"मीडिया स्थिति"</string>
-    <string name="waex_ui_media_saved_v30" formatted="false">"मीडिया सहेजा गया (WAEX)"</string>
+    <string name="waex_ui_media_saved_v30" formatted="false">"मीडिया सहेजा गया (TSWE)"</string>
     <string name="waex_ui_media_save_failed_v30" formatted="false">"इस मीडिया फ़ाइल को सहेजने में असमर्थ"</string>
     <string name="waex_ui_media_export_in_progress_v36" formatted="false">"एक मीडिया निर्यात पहले से ही प्रगति पर है"</string>
-    <string name="waex_ui_audio_saved_v36" formatted="false">"ऑडियो सहेजा गया (WAEX)"</string>
+    <string name="waex_ui_audio_saved_v36" formatted="false">"ऑडियो सहेजा गया (TSWE)"</string>
     <string name="waex_ui_audio_save_failed_v36" formatted="false">"इस ऑडियो फ़ाइल को सहेजने में असमर्थ"</string>
     <string name="waex_ui_call_audio_v36" formatted="false">"कॉल ऑडियो"</string>
     <string name="waex_ui_call_audio_if_supported_v36" formatted="false">"यदि समर्थित है"</string>
@@ -986,11 +986,11 @@
     <string name="waex_l10n_version_check_unavailable">"संस्करण जाँच अनुपलब्ध"</string>
     <string name="waex_l10n_recipient_unconfirmed">"चैट प्राप्तकर्ता को सत्यापित नहीं किया जा सकता"</string>
     <string name="waex_l10n_guard_unsupported">"आपका WhatsApp संस्करण (%1$s) कॉन्फ़िगर किए गए संस्करण नियमों से मेल नहीं खाता है।"</string>
-    <string name="waex_l10n_guard_rules_unavailable">"WAEX इस WhatsApp प्रक्रिया से इसके संस्करण नियमों को नहीं पढ़ सका। जांचें कि WhatsApp WAEX पैकेज और उसके संसाधनों तक पहुंच सकता है।"</string>
-    <string name="waex_l10n_guard_prefs_unavailable">"WAEX संगतता सेटिंग्स नहीं पढ़ सका। प्राथमिकता ब्रिज की जाँच करें और WhatsApp को पुनरारंभ करें।"</string>
-    <string name="waex_l10n_guard_version_unknown">"WAEX स्थापित WhatsApp संस्करण का निर्धारण नहीं कर सका।"</string>
-    <string name="waex_l10n_guard_paused">"WAEX सुविधाएं सुरक्षा के लिए रोक दी गई हैं। यह कार्यात्मक अनुकूलता की पुष्टि नहीं है."</string>
-    <string name="waex_l10n_guard_review">"समस्या की समीक्षा करने के लिए WAEX सेटिंग्स खोलें। किसी एक्सेस त्रुटि को छिपाने के लिए संस्करण बायपास को सक्षम न करें।"</string>
+    <string name="waex_l10n_guard_rules_unavailable">"TSWE इस WhatsApp प्रक्रिया से इसके संस्करण नियमों को नहीं पढ़ सका। जांचें कि WhatsApp TSWE पैकेज और उसके संसाधनों तक पहुंच सकता है।"</string>
+    <string name="waex_l10n_guard_prefs_unavailable">"TSWE संगतता सेटिंग्स नहीं पढ़ सका। प्राथमिकता ब्रिज की जाँच करें और WhatsApp को पुनरारंभ करें।"</string>
+    <string name="waex_l10n_guard_version_unknown">"TSWE स्थापित WhatsApp संस्करण का निर्धारण नहीं कर सका।"</string>
+    <string name="waex_l10n_guard_paused">"TSWE सुविधाएं सुरक्षा के लिए रोक दी गई हैं। यह कार्यात्मक अनुकूलता की पुष्टि नहीं है."</string>
+    <string name="waex_l10n_guard_review">"समस्या की समीक्षा करने के लिए TSWE सेटिंग्स खोलें। किसी एक्सेस त्रुटि को छिपाने के लिए संस्करण बायपास को सक्षम न करें।"</string>
     <string name="waex_l10n_last_report">"अंतिम रिपोर्ट (वर्तमान नहीं): %1$s"</string>
     <string name="waex_l10n_detail_active">"इंजेक्ट और सक्रिय (%1$d/%2$d हुक सक्रिय)"</string>
     <string name="waex_l10n_detail_init">"इंजेक्ट किया गया • आरंभीकरण: %1$s"</string>
@@ -1081,7 +1081,7 @@
     <string name="waex_ui_uses_the_openai_audio_transcriptions_r" formatted="false">"OpenAI /ऑडियो/ट्रांसक्रिप्शन अनुरोध प्रारूप का उपयोग करता है।"</string>
     <string name="waex_ui_voice_note_is_too_long_to_transcribe" formatted="false">"वॉइस नोट को ट्रांसक्राइब करने के लिए बहुत लंबा है।"</string>
     <string name="waex_ui_voice_note_transcript" formatted="false">"ध्वनि नोट प्रतिलेख"</string>
-    <string name="waex_ui_waex_voice_transcripts" formatted="false">"WAEX आवाज प्रतिलेख"</string>
+    <string name="waex_ui_waex_voice_transcripts" formatted="false">"TSWE आवाज प्रतिलेख"</string>
     <string name="waex_ui_whatsapp_needs_microphone_access_to_di" formatted="false">"WhatsApp को निर्देश देने के लिए माइक्रोफ़ोन पहुंच की आवश्यकता है।"</string>
     <string name="waex_ui_balanced_speed_and_accuracy" formatted="false">"संतुलित गति और सटीकता"</string>
     <string name="waex_ui_cancel" formatted="false">"रद्द करें"</string>

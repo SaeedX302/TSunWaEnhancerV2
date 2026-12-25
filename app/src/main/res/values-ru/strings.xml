@@ -33,7 +33,7 @@
     <string name="nav_search">Поиск</string>
     <string name="module_settings_title">Настройки модуля</string>
     <string name="app_theme_title">Тема приложения</string>
-    <string name="app_theme_desc">Выберите, как будет выглядеть WAEX</string>
+    <string name="app_theme_desc">Выберите, как будет выглядеть TSWE</string>
     <string name="choose_app_theme">Выберите тему приложения</string>
     <string name="theme_follow_system">Следовать за системой</string>
     <string name="theme_light">Свет</string>
@@ -154,7 +154,7 @@
     <string name="feat_show_dndmode_desc">Показывать кнопку режима «Не беспокоить» на панели инструментов главного экрана.</string>
     <string name="feat_restartbutton_title">Включить кнопку перезагрузки</string>
     <string name="feat_restartbutton_desc">Добавьте кнопку на главный экран для перезапуска приложения.</string>
-    <string name="feat_open_wae_title">Кнопка включения WAEX</string>
+    <string name="feat_open_wae_title">Кнопка включения TSWE</string>
     <string name="feat_open_wae_desc">Добавьте кнопку на главный экран или в настройки WhatsApp, чтобы открыть Wa Enhancer.</string>
     <string name="feat_message_bomber_title">Бомбардировщик сообщений</string>
     <string name="feat_message_bomber_desc">Отправьте короткую последовательность сообщений с задержкой из чата WhatsApp.</string>
@@ -440,7 +440,7 @@
     <string name="waex_ui_github_rate_limited_desc" formatted="false">Достигнут лимит API GitHub. Потяните вниз для обновления или повторите попытку через несколько минут.</string>
     <string name="waex_ui_native_igstatus" formatted="false">Нативный IGStatus</string>
     <string name="waex_ui_network_timeout_message" formatted="false">Время ожидания запроса истекло. Проверьте подключение и повторите попытку.</string>
-    <string name="waex_ui_network_unreachable_message" formatted="false">WAEX не удалось связаться со службой. Проверьте подключение и повторите попытку.</string>
+    <string name="waex_ui_network_unreachable_message" formatted="false">TSWE не удалось связаться со службой. Проверьте подключение и повторите попытку.</string>
     <string name="waex_ui_show_as_deleted" formatted="false">Показывать как удаленное сообщение</string>
     <string name="waex_ui_show_as_deleted_desc" formatted="false">Отображать удаленные сообщения в нативном стиле WhatsApp для удаленных сообщений</string>
 </resources>

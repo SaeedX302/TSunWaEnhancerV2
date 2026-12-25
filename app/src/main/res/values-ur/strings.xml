@@ -33,7 +33,7 @@
     <string name="nav_search">تلاش کریں۔</string>
     <string name="module_settings_title">ماڈیول کی ترتیبات</string>
     <string name="app_theme_title">ایپ تھیم</string>
-    <string name="app_theme_desc">منتخب کریں کہ WAEX کیسا لگتا ہے۔</string>
+    <string name="app_theme_desc">منتخب کریں کہ TSWE کیسا لگتا ہے۔</string>
     <string name="choose_app_theme">ایپ تھیم کا انتخاب کریں۔</string>
     <string name="theme_follow_system">نظام کی پیروی کریں۔</string>
     <string name="theme_light">روشنی</string>
@@ -154,7 +154,7 @@
     <string name="feat_show_dndmode_desc">ہوم اسکرین ٹول بار پر ڈی این ڈی موڈ کے لیے بٹن دکھائیں۔</string>
     <string name="feat_restartbutton_title">ری اسٹارٹ بٹن کو فعال کریں۔</string>
     <string name="feat_restartbutton_desc">ایپ کو دوبارہ شروع کرنے کے لیے ہوم اسکرین میں بٹن شامل کریں۔</string>
-    <string name="feat_open_wae_title">WAEX بٹن کو فعال کریں۔</string>
+    <string name="feat_open_wae_title">TSWE بٹن کو فعال کریں۔</string>
     <string name="feat_open_wae_desc">Wa Enhancer کھولنے کے لیے ہوم اسکرین یا واٹس ایپ سیٹنگز میں بٹن شامل کریں۔</string>
     <string name="feat_message_bomber_title">پیغام بمبار</string>
     <string name="feat_message_bomber_desc">واٹس ایپ چیٹ کے اندر سے پیغامات کی ایک مختصر، تاخیر سے ترتیب بھیجیں</string>
@@ -440,7 +440,7 @@
     <string name="waex_ui_github_rate_limited_desc" formatted="false">GitHub API کی حد پوری ہو گئی۔ تازہ دم کرنے کے لیے نیچے کھینچیں یا چند منٹ بعد کوشش کریں۔</string>
     <string name="waex_ui_native_igstatus" formatted="false">Native IGStatus</string>
     <string name="waex_ui_network_timeout_message" formatted="false">درخواست میں بہت زیادہ وقت لگا۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
-    <string name="waex_ui_network_unreachable_message" formatted="false">WAEX سروس تک رسائی حاصل نہیں کر سکا۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="waex_ui_network_unreachable_message" formatted="false">TSWE سروس تک رسائی حاصل نہیں کر سکا۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
     <string name="waex_ui_show_as_deleted" formatted="false">حذف شدہ پیغام کے طور پر دکھائیں</string>
     <string name="waex_ui_show_as_deleted_desc" formatted="false">حذف شدہ پیغامات کو واٹس ایپ کے مقامی ڈیلیٹڈ میسج لے آؤٹ کے ساتھ دکھائیں</string>
 </resources>

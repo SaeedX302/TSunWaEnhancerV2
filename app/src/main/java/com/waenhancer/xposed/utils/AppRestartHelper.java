@@ -163,7 +163,7 @@ public final class AppRestartHelper {
         if (context == null || !RESTART_PENDING.compareAndSet(false, true)) return;
         final Context appContext = context.getApplicationContext() != null
                 ? context.getApplicationContext() : context;
-        toast(appContext, UiText.get(R.string.waex_ui_restarting_whatsapp_and_waex, "Restarting WhatsApp and WAEX..."));
+        toast(appContext, UiText.get(R.string.waex_ui_restarting_whatsapp_and_waex, "Restarting WhatsApp and TSWE..."));
 
         try {
             EXECUTOR.execute(() -> {
@@ -251,7 +251,7 @@ public final class AppRestartHelper {
                     .getLaunchIntentForPackage(context.getPackageName());
             if (launchIntent == null || launchIntent.getComponent() == null) {
                 RESTART_PENDING.set(false);
-                toast(context, UiText.get(R.string.waex_ui_unable_to_relaunch_waex, "Unable to relaunch WAEX"));
+                toast(context, UiText.get(R.string.waex_ui_unable_to_relaunch_waex, "Unable to relaunch TSWE"));
                 return;
             }
             Intent restartIntent = Intent.makeRestartActivityTask(launchIntent.getComponent());
@@ -264,7 +264,7 @@ public final class AppRestartHelper {
             AlarmManager alarmManager = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
             if (alarmManager == null) {
                 RESTART_PENDING.set(false);
-                toast(context, UiText.get(R.string.waex_ui_unable_to_relaunch_waex, "Unable to relaunch WAEX"));
+                toast(context, UiText.get(R.string.waex_ui_unable_to_relaunch_waex, "Unable to relaunch TSWE"));
                 return;
             }
             alarmManager.set(
@@ -276,7 +276,7 @@ public final class AppRestartHelper {
             System.exit(0);
         } catch (Throwable error) {
             RESTART_PENDING.set(false);
-            toast(context, UiText.get(R.string.waex_ui_unable_to_relaunch_waex, "Unable to relaunch WAEX"));
+            toast(context, UiText.get(R.string.waex_ui_unable_to_relaunch_waex, "Unable to relaunch TSWE"));
         }
     }
 

@@ -315,7 +315,7 @@ fun BootloaderSpooferScreen() {
                     color = colors.primary
                 )
                 KeyboxSourceOption(
-                    title = UiText.get(R.string.waex_ui_waex_managed_keybox, "WAEX managed keybox"),
+                    title = UiText.get(R.string.waex_ui_waex_managed_keybox, "TSWE managed keybox"),
                     description = if (managedReady) {
                         UiText.get(
                             R.string.waex_ui_validated_and_stored_privately_updated,
@@ -789,7 +789,7 @@ private fun ModuleCombinationsSheet(onDismiss: () -> Unit) {
                 ) {
                     Icon(WaexIcons.Info, contentDescription = null, modifier = Modifier.size(20.dp))
                     Text(
-                        UiText.get(R.string.waex_ui_combo_whatsapp_note, "WAEX's own keybox already covers WhatsApp in its own process. Tricky Store is only needed if you also want system-wide hardware attestation for other apps."),
+                        UiText.get(R.string.waex_ui_combo_whatsapp_note, "TSWE's own keybox already covers WhatsApp in its own process. Tricky Store is only needed if you also want system-wide hardware attestation for other apps."),
                         style = typography.bodyMd,
                         color = colors.onSurface
                     )

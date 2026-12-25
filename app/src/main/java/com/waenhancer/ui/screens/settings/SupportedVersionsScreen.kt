@@ -285,7 +285,7 @@ fun SupportedVersionsScreen() {
                                     fontWeight = FontWeight.SemiBold
                                 )
                                 Text(
-                                    text = UiText.get(R.string.waex_ui_force_waex_hooks_to_run_on_any_version, "Force WAEX hooks to run on any version without checking (Advanced)"),
+                                    text = UiText.get(R.string.waex_ui_force_waex_hooks_to_run_on_any_version, "Force TSWE hooks to run on any version without checking (Advanced)"),
                                     style = typography.labelSm,
                                     color = colors.onSurfaceVariant
                                 )

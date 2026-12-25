@@ -41,7 +41,7 @@ C={
  'restart prompt isolated': 'RestartPromptController.initialize(bridgeClient);' in main and 'Restart prompt setup failed:' in main,
  'update sheet isolated': 'WhatsAppUpdateSheet.init(bridgeClient);' in main and 'WhatsApp update-sheet setup failed:' in main,
  'injection toast isolated': 'showInjectionToastOnFirstVisibleActivity();' in main and 'Injection toast unavailable:' in main,
- 'visible-activity toast retained': ('import android.app.Activity;' in main and 'public void onActivityResumed(Activity activity)' in main and '"WAEX hooks injected"' in main),
+ 'visible-activity toast retained': ('import android.app.Activity;' in main and 'public void onActivityResumed(Activity activity)' in main and '"TSWE hooks injected"' in main),
  'toast listener removed': 'ActivityTracker.removeListener(this);' in main,
  'toast per-process bound': 'INJECTION_TOAST_SHOWN.compareAndSet(false, true)' in main,
  'typed styles registry retained': all(name in registry for name in ('CustomDpiHook.class', 'ChatFilterDisplayHook.class', 'HideHomeTabsHook.class', 'CssThemeHook.class')),

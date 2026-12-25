@@ -248,46 +248,18 @@ fun AboutScreen() {
     val coroutineScope = rememberCoroutineScope()
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
-    // Fetch Contributors
+    // Contributors: TSun Enhancer credits only Saeed.
     LaunchedEffect(Unit) {
-        withContext(Dispatchers.IO) {
-            val prefs = PreferenceStores.cacheStore(context, PreferenceStores.GITHUB_API_CACHE)
-            val lastFetch = prefs.getLong("last_fetch", 0)
-            val cachedJson = prefs.getString("contributors_json", null)
-
-            if (cachedJson != null && (System.currentTimeMillis() - lastFetch < 3600000)) {
-                parseContributors(cachedJson, contributors)
-                withContext(Dispatchers.Main) { isLoadingContributors = false }
-                return@withContext
-            }
-
-            val client = OkHttpClient()
-            val request = Request.Builder()
-                .url("https://api.github.com/repos/WaEnhancerX/WaEnhancerX/contributors")
-                .header("User-Agent", "WaEnhancerX-App")
-                .header(UiText.get(R.string.waex_ui_accept, "Accept"), "application/vnd.github.v3+json")
-                .build()
-
-            try {
-                val response = client.newCall(request).execute()
-                if (response.isSuccessful && response.body != null) {
-                    val json = response.body!!.string()
-                    prefs.edit()
-                        .putLong("last_fetch", System.currentTimeMillis())
-                        .putString("contributors_json", json)
-                        .apply()
-                    parseContributors(json, contributors)
-                } else if (cachedJson != null) {
-                    parseContributors(cachedJson, contributors)
-                }
-            } catch (e: Exception) {
-                if (cachedJson != null) {
-                    parseContributors(cachedJson, contributors)
-                }
-            } finally {
-                withContext(Dispatchers.Main) { isLoadingContributors = false }
-            }
-        }
+        contributors.clear()
+        contributors.add(
+            GitHubContributor(
+                login = "SaeedX302",
+                avatarUrl = "https://github.com/SaeedX302.png",
+                htmlUrl = "https://github.com/SaeedX302",
+                contributions = 0
+            )
+        )
+        isLoadingContributors = false
     }
 
     // Function to load profile

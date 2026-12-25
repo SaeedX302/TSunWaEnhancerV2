@@ -157,7 +157,7 @@
     <string name="waex_ui_check_when_whatsapp_opens" formatted="false">"WhatsApp açıldığında kontrol et"</string>
     <string name="waex_ui_checking_root_access" formatted="false">"Root erişimi kontrol ediliyor"</string>
     <string name="waex_ui_choose_color" formatted="false">"Renk Seç"</string>
-    <string name="waex_ui_choose_where_to_show_the_waex_settings" formatted="false">"WAEX ayarlar giriş noktasını nerede göstereceğini seç"</string>
+    <string name="waex_ui_choose_where_to_show_the_waex_settings" formatted="false">"TSWE ayarlar giriş noktasını nerede göstereceğini seç"</string>
     <string name="waex_ui_classic_regular" formatted="false">"Klasik (Normal)"</string>
     <string name="waex_ui_clear_all_custom_rules" formatted="false">"Tüm Özel Kurallar Temizlensin mi?"</string>
     <string name="waex_ui_clear_all" formatted="false">"Tümünü Temizle"</string>
@@ -255,7 +255,7 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_ui_dismiss" formatted="false">"Kapat"</string>
     <string name="waex_ui_display_over_other_apps" formatted="false">"Diğer Uygulamaların Üzerinde Göster"</string>
     <string name="waex_ui_displays_the_custom_privacy_shortcut_i" formatted="false">"Özel gizlilik kısayolunu her iki yerde de gösterir"</string>
-    <string name="waex_ui_dissociating_your_current_phone_will_r" formatted="false">"Mevcut telefonun bağlantısını kesmek, WAEX öğesini Ücretsiz seviyeye düşürecek ve uygulamayı yeniden başlatacaktır."</string>
+    <string name="waex_ui_dissociating_your_current_phone_will_r" formatted="false">"Mevcut telefonun bağlantısını kesmek, TSWE öğesini Ücretsiz seviyeye düşürecek ve uygulamayı yeniden başlatacaktır."</string>
     <string name="waex_ui_dnd_off" formatted="false">"Rahatsız Etme: KAPALI"</string>
     <string name="waex_ui_dnd_on" formatted="false">"Rahatsız Etme: AÇIK"</string>
     <string name="waex_ui_do_you_want_to_send_this_sticker_to_th" formatted="false">"Bu çıkartmayı sohbete göndermek istiyor musunuz?"</string>
@@ -317,7 +317,7 @@ Ekstra: mesaj:Otomatik cevabınız burada"</string>
     <string name="waex_ui_features" formatted="false">"Özellikler"</string>
     <string name="waex_ui_filter_items" formatted="false">"Öğe Filtrele"</string>
     <string name="waex_ui_filter_view_id" formatted="false">"Görünüm ID'sini Filtrele"</string>
-    <string name="waex_ui_force_waex_hooks_to_run_on_any_version" formatted="false">"Herhangi bir sürümde WAEX kancalarını çalıştırmak için kontrol etmeden zorla (Gelişmiş)"</string>
+    <string name="waex_ui_force_waex_hooks_to_run_on_any_version" formatted="false">"Herhangi bir sürümde TSWE kancalarını çalıştırmak için kontrol etmeden zorla (Gelişmiş)"</string>
     <string name="waex_ui_framework_package" formatted="false">"Çerçeve paketi"</string>
     <string name="waex_ui_framework_version" formatted="false">"Çerçeve sürümü"</string>
     <string name="waex_ui_free" formatted="false">"Ücretsiz"</string>
@@ -352,7 +352,7 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_ui_groq_api_key" formatted="false">"Groq API Anahtarı"</string>
     <string name="waex_ui_group_1_s_preserved">"Grup • %1$s korundu"</string>
     <string name="waex_ui_grouped" formatted="false">"Gruplandırıldı"</string>
-    <string name="waex_ui_grouped_under_waex" formatted="false">"WAEX altında gruplanmış"</string>
+    <string name="waex_ui_grouped_under_waex" formatted="false">"TSWE altında gruplanmış"</string>
     <string name="waex_ui_groups" formatted="false">"Gruplar"</string>
     <string name="waex_ui_hardware_locked_feature_activation" formatted="false">"Donanım kilitli özellik aktivasyonu"</string>
     <string name="waex_ui_hd_upload" formatted="false">"HD Yükleme"</string>
@@ -384,7 +384,7 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_ui_horizontal_margin" formatted="false">"Yatay Kenar Boşluğu"</string>
     <string name="waex_ui_horizontal_inner_padding" formatted="false">"Yatay İç Dolgu"</string>
     <string name="waex_ui_how_to_configure_rules" formatted="false">"Kurallar Nasıl Yapılandırılır"</string>
-    <string name="waex_ui_how_waex_items_appear_in_whatsapp_s_ho" formatted="false">"WAEX öğelerinin WhatsApp'in ana menüsünde nasıl göründüğü"</string>
+    <string name="waex_ui_how_waex_items_appear_in_whatsapp_s_ho" formatted="false">"TSWE öğelerinin WhatsApp'in ana menüsünde nasıl göründüğü"</string>
     <string name="waex_ui_hue" formatted="false">"Renk Tonu"</string>
     <string name="waex_ui_icon_label_spacing" formatted="false">"Simge &amp; Etiket Aralığı"</string>
     <string name="waex_ui_icon_size" formatted="false">"Simge Boyutu"</string>
@@ -427,7 +427,7 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_ui_instant_automated_delivery_via_telegra" formatted="false">"Anında otomatik teslimat Telegram botu ile"</string>
     <string name="waex_ui_instantly_rejects_and_shows_call_decli" formatted="false">"Hemen reddeder ve aramanın reddedildiğini gösterir"</string>
     <string name="waex_ui_integrity_estimate" formatted="false">"Bütünlük Tahmini"</string>
-    <string name="waex_ui_invalid_key_format_expected_waex_xxxx" formatted="false">"Geçersiz anahtar formatı. Beklenen: WAEX-XXXX-XXXX-XXXX"</string>
+    <string name="waex_ui_invalid_key_format_expected_waex_xxxx" formatted="false">"Geçersiz anahtar formatı. Beklenen: TSWE-XXXX-XXXX-XXXX"</string>
     <string name="waex_ui_invalid_keybox_1_s">"Geçersiz keybox: %1$s"</string>
     <string name="waex_ui_invalid_value" formatted="false">"Geçersiz değer"</string>
     <string name="waex_ui_ios_frosted_glass" formatted="false">"iOS Buzlu Cam"</string>
@@ -543,7 +543,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_open_locked_chats_uppercase" formatted="false">"KİLİTLİ SOHBETLERİ AÇ"</string>
     <string name="waex_ui_open_locked_chats_label" formatted="false">"Kilidi açılmış sohbetleri aç"</string>
     <string name="waex_ui_open_to_hire" formatted="false">"İşe aç"</string>
-    <string name="waex_ui_open_waex_settings" formatted="false">"WAEX Ayarlarını aç"</string>
+    <string name="waex_ui_open_waex_settings" formatted="false">"TSWE Ayarlarını aç"</string>
     <string name="waex_ui_open_your_github_profile" formatted="false">"GitHub profilinizi aç"</string>
     <string name="waex_ui_optional_permissions" formatted="false">"İsteğe Bağlı İzinler"</string>
     <string name="waex_ui_opus_opus" formatted="false">"Opus (.opus)"</string>
@@ -585,7 +585,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_pro_yearly" formatted="false">"Pro Yıllık"</string>
     <string name="waex_ui_profile_photo_download" formatted="false">"Profil Fotoğrafı İndir"</string>
     <string name="waex_ui_profile_photo_is_not_ready_yet" formatted="false">"Profil fotoğrafı henüz hazır değil"</string>
-    <string name="waex_ui_profile_photo_saved_to_pictures_waex_p" formatted="false">"Profil fotoğrafı Pictures/WAEX/Profile Photos klasörüne kaydedildi"</string>
+    <string name="waex_ui_profile_photo_saved_to_pictures_waex_p" formatted="false">"Profil fotoğrafı Pictures/TSWE/Profile Photos klasörüne kaydedildi"</string>
     <string name="waex_ui_purchase_license_key" formatted="false">"Lisans Anahtarı Satın Al"</string>
     <string name="waex_ui_ready" formatted="false">"Hazır"</string>
     <string name="waex_ui_real_time_preview_of_how_whatsapp_bott" formatted="false">"WhatsApp alt gezinti butonunun gerçek zamanlı önizlemesi"</string>
@@ -681,7 +681,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_share_selected" formatted="false">"Seçilenleri paylaş"</string>
     <string name="waex_ui_shield_heart" formatted="false">"Kalkan Kalp"</string>
     <string name="waex_ui_show_hook_injection_toast" formatted="false">"Kanca enjeksiyon toast'ını göster"</string>
-    <string name="waex_ui_show_in_3_dots_waex_menu" formatted="false">"3 nokta / WAEX menüsünde göster"</string>
+    <string name="waex_ui_show_in_3_dots_waex_menu" formatted="false">"3 nokta / TSWE menüsünde göster"</string>
     <string name="waex_ui_show_it_again_on_the_next_check" formatted="false">"Bir sonraki kontrolde tekrar göster"</string>
     <string name="waex_ui_show_restart_sheet_after_changes" formatted="false">"Değişikliklerden sonra yeniden başlat sayfasını göster"</string>
     <string name="waex_ui_show_the_injecting_hooks_notification" formatted="false">"WhatsApp açıldığında enjeksiyon kancaları bildirimini göster"</string>
@@ -699,7 +699,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_status" formatted="false">"Durum"</string>
     <string name="waex_ui_status_download" formatted="false">"Durum İndir"</string>
     <string name="waex_ui_status_forward" formatted="false">"Durum İlet"</string>
-    <string name="waex_ui_status_saved_to_gallery_waex" formatted="false">"Durum Galeriye kaydedildi (WAEX)"</string>
+    <string name="waex_ui_status_saved_to_gallery_waex" formatted="false">"Durum Galeriye kaydedildi (TSWE)"</string>
     <string name="waex_ui_status_splitter" formatted="false">"Durum Bölücü"</string>
     <string name="waex_ui_status_text" formatted="false">"Durum Metni"</string>
     <string name="waex_ui_stickers" formatted="false">"Çıkartmalar"</string>
@@ -736,7 +736,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_this_is_a_local_configuration_audit_no" formatted="false">"Bu yerel bir yapılandırma denetimidir, canlı bir Google Play Bütünlük kararı değildir."</string>
     <string name="waex_ui_this_message_was_sent_via_a_linked_dev" formatted="false">"Bu mesaj, Bağlı Bir Cihaz (Masaüstü/Telefon) aracılığıyla gönderildi"</string>
     <string name="waex_ui_this_will_disconnect_1_s_from_your_lic">"Bu, '%1$s' cihazını lisans anahtarınızdan ayıracak ve bir cihaz yuvasını boşaltacaktır."</string>
-    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"Bu, bu cihazın bağlantısını kesecek, kaydedilmiş lisansı kaldıracak ve WAEX'i Ücretsiz seviyeye döndürecektir."</string>
+    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"Bu, bu cihazın bağlantısını kesecek, kaydedilmiş lisansı kaldıracak ve TSWE'i Ücretsiz seviyeye döndürecektir."</string>
     <string name="waex_ui_today_1_40_pm" formatted="false">"Bugün, 13:40"</string>
     <string name="waex_ui_today_2_15_pm" formatted="false">"Bugün, 14:15"</string>
     <string name="waex_ui_today_9_00_am" formatted="false">"Bugün, 09:00"</string>
@@ -819,11 +819,11 @@ Güncellendi: %1$s"</string>
     <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"WaEnhancer X enjeksiyonu başarısız oldu"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"WAENHANCERX AYAR YERLEŞİMİ"</string>
     <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX yalnızca onaylı Xposed çerçevesine sahip rootlu cihazları destekler. Root erişimi sağlanana kadar uygulama devam edemez."</string>
-    <string name="waex_ui_waex_1_s_is_available">"WAEX %1$s kullanılabilir"</string>
-    <string name="waex_ui_waex_compatibility_notice" formatted="false">"WAEX Uyumluluk Bildirimi"</string>
-    <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"WAEX özellikleri, uygulama kararsızlığını önlemek için güvenlik amacıyla geçici olarak duraklatıldı."</string>
-    <string name="waex_ui_waex_hooks_injected" formatted="false">"WAEX kancaları enjekte edildi"</string>
-    <string name="waex_ui_waex_managed_keybox" formatted="false">"WAEX yönetilen anahtar kutusu"</string>
+    <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s kullanılabilir"</string>
+    <string name="waex_ui_waex_compatibility_notice" formatted="false">"TSWE Uyumluluk Bildirimi"</string>
+    <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"TSWE özellikleri, uygulama kararsızlığını önlemek için güvenlik amacıyla geçici olarak duraklatıldı."</string>
+    <string name="waex_ui_waex_hooks_injected" formatted="false">"TSWE kancaları enjekte edildi"</string>
+    <string name="waex_ui_waex_managed_keybox" formatted="false">"TSWE yönetilen anahtar kutusu"</string>
     <string name="waex_ui_wait_until_a_newer_release_is_availabl" formatted="false">"Daha yeni bir sürüm mevcut olana kadar bekleyin"</string>
     <string name="waex_ui_want_to_see_yourself_here" formatted="false">"Kendinizi burada görmek ister misiniz?"</string>
     <string name="waex_ui_we_couldn_t_load_the_supporters_right" formatted="false">"Şu anda destekçileri yükleyemedik."</string>
@@ -844,7 +844,7 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_ui_year" formatted="false">"/ Yıl"</string>
     <string name="waex_ui_yes" formatted="false">"Evet"</string>
     <string name="waex_ui_you" formatted="false">"Sen:"</string>
-    <string name="waex_ui_you_can_manage_supported_versions_in_w" formatted="false">"Desteklenen sürümleri WAEX ayarlarından yönetebilirsiniz."</string>
+    <string name="waex_ui_you_can_manage_supported_versions_in_w" formatted="false">"Desteklenen sürümleri TSWE ayarlarından yönetebilirsiniz."</string>
     <string name="waex_ui_you_can_unlink_inactive_devices_here_t" formatted="false">"Yeni kurulumlar için yer açmak amacıyla burada aktif olmayan cihazların bağlantısını kaldırabilirsiniz. Mevcut cihazınızın bağlantısını kaldırmak, bu telefonda Pro’yu devre dışı bırakacaktır."</string>
     <string name="waex_ui_your_license_period_has_ended_pro_feat" formatted="false">"Lisans süreniz sona erdi. Pro özellikleri şu anda kilitli."</string>
     <string name="waex_ui_your_previous_license_has_expired_ente" formatted="false">"Önceki lisansınız süresi doldu. Yenilemek için yeni bir anahtar girin."</string>
@@ -928,7 +928,7 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_ui_mute_all_incoming_notifications" formatted="false">"Tüm gelen bildirimleri sustur"</string>
     <string name="waex_ui_hide_online_status_typing_read_receipt" formatted="false">"Çevrimiçi durumu, yazı yazma ve okuma makbuzlarını gizle"</string>
     <string name="waex_ui_force_close_and_relaunch_whatsapp" formatted="false">"Kapatmaya zorla ve yeniden başlat WhatsApp"</string>
-    <string name="waex_ui_open_waex_settings_and_preferences" formatted="false">"WAEX ayarlarını ve tercihlerini aç"</string>
+    <string name="waex_ui_open_waex_settings_and_preferences" formatted="false">"TSWE ayarlarını ve tercihlerini aç"</string>
     <string name="waex_ui_deleted" formatted="false">"Sildi •"</string>
     <string name="waex_ui_contact" formatted="false">"İletişim:"</string>
     <string name="waex_ui_number" formatted="false">"Sayı:"</string>
@@ -953,9 +953,9 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_ui_could_not_reopen_whatsapp" formatted="false">"WhatsApp tekrar açılamadı"</string>
     <string name="waex_ui_unable_to_restart_whatsapp" formatted="false">"WhatsApp yeniden başlatılamıyor"</string>
     <string name="waex_ui_restart_operation_unavailable" formatted="false">"Yeniden başlatma işlemi mevcut değil"</string>
-    <string name="waex_ui_restarting_whatsapp_and_waex" formatted="false">"WhatsApp ve WAEX yeniden başlatılıyor..."</string>
+    <string name="waex_ui_restarting_whatsapp_and_waex" formatted="false">"WhatsApp ve TSWE yeniden başlatılıyor..."</string>
     <string name="waex_ui_unable_to_restart_apps" formatted="false">"Uygulamalar yeniden başlatılamıyor"</string>
-    <string name="waex_ui_unable_to_relaunch_waex" formatted="false">"WAEX yeniden açılamıyor"</string>
+    <string name="waex_ui_unable_to_relaunch_waex" formatted="false">"TSWE yeniden açılamıyor"</string>
     <string name="waex_ui_a_contact" formatted="false">"Bir kişi"</string>
     <string name="waex_ui_no_internet" formatted="false">"İnternet yok"</string>
     <string name="waex_ui_ended" formatted="false">"Sonlandırıldı"</string>
@@ -967,10 +967,10 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_ui_channel_recommendations_filter" formatted="false">"Kanal Önerileri Filtresi"</string>
     <string name="waex_ui_anti_edit" formatted="false">"Düzenlemeye Karşı"</string>
     <string name="waex_ui_media_status" formatted="false">"Medya Durumu"</string>
-    <string name="waex_ui_media_saved_v30" formatted="false">"Medya kaydedildi (WAEX)"</string>
+    <string name="waex_ui_media_saved_v30" formatted="false">"Medya kaydedildi (TSWE)"</string>
     <string name="waex_ui_media_save_failed_v30" formatted="false">"Bu medya dosyası kaydedilemiyor"</string>
     <string name="waex_ui_media_export_in_progress_v36" formatted="false">"Bir medya ihracı zaten ilerliyor"</string>
-    <string name="waex_ui_audio_saved_v36" formatted="false">"Ses kaydedildi (WAEX)"</string>
+    <string name="waex_ui_audio_saved_v36" formatted="false">"Ses kaydedildi (TSWE)"</string>
     <string name="waex_ui_audio_save_failed_v36" formatted="false">"Bu ses dosyası kaydedilemiyor"</string>
     <string name="waex_ui_call_audio_v36" formatted="false">"Arama sesi"</string>
     <string name="waex_ui_call_audio_if_supported_v36" formatted="false">"Destekleniyorsa"</string>
@@ -986,11 +986,11 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_l10n_version_check_unavailable">"Sürüm kontrolü yapılamıyor"</string>
     <string name="waex_l10n_recipient_unconfirmed">"Sohbet alıcısı doğrulanamıyor"</string>
     <string name="waex_l10n_guard_unsupported">"Sizin WhatsApp sürümünüz (%1$s) yapılandırılmış sürüm kurallarıyla eşleşmiyor."</string>
-    <string name="waex_l10n_guard_rules_unavailable">"WAEX, bu WhatsApp işleminden sürüm kurallarını okuyamadı. WhatsApp'nin WAEX paketine ve kaynaklarına erişebildiğini kontrol edin."</string>
-    <string name="waex_l10n_guard_prefs_unavailable">"WAEX, uyumluluk ayarlarını okuyamadı. Tercih köprüsünü kontrol edin ve WhatsApp'i yeniden başlatın."</string>
-    <string name="waex_l10n_guard_version_unknown">"WAEX, yüklü WhatsApp sürümünü belirleyemedi."</string>
-    <string name="waex_l10n_guard_paused">"WAEX özellikleri güvenlik nedeniyle duraklatıldı. Bu, işlevsel uyumluluk doğrulaması değildir."</string>
-    <string name="waex_l10n_guard_review">"Sorunu gözden geçirmek için WAEX ayarlarını açın. Bir erişim hatasını gizlemek için sürüm atlamasını etkinleştirmeyin."</string>
+    <string name="waex_l10n_guard_rules_unavailable">"TSWE, bu WhatsApp işleminden sürüm kurallarını okuyamadı. WhatsApp'nin TSWE paketine ve kaynaklarına erişebildiğini kontrol edin."</string>
+    <string name="waex_l10n_guard_prefs_unavailable">"TSWE, uyumluluk ayarlarını okuyamadı. Tercih köprüsünü kontrol edin ve WhatsApp'i yeniden başlatın."</string>
+    <string name="waex_l10n_guard_version_unknown">"TSWE, yüklü WhatsApp sürümünü belirleyemedi."</string>
+    <string name="waex_l10n_guard_paused">"TSWE özellikleri güvenlik nedeniyle duraklatıldı. Bu, işlevsel uyumluluk doğrulaması değildir."</string>
+    <string name="waex_l10n_guard_review">"Sorunu gözden geçirmek için TSWE ayarlarını açın. Bir erişim hatasını gizlemek için sürüm atlamasını etkinleştirmeyin."</string>
     <string name="waex_l10n_last_report">"Son rapor (güncel değil): %1$s"</string>
     <string name="waex_l10n_detail_active">"Enjekte edildi ve aktif (%1$d/%2$d kancalar aktif)"</string>
     <string name="waex_l10n_detail_init">"Enjekte edildi • Başlatma: %1$s"</string>
@@ -1081,7 +1081,7 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_ui_uses_the_openai_audio_transcriptions_r" formatted="false">"OpenAI /audio/transcriptions istek formatını kullanır."</string>
     <string name="waex_ui_voice_note_is_too_long_to_transcribe" formatted="false">"Sesli not yazıya dökülemeyecek kadar uzun."</string>
     <string name="waex_ui_voice_note_transcript" formatted="false">"Sesli not metni"</string>
-    <string name="waex_ui_waex_voice_transcripts" formatted="false">"WAEX ses transkriptleri"</string>
+    <string name="waex_ui_waex_voice_transcripts" formatted="false">"TSWE ses transkriptleri"</string>
     <string name="waex_ui_whatsapp_needs_microphone_access_to_di" formatted="false">"WhatsApp'nin dikte edebilmesi için mikrofon erişimine ihtiyacı var."</string>
     <string name="waex_ui_balanced_speed_and_accuracy" formatted="false">"Dengeli hız ve doğruluk"</string>
     <string name="waex_ui_cancel" formatted="false">"İptal"</string>

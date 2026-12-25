@@ -157,7 +157,7 @@
     <string name="waex_ui_check_when_whatsapp_opens" formatted="false">"Проверить, когда WhatsApp открывается"</string>
     <string name="waex_ui_checking_root_access" formatted="false">"Проверка прав root"</string>
     <string name="waex_ui_choose_color" formatted="false">"Выбрать цвет"</string>
-    <string name="waex_ui_choose_where_to_show_the_waex_settings" formatted="false">"Выбрать, где показывать точку входа настроек WAEX"</string>
+    <string name="waex_ui_choose_where_to_show_the_waex_settings" formatted="false">"Выбрать, где показывать точку входа настроек TSWE"</string>
     <string name="waex_ui_classic_regular" formatted="false">"Классический (Обычный)"</string>
     <string name="waex_ui_clear_all_custom_rules" formatted="false">"Очистить все пользовательские правила?"</string>
     <string name="waex_ui_clear_all" formatted="false">"Очистить всё"</string>
@@ -255,7 +255,7 @@
     <string name="waex_ui_dismiss" formatted="false">"Скрыть"</string>
     <string name="waex_ui_display_over_other_apps" formatted="false">"Отображать поверх других приложений"</string>
     <string name="waex_ui_displays_the_custom_privacy_shortcut_i" formatted="false">"Отображает пользовательский ярлык конфиденциальности в обоих местах"</string>
-    <string name="waex_ui_dissociating_your_current_phone_will_r" formatted="false">"Отключение вашего текущего телефона вернет WAEX на бесплатный тариф и перезапустит приложение."</string>
+    <string name="waex_ui_dissociating_your_current_phone_will_r" formatted="false">"Отключение вашего текущего телефона вернет TSWE на бесплатный тариф и перезапустит приложение."</string>
     <string name="waex_ui_dnd_off" formatted="false">"Не беспокоить: ВЫКЛ"</string>
     <string name="waex_ui_dnd_on" formatted="false">"Не беспокоить: ВКЛ"</string>
     <string name="waex_ui_do_you_want_to_send_this_sticker_to_th" formatted="false">"Вы хотите отправить этот стикер в чат?"</string>
@@ -317,7 +317,7 @@
     <string name="waex_ui_features" formatted="false">"Функции"</string>
     <string name="waex_ui_filter_items" formatted="false">"Фильтровать элементы"</string>
     <string name="waex_ui_filter_view_id" formatted="false">"ID просмотра фильтра"</string>
-    <string name="waex_ui_force_waex_hooks_to_run_on_any_version" formatted="false">"Принудительно выполнять хуки WAEX на любой версии без проверки (Дополнительно)"</string>
+    <string name="waex_ui_force_waex_hooks_to_run_on_any_version" formatted="false">"Принудительно выполнять хуки TSWE на любой версии без проверки (Дополнительно)"</string>
     <string name="waex_ui_framework_package" formatted="false">"Пакет фреймворка"</string>
     <string name="waex_ui_framework_version" formatted="false">"Версия фреймворка"</string>
     <string name="waex_ui_free" formatted="false">"Бесплатно"</string>
@@ -352,7 +352,7 @@
     <string name="waex_ui_groq_api_key" formatted="false">"Ключ Groq API"</string>
     <string name="waex_ui_group_1_s_preserved">"Группа • Сохранено %1$s"</string>
     <string name="waex_ui_grouped" formatted="false">"В группе"</string>
-    <string name="waex_ui_grouped_under_waex" formatted="false">"Объединено под WAEX"</string>
+    <string name="waex_ui_grouped_under_waex" formatted="false">"Объединено под TSWE"</string>
     <string name="waex_ui_groups" formatted="false">"Группы"</string>
     <string name="waex_ui_hardware_locked_feature_activation" formatted="false">"Активация функции, заблокированной на аппаратном уровне"</string>
     <string name="waex_ui_hd_upload" formatted="false">"HD-загрузка"</string>
@@ -384,7 +384,7 @@
     <string name="waex_ui_horizontal_margin" formatted="false">"Горизонтальный отступ"</string>
     <string name="waex_ui_horizontal_inner_padding" formatted="false">"Внутренний горизонтальный паддинг"</string>
     <string name="waex_ui_how_to_configure_rules" formatted="false">"Как настроить правила"</string>
-    <string name="waex_ui_how_waex_items_appear_in_whatsapp_s_ho" formatted="false">"Как WAEX элементов отображаются в меню главной страницы WhatsApp"</string>
+    <string name="waex_ui_how_waex_items_appear_in_whatsapp_s_ho" formatted="false">"Как TSWE элементов отображаются в меню главной страницы WhatsApp"</string>
     <string name="waex_ui_hue" formatted="false">"Оттенок"</string>
     <string name="waex_ui_icon_label_spacing" formatted="false">"Интервал между иконкой и подписью"</string>
     <string name="waex_ui_icon_size" formatted="false">"Размер иконки"</string>
@@ -427,7 +427,7 @@
     <string name="waex_ui_instant_automated_delivery_via_telegra" formatted="false">"Мгновенная автоматическая доставка через бот Telegram"</string>
     <string name="waex_ui_instantly_rejects_and_shows_call_decli" formatted="false">"Мгновенно отклоняет и показывает отклонённый вызов"</string>
     <string name="waex_ui_integrity_estimate" formatted="false">"Оценка целостности"</string>
-    <string name="waex_ui_invalid_key_format_expected_waex_xxxx" formatted="false">"Неверный формат ключа. Ожидается: WAEX-XXXX-XXXX-XXXX"</string>
+    <string name="waex_ui_invalid_key_format_expected_waex_xxxx" formatted="false">"Неверный формат ключа. Ожидается: TSWE-XXXX-XXXX-XXXX"</string>
     <string name="waex_ui_invalid_keybox_1_s">"Неверная keybox: %1$s"</string>
     <string name="waex_ui_invalid_value" formatted="false">"Неверное значение"</string>
     <string name="waex_ui_ios_frosted_glass" formatted="false">"iOS Матовое стекло"</string>
@@ -543,7 +543,7 @@
     <string name="waex_ui_open_locked_chats_uppercase" formatted="false">"ОТКРЫТЬ ЗАБЛОКИРОВАННЫЕ ЧАТЫ"</string>
     <string name="waex_ui_open_locked_chats_label" formatted="false">"Открыть заблокированные чаты"</string>
     <string name="waex_ui_open_to_hire" formatted="false">"Готовы к найму"</string>
-    <string name="waex_ui_open_waex_settings" formatted="false">"Открыть настройки WAEX"</string>
+    <string name="waex_ui_open_waex_settings" formatted="false">"Открыть настройки TSWE"</string>
     <string name="waex_ui_open_your_github_profile" formatted="false">"Открыть ваш профиль GitHub"</string>
     <string name="waex_ui_optional_permissions" formatted="false">"Необязательные разрешения"</string>
     <string name="waex_ui_opus_opus" formatted="false">"Opus (.opus)"</string>
@@ -585,7 +585,7 @@
     <string name="waex_ui_pro_yearly" formatted="false">"Pro Ежегодно"</string>
     <string name="waex_ui_profile_photo_download" formatted="false">"Загрузка фотографии профиля"</string>
     <string name="waex_ui_profile_photo_is_not_ready_yet" formatted="false">"Фотография профиля еще не готова"</string>
-    <string name="waex_ui_profile_photo_saved_to_pictures_waex_p" formatted="false">"Фотография профиля сохранена в Папку Изображений/WAEX/Фотографии профиля"</string>
+    <string name="waex_ui_profile_photo_saved_to_pictures_waex_p" formatted="false">"Фотография профиля сохранена в Папку Изображений/TSWE/Фотографии профиля"</string>
     <string name="waex_ui_purchase_license_key" formatted="false">"Купить лицензионный ключ"</string>
     <string name="waex_ui_ready" formatted="false">"Готово"</string>
     <string name="waex_ui_real_time_preview_of_how_whatsapp_bott" formatted="false">"Прямой предварительный просмотр того, как выглядит нижняя навигационная панель WhatsApp"</string>
@@ -681,7 +681,7 @@
     <string name="waex_ui_share_selected" formatted="false">"Поделиться выбранным"</string>
     <string name="waex_ui_shield_heart" formatted="false">"Щит-сердце"</string>
     <string name="waex_ui_show_hook_injection_toast" formatted="false">"Показать toast внедрения крючка"</string>
-    <string name="waex_ui_show_in_3_dots_waex_menu" formatted="false">"Показать в меню с 3 точками / WAEX"</string>
+    <string name="waex_ui_show_in_3_dots_waex_menu" formatted="false">"Показать в меню с 3 точками / TSWE"</string>
     <string name="waex_ui_show_it_again_on_the_next_check" formatted="false">"Показать снова при следующей проверке"</string>
     <string name="waex_ui_show_restart_sheet_after_changes" formatted="false">"Показать лист перезапуска после изменений"</string>
     <string name="waex_ui_show_the_injecting_hooks_notification" formatted="false">"Показать уведомление о внедряющих хуках при открытии WhatsApp"</string>
@@ -699,7 +699,7 @@
     <string name="waex_ui_status" formatted="false">"Статус"</string>
     <string name="waex_ui_status_download" formatted="false">"Загрузка статуса"</string>
     <string name="waex_ui_status_forward" formatted="false">"Переслать статус"</string>
-    <string name="waex_ui_status_saved_to_gallery_waex" formatted="false">"Статус сохранен в Галерее (WAEX)"</string>
+    <string name="waex_ui_status_saved_to_gallery_waex" formatted="false">"Статус сохранен в Галерее (TSWE)"</string>
     <string name="waex_ui_status_splitter" formatted="false">"Разделитель статуса"</string>
     <string name="waex_ui_status_text" formatted="false">"Текст статуса"</string>
     <string name="waex_ui_stickers" formatted="false">"Стикеры"</string>
@@ -736,7 +736,7 @@
     <string name="waex_ui_this_is_a_local_configuration_audit_no" formatted="false">"Это локальный аудит конфигурации, а не вердикт Google Play Integrity в реальном времени."</string>
     <string name="waex_ui_this_message_was_sent_via_a_linked_dev" formatted="false">"Это сообщение было отправлено через подключенное устройство (настольный компьютер/телефон)"</string>
     <string name="waex_ui_this_will_disconnect_1_s_from_your_lic">"Это отключит '%1$s' от вашего лицензионного ключа и освободит слот устройства."</string>
-    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"Это отвяжет это устройство, удалит сохранённую лицензию и вернёт WAEX на бесплатный уровень."</string>
+    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"Это отвяжет это устройство, удалит сохранённую лицензию и вернёт TSWE на бесплатный уровень."</string>
     <string name="waex_ui_today_1_40_pm" formatted="false">"Сегодня, 13:40"</string>
     <string name="waex_ui_today_2_15_pm" formatted="false">"Сегодня, 14:15"</string>
     <string name="waex_ui_today_9_00_am" formatted="false">"Сегодня, 09:00"</string>
@@ -819,11 +819,11 @@
     <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"Не удалось внедрить WaEnhancer X"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"РАЗМЕЩЕНИЕ НАСТРОЕК WAENHANCERX"</string>
     <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX поддерживает только устройства с root-доступом и одобренным фреймворком Xposed. Приложение не может продолжить работу, пока доступ root не будет получен."</string>
-    <string name="waex_ui_waex_1_s_is_available">"WAEX %1$s доступен"</string>
-    <string name="waex_ui_waex_compatibility_notice" formatted="false">"Уведомление о совместимости WAEX"</string>
-    <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"Функции WAEX временно приостановлены для безопасности, чтобы предотвратить нестабильность приложения."</string>
-    <string name="waex_ui_waex_hooks_injected" formatted="false">"Хуки WAEX внедрены"</string>
-    <string name="waex_ui_waex_managed_keybox" formatted="false">"WAEX управляемый кейс с ключами"</string>
+    <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s доступен"</string>
+    <string name="waex_ui_waex_compatibility_notice" formatted="false">"Уведомление о совместимости TSWE"</string>
+    <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"Функции TSWE временно приостановлены для безопасности, чтобы предотвратить нестабильность приложения."</string>
+    <string name="waex_ui_waex_hooks_injected" formatted="false">"Хуки TSWE внедрены"</string>
+    <string name="waex_ui_waex_managed_keybox" formatted="false">"TSWE управляемый кейс с ключами"</string>
     <string name="waex_ui_wait_until_a_newer_release_is_availabl" formatted="false">"Подождите, пока не выйдет новая версия"</string>
     <string name="waex_ui_want_to_see_yourself_here" formatted="false">"Хотите увидеть себя здесь?"</string>
     <string name="waex_ui_we_couldn_t_load_the_supporters_right" formatted="false">"Мы не смогли загрузить поддерживающих прямо сейчас."</string>
@@ -844,7 +844,7 @@
     <string name="waex_ui_year" formatted="false">"/ Год"</string>
     <string name="waex_ui_yes" formatted="false">"Да"</string>
     <string name="waex_ui_you" formatted="false">"Вы:"</string>
-    <string name="waex_ui_you_can_manage_supported_versions_in_w" formatted="false">"Вы можете управлять поддерживаемыми версиями в настройках WAEX."</string>
+    <string name="waex_ui_you_can_manage_supported_versions_in_w" formatted="false">"Вы можете управлять поддерживаемыми версиями в настройках TSWE."</string>
     <string name="waex_ui_you_can_unlink_inactive_devices_here_t" formatted="false">"Здесь вы можете отвязать неактивные устройства, чтобы освободить места для новых установок. Отвязка текущего устройства приведёт к деактивации Pro на этом телефоне."</string>
     <string name="waex_ui_your_license_period_has_ended_pro_feat" formatted="false">"Срок действия вашей лицензии истёк. Функции Pro в данный момент заблокированы."</string>
     <string name="waex_ui_your_previous_license_has_expired_ente" formatted="false">"Срок действия вашей предыдущей лицензии истёк. Введите новый ключ, чтобы продлить её."</string>
@@ -928,7 +928,7 @@
     <string name="waex_ui_mute_all_incoming_notifications" formatted="false">"Отключить все входящие уведомления"</string>
     <string name="waex_ui_hide_online_status_typing_read_receipt" formatted="false">"Скрыть онлайн-статус, набор текста и подтверждения прочтения"</string>
     <string name="waex_ui_force_close_and_relaunch_whatsapp" formatted="false">"Принудительно закройте и перезапустите WhatsApp"</string>
-    <string name="waex_ui_open_waex_settings_and_preferences" formatted="false">"Откройте настройки и параметры WAEX"</string>
+    <string name="waex_ui_open_waex_settings_and_preferences" formatted="false">"Откройте настройки и параметры TSWE"</string>
     <string name="waex_ui_deleted" formatted="false">"Удалено •"</string>
     <string name="waex_ui_contact" formatted="false">"Контакт:"</string>
     <string name="waex_ui_number" formatted="false">"Номер:"</string>
@@ -953,9 +953,9 @@
     <string name="waex_ui_could_not_reopen_whatsapp" formatted="false">"Не удалось снова открыть WhatsApp"</string>
     <string name="waex_ui_unable_to_restart_whatsapp" formatted="false">"Не удалось перезапустить WhatsApp"</string>
     <string name="waex_ui_restart_operation_unavailable" formatted="false">"Операция перезапуска недоступна"</string>
-    <string name="waex_ui_restarting_whatsapp_and_waex" formatted="false">"Перезапуск WhatsApp и WAEX..."</string>
+    <string name="waex_ui_restarting_whatsapp_and_waex" formatted="false">"Перезапуск WhatsApp и TSWE..."</string>
     <string name="waex_ui_unable_to_restart_apps" formatted="false">"Не удалось перезапустить приложения"</string>
-    <string name="waex_ui_unable_to_relaunch_waex" formatted="false">"Не удалось вновь запустить WAEX"</string>
+    <string name="waex_ui_unable_to_relaunch_waex" formatted="false">"Не удалось вновь запустить TSWE"</string>
     <string name="waex_ui_a_contact" formatted="false">"Контакт"</string>
     <string name="waex_ui_no_internet" formatted="false">"Нет интернета"</string>
     <string name="waex_ui_ended" formatted="false">"Завершено"</string>
@@ -967,10 +967,10 @@
     <string name="waex_ui_channel_recommendations_filter" formatted="false">"Фильтр рекомендаций каналов"</string>
     <string name="waex_ui_anti_edit" formatted="false">"Анти-редактирование"</string>
     <string name="waex_ui_media_status" formatted="false">"Статус медиа"</string>
-    <string name="waex_ui_media_saved_v30" formatted="false">"Медиа сохранено (WAEX)"</string>
+    <string name="waex_ui_media_saved_v30" formatted="false">"Медиа сохранено (TSWE)"</string>
     <string name="waex_ui_media_save_failed_v30" formatted="false">"Не удалось сохранить этот медиафайл"</string>
     <string name="waex_ui_media_export_in_progress_v36" formatted="false">"Экспорт медиа уже выполняется"</string>
-    <string name="waex_ui_audio_saved_v36" formatted="false">"Аудио сохранено (WAEX)"</string>
+    <string name="waex_ui_audio_saved_v36" formatted="false">"Аудио сохранено (TSWE)"</string>
     <string name="waex_ui_audio_save_failed_v36" formatted="false">"Не удалось сохранить этот аудиофайл"</string>
     <string name="waex_ui_call_audio_v36" formatted="false">"Аудио звонка"</string>
     <string name="waex_ui_call_audio_if_supported_v36" formatted="false">"Если поддерживается"</string>
@@ -986,11 +986,11 @@
     <string name="waex_l10n_version_check_unavailable">"Проверка версии недоступна"</string>
     <string name="waex_l10n_recipient_unconfirmed">"Невозможно проверить получателя чата"</string>
     <string name="waex_l10n_guard_unsupported">"Ваша версия WhatsApp (%1$s) не соответствует настроенным правилам версии."</string>
-    <string name="waex_l10n_guard_rules_unavailable">"WAEX не смогла прочитать свои правила версии из этого процесса WhatsApp. Проверьте, что WhatsApp имеет доступ к пакету WAEX и его ресурсам."</string>
-    <string name="waex_l10n_guard_prefs_unavailable">"WAEX не смогла прочитать настройки совместимости. Проверьте мост предпочтений и перезапустите WhatsApp."</string>
-    <string name="waex_l10n_guard_version_unknown">"WAEX не смогла определить установленную версию WhatsApp."</string>
-    <string name="waex_l10n_guard_paused">"Функции WAEX приостановлены для безопасности. Это не подтверждение функциональной совместимости."</string>
-    <string name="waex_l10n_guard_review">"Откройте настройки WAEX, чтобы проверить проблему. Не включайте обход версии только для того, чтобы скрыть ошибку доступа."</string>
+    <string name="waex_l10n_guard_rules_unavailable">"TSWE не смогла прочитать свои правила версии из этого процесса WhatsApp. Проверьте, что WhatsApp имеет доступ к пакету TSWE и его ресурсам."</string>
+    <string name="waex_l10n_guard_prefs_unavailable">"TSWE не смогла прочитать настройки совместимости. Проверьте мост предпочтений и перезапустите WhatsApp."</string>
+    <string name="waex_l10n_guard_version_unknown">"TSWE не смогла определить установленную версию WhatsApp."</string>
+    <string name="waex_l10n_guard_paused">"Функции TSWE приостановлены для безопасности. Это не подтверждение функциональной совместимости."</string>
+    <string name="waex_l10n_guard_review">"Откройте настройки TSWE, чтобы проверить проблему. Не включайте обход версии только для того, чтобы скрыть ошибку доступа."</string>
     <string name="waex_l10n_last_report">"Последний отчет (не текущий): %1$s"</string>
     <string name="waex_l10n_detail_active">"Инъекция выполнена и активна (%1$d/%2$d активные хуки)"</string>
     <string name="waex_l10n_detail_init">"Инъекция выполнена • Инициализация: %1$s"</string>
@@ -1081,7 +1081,7 @@
     <string name="waex_ui_uses_the_openai_audio_transcriptions_r" formatted="false">"Использует формат запроса OpenAI /audio/transscriptions."</string>
     <string name="waex_ui_voice_note_is_too_long_to_transcribe" formatted="false">"Голосовая заметка слишком длинная для расшифровки."</string>
     <string name="waex_ui_voice_note_transcript" formatted="false">"Расшифровка голосовой заметки"</string>
-    <string name="waex_ui_waex_voice_transcripts" formatted="false">"WAEX голосовые расшифровки"</string>
+    <string name="waex_ui_waex_voice_transcripts" formatted="false">"TSWE голосовые расшифровки"</string>
     <string name="waex_ui_whatsapp_needs_microphone_access_to_di" formatted="false">"WhatsApp требуется доступ к микрофону для диктовки."</string>
     <string name="waex_ui_balanced_speed_and_accuracy" formatted="false">"Сбалансированная скорость и точность"</string>
     <string name="waex_ui_cancel" formatted="false">"Отмена"</string>

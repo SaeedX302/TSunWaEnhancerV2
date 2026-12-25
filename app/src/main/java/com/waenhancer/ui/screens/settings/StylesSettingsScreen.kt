@@ -864,7 +864,7 @@ private fun TypedStyleEditorDialog(
             title = UiText.get(R.string.feat_quick_home_menu_title, "Quick Action Home Menu"),
             selectedValue = preferenceManager.getString("waex_menu_style", "grouped") ?: "grouped",
             choices = listOf(
-                "grouped" to UiText.get(R.string.waex_ui_grouped_under_waex, "Grouped under WAEX"),
+                "grouped" to UiText.get(R.string.waex_ui_grouped_under_waex, "Grouped under TSWE"),
                 "separate" to UiText.get(R.string.waex_ui_separate_menu_items, "Separate menu items"),
                 "icons" to UiText.get(R.string.waex_ui_toolbar_icons, "Toolbar icons")
             ),

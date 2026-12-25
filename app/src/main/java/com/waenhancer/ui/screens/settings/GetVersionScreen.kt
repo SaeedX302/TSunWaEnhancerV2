@@ -158,7 +158,7 @@ fun GetVersionScreen(packageName: String) {
             } else {
                 UiText.get(
                     R.string.waex_ui_remove_download_message,
-                    "%1\$s %2\$s will be deleted from WAEX storage. You can download it again later.",
+                    "%1\$s %2\$s will be deleted from TSWE storage. You can download it again later.",
                     appName, download.version
                 )
             },
@@ -320,7 +320,7 @@ private fun SourceStep(
         Text(
             text = UiText.get(
                 R.string.waex_ui_get_supported_version_notice,
-                "WAEX downloads official WhatsApp builds for you or installs a file you already have, and installs it with root. It strictly checks the signing certificate and installs only official WhatsApp files; any modified or repacked APK is rejected. Any version inside a supported range such as %1\$s works. Installing outside Google Play can put your phone number at risk of suspension, so prefer official updates when you can.",
+                "TSWE downloads official WhatsApp builds for you or installs a file you already have, and installs it with root. It strictly checks the signing certificate and installs only official WhatsApp files; any modified or repacked APK is rejected. Any version inside a supported range such as %1\$s works. Installing outside Google Play can put your phone number at risk of suspension, so prefer official updates when you can.",
                 pattern
             ),
             style = typography.bodyMd,
@@ -331,7 +331,7 @@ private fun SourceStep(
             title = UiText.get(R.string.waex_ui_source_choose_title, "Choose a version"),
             description = UiText.get(
                 R.string.waex_ui_source_choose_desc,
-                "Browse every supported build, download it inside WAEX, then install it."
+                "Browse every supported build, download it inside TSWE, then install it."
             ),
             primary = true,
             onClick = onChooseVersion
@@ -340,7 +340,7 @@ private fun SourceStep(
             title = UiText.get(R.string.waex_ui_install_downloaded_apk, "Install from storage"),
             description = UiText.get(
                 R.string.waex_ui_source_storage_desc,
-                "Already have the file? WAEX verifies it and installs it with root."
+                "Already have the file? TSWE verifies it and installs it with root."
             ),
             primary = false,
             onClick = onInstallFromStorage

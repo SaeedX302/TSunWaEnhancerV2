@@ -33,7 +33,7 @@
     <string name="nav_search">搜索</string>
     <string name="module_settings_title">模块设置</string>
     <string name="app_theme_title">应用主题</string>
-    <string name="app_theme_desc">选择 WAEX 的外观主题</string>
+    <string name="app_theme_desc">选择 TSWE 的外观主题</string>
     <string name="choose_app_theme">选择应用主题</string>
     <string name="theme_follow_system">跟随系统</string>
     <string name="theme_light">浅色</string>
@@ -154,7 +154,7 @@
     <string name="feat_show_dndmode_desc">在 WhatsApp 首页工具栏显示勿扰模式按钮</string>
     <string name="feat_restartbutton_title">显示快速重启按钮</string>
     <string name="feat_restartbutton_desc">在 WhatsApp 首页添加快速重启按钮，用于结束并重新启动应用，使设置更改生效</string>
-    <string name="feat_open_wae_title">显示 WAEX 入口按钮</string>
+    <string name="feat_open_wae_title">显示 TSWE 入口按钮</string>
     <string name="feat_open_wae_desc">在 WhatsApp 首页或设置页面添加打开 Wa Enhancer 的按钮</string>
     <string name="feat_message_bomber_title">连续发送消息</string>
     <string name="feat_message_bomber_desc">在 WhatsApp 聊天中按时间间隔连续发送一小组消息</string>
@@ -440,7 +440,7 @@
     <string name="waex_ui_github_rate_limited_desc" formatted="false">已达到 GitHub API 限制。下拉刷新或几分钟后重试。</string>
     <string name="waex_ui_native_igstatus" formatted="false">原生 IGStatus</string>
     <string name="waex_ui_network_timeout_message" formatted="false">请求超时。请检查网络连接后重试。</string>
-    <string name="waex_ui_network_unreachable_message" formatted="false">WAEX 无法连接到服务。请检查网络连接后重试。</string>
+    <string name="waex_ui_network_unreachable_message" formatted="false">TSWE 无法连接到服务。请检查网络连接后重试。</string>
     <string name="waex_ui_show_as_deleted" formatted="false">显示为已删除消息</string>
     <string name="waex_ui_show_as_deleted_desc" formatted="false">使用 WhatsApp 原生已删除消息样式显示已删除的消息</string>
 </resources>

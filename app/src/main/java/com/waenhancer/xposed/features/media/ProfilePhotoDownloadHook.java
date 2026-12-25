@@ -541,7 +541,7 @@ public final class ProfilePhotoDownloadHook extends BaseFeature {
             values.put(MediaStore.Images.Media.MIME_TYPE, "image/jpeg");
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 values.put(MediaStore.Images.Media.RELATIVE_PATH,
-                        Environment.DIRECTORY_PICTURES + "/WAEX/Profile Photos");
+                        Environment.DIRECTORY_PICTURES + "/TSWE/Profile Photos");
                 values.put(MediaStore.Images.Media.IS_PENDING, 1);
             }
             output = resolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values);
@@ -589,7 +589,7 @@ public final class ProfilePhotoDownloadHook extends BaseFeature {
             values.put(MediaStore.Images.Media.MIME_TYPE, "image/jpeg");
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 values.put(MediaStore.Images.Media.RELATIVE_PATH,
-                        Environment.DIRECTORY_PICTURES + "/WAEX/Profile Photos");
+                        Environment.DIRECTORY_PICTURES + "/TSWE/Profile Photos");
                 values.put(MediaStore.Images.Media.IS_PENDING, 1);
             }
             output = resolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values);
@@ -625,7 +625,7 @@ public final class ProfilePhotoDownloadHook extends BaseFeature {
 
     private void notifySaved(Activity activity) {
         showToast(activity, UiText.get(R.string.waex_ui_profile_photo_saved_to_pictures_waex_p,
-                "Profile photo saved to Pictures/WAEX/Profile Photos"));
+                "Profile photo saved to Pictures/TSWE/Profile Photos"));
     }
 
     private void showToast(Activity activity, String msg) {

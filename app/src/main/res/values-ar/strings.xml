@@ -33,7 +33,7 @@
     <string name="nav_search">بحث</string>
     <string name="module_settings_title">إعدادات الوحدة</string>
     <string name="app_theme_title">موضوع التطبيق</string>
-    <string name="app_theme_desc">اختر كيف يبدو WAEX</string>
+    <string name="app_theme_desc">اختر كيف يبدو TSWE</string>
     <string name="choose_app_theme">اختر موضوع التطبيق</string>
     <string name="theme_follow_system">اتبع النظام</string>
     <string name="theme_light">النور</string>
@@ -154,7 +154,7 @@
     <string name="feat_show_dndmode_desc">إظهار زر وضع DND على شريط أدوات الشاشة الرئيسية</string>
     <string name="feat_restartbutton_title">تمكين زر إعادة التشغيل</string>
     <string name="feat_restartbutton_desc">إضافة زر في الشاشة الرئيسية لإعادة تشغيل التطبيق</string>
-    <string name="feat_open_wae_title">تمكين زر WAEX</string>
+    <string name="feat_open_wae_title">تمكين زر TSWE</string>
     <string name="feat_open_wae_desc">إضافة زر في الشاشة الرئيسية أو إعدادات الواتساب لفتح Wa Enhancer</string>
     <string name="feat_message_bomber_title">رسالة منفذها</string>
     <string name="feat_message_bomber_desc">إرسال سلسلة قصيرة ومؤجلة من الرسائل من داخل دردشة الواتس اب</string>
@@ -440,7 +440,7 @@
     <string name="waex_ui_github_rate_limited_desc" formatted="false">تم الوصول إلى الحد الأقصى لواجهة برمجة تطبيقات GitHub. اسحب للتحديث أو أعد المحاولة بعد بضع دقائق.</string>
     <string name="waex_ui_native_igstatus" formatted="false">IGStatus أصلي</string>
     <string name="waex_ui_network_timeout_message" formatted="false">استغرق الطلب وقتاً طويلاً. تحقق من اتصالك وأعد المحاولة.</string>
-    <string name="waex_ui_network_unreachable_message" formatted="false">تعذر على WAEX الوصول إلى الخدمة. تحقق من اتصالك وأعد المحاولة.</string>
+    <string name="waex_ui_network_unreachable_message" formatted="false">تعذر على TSWE الوصول إلى الخدمة. تحقق من اتصالك وأعد المحاولة.</string>
     <string name="waex_ui_show_as_deleted" formatted="false">إظهار كرسالة محذوفة</string>
     <string name="waex_ui_show_as_deleted_desc" formatted="false">عرض الرسائل المحذوفة باستخدام تصميم واتساب الأصلي للرسائل المحذوفة</string>
 </resources>
