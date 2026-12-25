@@ -580,7 +580,7 @@ fun ManageDevicesScreen() {
                         )
                         Text(
                             text = if (isCurrent)
-                                UiText.get(R.string.waex_ui_dissociating_your_current_phone_will_r, "Dissociating your current phone will revert WAEX to the Free tier and restart the app.")
+                                UiText.get(R.string.waex_ui_dissociating_your_current_phone_will_r, "Dissociating your current phone will revert TSWE to the Free tier and restart the app.")
                             else
                                 UiText.get(R.string.waex_ui_this_will_disconnect_1_s_from_your_lic, "This will disconnect '%1\$s' from your license key and free up a device slot.", targetDevice.deviceInfo),
                             style = typography.bodyMd,

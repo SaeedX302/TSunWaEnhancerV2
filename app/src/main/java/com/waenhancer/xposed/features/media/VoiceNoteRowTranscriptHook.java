@@ -623,7 +623,7 @@ public final class VoiceNoteRowTranscriptHook extends BaseFeature {
             Boolean ready = VoiceTranscriptionBridge.ready(context);
             if (ready == null || !ready) {
                 String message = ready == null
-                        ? "Could not reach WAEX — is the module active?"
+                        ? "Could not reach TSWE — is the module active?"
                         : "No transcription provider configured.";
                 VoiceTranscriptionBridge.main().post(safe(() -> showErrorSheet(message)));
                 return;

@@ -55,7 +55,7 @@ final class StatusMediaExporter {
         ContentValues values = new ContentValues();
         values.put(MediaStore.MediaColumns.DISPLAY_NAME, name);
         values.put(MediaStore.MediaColumns.MIME_TYPE, format.mimeType);
-        values.put(MediaStore.MediaColumns.RELATIVE_PATH, directory(format.kind) + "/WAEX");
+        values.put(MediaStore.MediaColumns.RELATIVE_PATH, directory(format.kind) + "/TSWE");
         values.put(MediaStore.MediaColumns.IS_PENDING, 1);
         Uri collection = format.kind == Kind.VIDEO ? MediaStore.Video.Media.EXTERNAL_CONTENT_URI
                 : format.kind == Kind.AUDIO ? MediaStore.Audio.Media.EXTERNAL_CONTENT_URI
@@ -82,7 +82,7 @@ final class StatusMediaExporter {
 
     private static void exportLegacy(Context context, BufferedInputStream input,
                                      long expected, String name, Format format) throws IOException {
-        File folder = new File(Environment.getExternalStoragePublicDirectory(directory(format.kind)), "WAEX");
+        File folder = new File(Environment.getExternalStoragePublicDirectory(directory(format.kind)), "TSWE");
         if (!folder.isDirectory() && !folder.mkdirs() && !folder.isDirectory()) {
             throw new IOException("Cannot create status export directory");
         }

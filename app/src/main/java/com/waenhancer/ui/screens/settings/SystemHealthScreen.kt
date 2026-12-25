@@ -395,7 +395,7 @@ fun SystemHealthScreen() {
                                         val share = Intent(Intent.ACTION_SEND).apply {
                                             type = "application/zip"
                                             putExtra(Intent.EXTRA_STREAM, uri)
-                                            clipData = ClipData.newUri(context.contentResolver, "WAEX diagnostics", uri)
+                                            clipData = ClipData.newUri(context.contentResolver, "TSWE diagnostics", uri)
                                             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
                                         }
                                         context.startActivity(

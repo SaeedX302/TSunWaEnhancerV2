@@ -103,7 +103,7 @@ internal fun ThemeLibrarySheet(
             Text(
                 UiText.get(
                     R.string.waex_ui_theme_library_desc,
-                    "Import a WAEX theme (.zip with style.css and optional images), then pick it below. Restart WhatsApp after changing themes."
+                    "Import a TSWE theme (.zip with style.css and optional images), then pick it below. Restart WhatsApp after changing themes."
                 ),
                 style = MaterialTheme.typography.bodyMedium,
                 color = colors.onSurfaceVariant

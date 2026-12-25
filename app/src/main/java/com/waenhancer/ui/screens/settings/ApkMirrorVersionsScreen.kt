@@ -567,7 +567,7 @@ private fun VersionList(
                 } else {
                     UiText.get(
                         R.string.waex_ui_pick_version_message,
-                        "Every %1\$s build below is supported. Tap one to download it inside WAEX.",
+                        "Every %1\$s build below is supported. Tap one to download it inside TSWE.",
                         appName
                     )
                 },

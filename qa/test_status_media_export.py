@@ -94,7 +94,7 @@ public class TestStatusExport {
    Build.VERSION.SDK_INT=34;File src=source(root,f[1],f[0]);ContentResolver r=new ContentResolver();export(r,src);
    ck(r.inserted.size()==1&&r.collections.get(0).equals(f[4]),"collection");ContentValues v=r.inserted.get(0);
    ck(v.get("name").toString().startsWith("WAEX_STATUS_")&&v.get("name").toString().endsWith(f[2]),"name and extension");
-   ck(f[3].equals(v.get("mime"))&&(f[5]+"/WAEX").equals(v.get("path")),"mime and directory");
+   ck(f[3].equals(v.get("mime"))&&(f[5]+"/TSWE").equals(v.get("path")),"mime and directory");
    ck(Arrays.equals(data(f[0]),r.copied),"exact complete bytes");
    ck(r.pendingDuringWrite&&r.publishAfterClose&&r.updates==1,"pending until successful close");
    ck(!r.earlySuccess&&r.successReports==1&&r.deleted.isEmpty(),"single acknowledged success");
@@ -122,17 +122,17 @@ public class TestStatusExport {
   test("content identity is stable and never exposes a source path",()->{File first=source(root,"identity-a.jpg","jpg"),second=source(root,"identity-b.jpg","jpg");String a=StatusDownloadIdentity.forFile(first),b=StatusDownloadIdentity.forFile(second);ck(a!=null&&a.equals(b)&&a.length()==64,"same status bytes share identity");Files.write(second.toPath(),new byte[]{1,2,3});String changed=StatusDownloadIdentity.forFile(second);ck(changed!=null&&!a.equals(changed)&&!changed.contains("identity"),"changed bytes get opaque identity");});
   test("legacy keeps repeated exports and scans",()->{
    Build.VERSION.SDK_INT=28;Environment.root=new File(root,"legacy");ContentResolver r=new ContentResolver();File src=source(root,"legacy.opus","ogg");export(r,src);export(r,src);
-   File[] files=new File(Environment.root,"Music/WAEX").listFiles();ck(files!=null&&files.length==2,"same-second exports must not overwrite");
+   File[] files=new File(Environment.root,"Music/TSWE").listFiles();ck(files!=null&&files.length==2,"same-second exports must not overwrite");
    for(File f:files)ck(f.getName().endsWith(".ogg")&&Arrays.equals(data("ogg"),Files.readAllBytes(f.toPath())),"only complete final files");
    ck(MediaScannerConnection.scans==2,"scan both published exports");
   });
   test("legacy directory collision preserved",()->{
-   Build.VERSION.SDK_INT=28;Environment.root=new File(root,"blocked");File blocking=new File(Environment.root,"Pictures/WAEX");blocking.getParentFile().mkdirs();Files.writeString(blocking.toPath(),"existing user file");
+   Build.VERSION.SDK_INT=28;Environment.root=new File(root,"blocked");File blocking=new File(Environment.root,"Pictures/TSWE");blocking.getParentFile().mkdirs();Files.writeString(blocking.toPath(),"existing user file");
    boolean failed=false;try{export(new ContentResolver(),source(root,"x.jpg","jpg"));}catch(Exception expected){failed=true;}
    ck(failed&&Files.readString(blocking.toPath()).equals("existing user file"),"preserve foreign path and report failure");
   });
   for(String change:new String[]{"grow","shrink"})test("legacy partial cleanup "+change,()->{
-   Build.VERSION.SDK_INT=28;Environment.root=new File(root,"legacy-"+change);File folder=new File(Environment.root,"Pictures/WAEX");folder.mkdirs();
+   Build.VERSION.SDK_INT=28;Environment.root=new File(root,"legacy-"+change);File folder=new File(Environment.root,"Pictures/TSWE");folder.mkdirs();
    File foreign=new File(folder,"previous-user-file.part");Files.writeString(foreign.toPath(),"keep previous file");
    File src=source(root,"legacy-changing.jpg","jpg");ContentResolver r=new ContentResolver();int scans=MediaScannerConnection.scans;
    Environment.onDirectory=()->{try{if(change.equals("grow"))Files.write(src.toPath(),new byte[]{1},StandardOpenOption.APPEND);else Files.write(src.toPath(),new byte[]{1});}catch(IOException e){throw new UncheckedIOException(e);}};

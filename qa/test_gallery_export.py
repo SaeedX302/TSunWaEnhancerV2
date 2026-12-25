@@ -95,7 +95,7 @@ public class TestGalleryExport {
   }
   boolean stalled=false;try{GalleryMediaExporter.copy(new InputStream(){public int read(){return 0;}public int read(byte[] b){return 0;}},new ByteArrayOutputStream(),10);}catch(IOException good){stalled=true;}ck("no infinite zero-read loop",stalled);
   Build.VERSION.SDK_INT=28;Files.write(src.toPath(),header("png"));export(ctx,src);
-  File pictures=new File(dir,"Pictures/WAEX");File[] outputs=pictures.listFiles();
+  File pictures=new File(dir,"Pictures/TSWE");File[] outputs=pictures.listFiles();
   ck("legacy final only",outputs!=null&&outputs.length==1&&outputs[0].getName().endsWith(".png"));
   ck("legacy preserved bytes",Arrays.equals(header("png"),Files.readAllBytes(outputs[0].toPath())));
   ck("legacy scan requested",MediaScannerConnection.scans==1);

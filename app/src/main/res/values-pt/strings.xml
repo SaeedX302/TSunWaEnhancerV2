@@ -33,7 +33,7 @@
     <string name="nav_search">Pesquisa</string>
     <string name="module_settings_title">Configurações do módulo</string>
     <string name="app_theme_title">Tema do aplicativo</string>
-    <string name="app_theme_desc">Escolha a aparência do WAEX</string>
+    <string name="app_theme_desc">Escolha a aparência do TSWE</string>
     <string name="choose_app_theme">Escolha o tema do aplicativo</string>
     <string name="theme_follow_system">Siga o sistema</string>
     <string name="theme_light">Luz</string>
@@ -154,7 +154,7 @@
     <string name="feat_show_dndmode_desc">Mostrar botão do modo DND na barra de ferramentas da tela inicial</string>
     <string name="feat_restartbutton_title">Habilitar botão reiniciar</string>
     <string name="feat_restartbutton_desc">Adicionar botão na tela inicial para reiniciar o aplicativo</string>
-    <string name="feat_open_wae_title">Habilitar botão WAEX</string>
+    <string name="feat_open_wae_title">Habilitar botão TSWE</string>
     <string name="feat_open_wae_desc">Adicionar botão na tela inicial ou nas configurações do WhatsApp para abrir o Wa Enhancer</string>
     <string name="feat_message_bomber_title">Bombardeiro de mensagens</string>
     <string name="feat_message_bomber_desc">Envie uma sequência curta e atrasada de mensagens de dentro de um bate-papo do WhatsApp</string>
@@ -440,7 +440,7 @@
     <string name="waex_ui_github_rate_limited_desc" formatted="false">Limite da API do GitHub atingido. Deslize para atualizar ou tente novamente em alguns minutos.</string>
     <string name="waex_ui_native_igstatus" formatted="false">IGStatus nativo</string>
     <string name="waex_ui_network_timeout_message" formatted="false">A solicitação demorou muito. Verifique sua conexão e tente novamente.</string>
-    <string name="waex_ui_network_unreachable_message" formatted="false">O WAEX não conseguiu se conectar ao serviço. Verifique sua conexão e tente novamente.</string>
+    <string name="waex_ui_network_unreachable_message" formatted="false">O TSWE não conseguiu se conectar ao serviço. Verifique sua conexão e tente novamente.</string>
     <string name="waex_ui_show_as_deleted" formatted="false">Mostrar como mensagem apagada</string>
     <string name="waex_ui_show_as_deleted_desc" formatted="false">Exibir mensagens apagadas usando o layout nativo do WhatsApp para mensagens apagadas</string>
 </resources>

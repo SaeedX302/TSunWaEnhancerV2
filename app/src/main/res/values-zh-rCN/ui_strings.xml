@@ -157,7 +157,7 @@
     <string name="waex_ui_check_when_whatsapp_opens" formatted="false">"检查 WhatsApp 打开时"</string>
     <string name="waex_ui_checking_root_access" formatted="false">"检查根访问权限"</string>
     <string name="waex_ui_choose_color" formatted="false">"选择颜色"</string>
-    <string name="waex_ui_choose_where_to_show_the_waex_settings" formatted="false">"选择显示 WAEX 设置入口的位置"</string>
+    <string name="waex_ui_choose_where_to_show_the_waex_settings" formatted="false">"选择显示 TSWE 设置入口的位置"</string>
     <string name="waex_ui_classic_regular" formatted="false">"经典（常规）"</string>
     <string name="waex_ui_clear_all_custom_rules" formatted="false">"清除所有自定义规则？"</string>
     <string name="waex_ui_clear_all" formatted="false">"全部清除"</string>
@@ -255,7 +255,7 @@
     <string name="waex_ui_dismiss" formatted="false">"关闭"</string>
     <string name="waex_ui_display_over_other_apps" formatted="false">"在其他应用上显示"</string>
     <string name="waex_ui_displays_the_custom_privacy_shortcut_i" formatted="false">"在两个位置显示自定义隐私快捷方式"</string>
-    <string name="waex_ui_dissociating_your_current_phone_will_r" formatted="false">"解除关联当前电话将把 WAEX 恢复到免费版并重新启动应用。"</string>
+    <string name="waex_ui_dissociating_your_current_phone_will_r" formatted="false">"解除关联当前电话将把 TSWE 恢复到免费版并重新启动应用。"</string>
     <string name="waex_ui_dnd_off" formatted="false">"免打扰：关闭"</string>
     <string name="waex_ui_dnd_on" formatted="false">"免打扰：开启"</string>
     <string name="waex_ui_do_you_want_to_send_this_sticker_to_th" formatted="false">"你想要将这个贴纸发送到聊天吗？"</string>
@@ -317,7 +317,7 @@
     <string name="waex_ui_features" formatted="false">"功能"</string>
     <string name="waex_ui_filter_items" formatted="false">"筛选项目"</string>
     <string name="waex_ui_filter_view_id" formatted="false">"筛选视图ID"</string>
-    <string name="waex_ui_force_waex_hooks_to_run_on_any_version" formatted="false">"强制 WAEX 钩子在任何版本上运行而不检查（高级）"</string>
+    <string name="waex_ui_force_waex_hooks_to_run_on_any_version" formatted="false">"强制 TSWE 钩子在任何版本上运行而不检查（高级）"</string>
     <string name="waex_ui_framework_package" formatted="false">"框架包"</string>
     <string name="waex_ui_framework_version" formatted="false">"框架版本"</string>
     <string name="waex_ui_free" formatted="false">"免费"</string>
@@ -352,7 +352,7 @@
     <string name="waex_ui_groq_api_key" formatted="false">"Groq API 密钥"</string>
     <string name="waex_ui_group_1_s_preserved">"群组 • %1$s 已保留"</string>
     <string name="waex_ui_grouped" formatted="false">"已分组"</string>
-    <string name="waex_ui_grouped_under_waex" formatted="false">"已分组于 WAEX"</string>
+    <string name="waex_ui_grouped_under_waex" formatted="false">"已分组于 TSWE"</string>
     <string name="waex_ui_groups" formatted="false">"团体"</string>
     <string name="waex_ui_hardware_locked_feature_activation" formatted="false">"硬件锁定功能激活"</string>
     <string name="waex_ui_hd_upload" formatted="false">"高清上传"</string>
@@ -384,7 +384,7 @@
     <string name="waex_ui_horizontal_margin" formatted="false">"水平边距"</string>
     <string name="waex_ui_horizontal_inner_padding" formatted="false">"水平内边距"</string>
     <string name="waex_ui_how_to_configure_rules" formatted="false">"如何配置规则"</string>
-    <string name="waex_ui_how_waex_items_appear_in_whatsapp_s_ho" formatted="false">"WhatsApp 的首页菜单中 WAEX 项目的显示方式"</string>
+    <string name="waex_ui_how_waex_items_appear_in_whatsapp_s_ho" formatted="false">"WhatsApp 的首页菜单中 TSWE 项目的显示方式"</string>
     <string name="waex_ui_hue" formatted="false">"色相"</string>
     <string name="waex_ui_icon_label_spacing" formatted="false">"图标与标签间距"</string>
     <string name="waex_ui_icon_size" formatted="false">"图标大小"</string>
@@ -427,7 +427,7 @@
     <string name="waex_ui_instant_automated_delivery_via_telegra" formatted="false">"通过 Telegram 机器人即时自动交付"</string>
     <string name="waex_ui_instantly_rejects_and_shows_call_decli" formatted="false">"即时拒接并显示通话已拒绝"</string>
     <string name="waex_ui_integrity_estimate" formatted="false">"完整性估算"</string>
-    <string name="waex_ui_invalid_key_format_expected_waex_xxxx" formatted="false">"无效的密钥格式。预期格式：WAEX-XXXX-XXXX-XXXX"</string>
+    <string name="waex_ui_invalid_key_format_expected_waex_xxxx" formatted="false">"无效的密钥格式。预期格式：TSWE-XXXX-XXXX-XXXX"</string>
     <string name="waex_ui_invalid_keybox_1_s">"无效的密钥箱：%1$s"</string>
     <string name="waex_ui_invalid_value" formatted="false">"无效的值"</string>
     <string name="waex_ui_ios_frosted_glass" formatted="false">"iOS 磨砂玻璃"</string>
@@ -543,7 +543,7 @@
     <string name="waex_ui_open_locked_chats_uppercase" formatted="false">"打开锁定的聊天"</string>
     <string name="waex_ui_open_locked_chats_label" formatted="false">"打开锁定的聊天"</string>
     <string name="waex_ui_open_to_hire" formatted="false">"可雇佣"</string>
-    <string name="waex_ui_open_waex_settings" formatted="false">"打开 WAEX 设置"</string>
+    <string name="waex_ui_open_waex_settings" formatted="false">"打开 TSWE 设置"</string>
     <string name="waex_ui_open_your_github_profile" formatted="false">"打开你的 GitHub 个人资料"</string>
     <string name="waex_ui_optional_permissions" formatted="false">"可选权限"</string>
     <string name="waex_ui_opus_opus" formatted="false">"Opus (.opus)"</string>
@@ -585,7 +585,7 @@
     <string name="waex_ui_pro_yearly" formatted="false">"专业年度版"</string>
     <string name="waex_ui_profile_photo_download" formatted="false">"下载个人资料照片"</string>
     <string name="waex_ui_profile_photo_is_not_ready_yet" formatted="false">"个人资料照片尚未准备好"</string>
-    <string name="waex_ui_profile_photo_saved_to_pictures_waex_p" formatted="false">"个人资料照片已保存到 Pictures/WAEX/Profile Photos"</string>
+    <string name="waex_ui_profile_photo_saved_to_pictures_waex_p" formatted="false">"个人资料照片已保存到 Pictures/TSWE/Profile Photos"</string>
     <string name="waex_ui_purchase_license_key" formatted="false">"购买许可证密钥"</string>
     <string name="waex_ui_ready" formatted="false">"就绪"</string>
     <string name="waex_ui_real_time_preview_of_how_whatsapp_bott" formatted="false">"实时预览 WhatsApp 底部导航标签的显示效果"</string>
@@ -681,7 +681,7 @@
     <string name="waex_ui_share_selected" formatted="false">"分享已选择"</string>
     <string name="waex_ui_shield_heart" formatted="false">"护心"</string>
     <string name="waex_ui_show_hook_injection_toast" formatted="false">"显示钩子注入提示"</string>
-    <string name="waex_ui_show_in_3_dots_waex_menu" formatted="false">"在三点 / WAEX 菜单中显示"</string>
+    <string name="waex_ui_show_in_3_dots_waex_menu" formatted="false">"在三点 / TSWE 菜单中显示"</string>
     <string name="waex_ui_show_it_again_on_the_next_check" formatted="false">"在下次检查时再次显示"</string>
     <string name="waex_ui_show_restart_sheet_after_changes" formatted="false">"更改后显示重启表单"</string>
     <string name="waex_ui_show_the_injecting_hooks_notification" formatted="false">"当 WhatsApp 打开时显示注入钩子通知"</string>
@@ -699,7 +699,7 @@
     <string name="waex_ui_status" formatted="false">"状态"</string>
     <string name="waex_ui_status_download" formatted="false">"状态下载"</string>
     <string name="waex_ui_status_forward" formatted="false">"状态转发"</string>
-    <string name="waex_ui_status_saved_to_gallery_waex" formatted="false">"状态已保存到图库 (WAEX)"</string>
+    <string name="waex_ui_status_saved_to_gallery_waex" formatted="false">"状态已保存到图库 (TSWE)"</string>
     <string name="waex_ui_status_splitter" formatted="false">"状态拆分器"</string>
     <string name="waex_ui_status_text" formatted="false">"状态文本"</string>
     <string name="waex_ui_stickers" formatted="false">"贴纸"</string>
@@ -736,7 +736,7 @@
     <string name="waex_ui_this_is_a_local_configuration_audit_no" formatted="false">"这是本地配置审核，而不是实时的 Google Play 完整性裁定。"</string>
     <string name="waex_ui_this_message_was_sent_via_a_linked_dev" formatted="false">"此消息通过已连接的设备（桌面/手机）发送"</string>
     <string name="waex_ui_this_will_disconnect_1_s_from_your_lic">"这将从您的许可密钥中断开 '%1$s' 并释放一个设备槽位。"</string>
-    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"这将取消链接此设备，移除已保存的许可，并将 WAEX 返回到免费层。"</string>
+    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"这将取消链接此设备，移除已保存的许可，并将 TSWE 返回到免费层。"</string>
     <string name="waex_ui_today_1_40_pm" formatted="false">"今天，下午 1:40"</string>
     <string name="waex_ui_today_2_15_pm" formatted="false">"今天，下午 2:15"</string>
     <string name="waex_ui_today_9_00_am" formatted="false">"今天，上午 9:00"</string>
@@ -819,11 +819,11 @@
     <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"WaEnhancer X 注入失败"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"WAENHANCERX 设置位置"</string>
     <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX 仅支持具有已批准的 Xposed 框架的已root设备。在获取root权限之前，应用无法继续。"</string>
-    <string name="waex_ui_waex_1_s_is_available">"WAEX %1$s 可用"</string>
-    <string name="waex_ui_waex_compatibility_notice" formatted="false">"WAEX 兼容性通知"</string>
-    <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"为防止应用不稳定，WAEX 功能已暂时暂停。"</string>
-    <string name="waex_ui_waex_hooks_injected" formatted="false">"WAEX 挂钩已注入"</string>
-    <string name="waex_ui_waex_managed_keybox" formatted="false">"WAEX 管理的密钥盒"</string>
+    <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s 可用"</string>
+    <string name="waex_ui_waex_compatibility_notice" formatted="false">"TSWE 兼容性通知"</string>
+    <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"为防止应用不稳定，TSWE 功能已暂时暂停。"</string>
+    <string name="waex_ui_waex_hooks_injected" formatted="false">"TSWE 挂钩已注入"</string>
+    <string name="waex_ui_waex_managed_keybox" formatted="false">"TSWE 管理的密钥盒"</string>
     <string name="waex_ui_wait_until_a_newer_release_is_availabl" formatted="false">"请等待新版本发布"</string>
     <string name="waex_ui_want_to_see_yourself_here" formatted="false">"想在这里看到自己吗？"</string>
     <string name="waex_ui_we_couldn_t_load_the_supporters_right" formatted="false">"我们目前无法加载支持者。"</string>
@@ -844,7 +844,7 @@
     <string name="waex_ui_year" formatted="false">"/ 年"</string>
     <string name="waex_ui_yes" formatted="false">"是"</string>
     <string name="waex_ui_you" formatted="false">"你："</string>
-    <string name="waex_ui_you_can_manage_supported_versions_in_w" formatted="false">"你可以在 WAEX 设置中管理支持的版本。"</string>
+    <string name="waex_ui_you_can_manage_supported_versions_in_w" formatted="false">"你可以在 TSWE 设置中管理支持的版本。"</string>
     <string name="waex_ui_you_can_unlink_inactive_devices_here_t" formatted="false">"你可以在此处取消链接不活跃的设备，以释放新安装的插槽。取消链接你当前的设备将使此手机上的专业版停用。"</string>
     <string name="waex_ui_your_license_period_has_ended_pro_feat" formatted="false">"你的许可期限已结束。专业功能当前被锁定。"</string>
     <string name="waex_ui_your_previous_license_has_expired_ente" formatted="false">"你之前的许可已过期。输入新密钥以续订。"</string>
@@ -928,7 +928,7 @@
     <string name="waex_ui_mute_all_incoming_notifications" formatted="false">"静音所有来通知"</string>
     <string name="waex_ui_hide_online_status_typing_read_receipt" formatted="false">"隐藏在线状态、输入状态和已读回执"</string>
     <string name="waex_ui_force_close_and_relaunch_whatsapp" formatted="false">"强制关闭并重新启动 WhatsApp"</string>
-    <string name="waex_ui_open_waex_settings_and_preferences" formatted="false">"打开 WAEX 设置和首选项"</string>
+    <string name="waex_ui_open_waex_settings_and_preferences" formatted="false">"打开 TSWE 设置和首选项"</string>
     <string name="waex_ui_deleted" formatted="false">"已删除 •"</string>
     <string name="waex_ui_contact" formatted="false">"联系人："</string>
     <string name="waex_ui_number" formatted="false">"号码："</string>
@@ -953,9 +953,9 @@
     <string name="waex_ui_could_not_reopen_whatsapp" formatted="false">"无法重新打开 WhatsApp"</string>
     <string name="waex_ui_unable_to_restart_whatsapp" formatted="false">"无法重启 WhatsApp"</string>
     <string name="waex_ui_restart_operation_unavailable" formatted="false">"重启操作不可用"</string>
-    <string name="waex_ui_restarting_whatsapp_and_waex" formatted="false">"正在重启 WhatsApp 和 WAEX..."</string>
+    <string name="waex_ui_restarting_whatsapp_and_waex" formatted="false">"正在重启 WhatsApp 和 TSWE..."</string>
     <string name="waex_ui_unable_to_restart_apps" formatted="false">"无法重启应用"</string>
-    <string name="waex_ui_unable_to_relaunch_waex" formatted="false">"无法重新启动 WAEX"</string>
+    <string name="waex_ui_unable_to_relaunch_waex" formatted="false">"无法重新启动 TSWE"</string>
     <string name="waex_ui_a_contact" formatted="false">"一个联系人"</string>
     <string name="waex_ui_no_internet" formatted="false">"没有互联网"</string>
     <string name="waex_ui_ended" formatted="false">"已结束"</string>
@@ -967,10 +967,10 @@
     <string name="waex_ui_channel_recommendations_filter" formatted="false">"频道推荐过滤"</string>
     <string name="waex_ui_anti_edit" formatted="false">"防编辑"</string>
     <string name="waex_ui_media_status" formatted="false">"媒体状态"</string>
-    <string name="waex_ui_media_saved_v30" formatted="false">"已保存媒体 (WAEX)"</string>
+    <string name="waex_ui_media_saved_v30" formatted="false">"已保存媒体 (TSWE)"</string>
     <string name="waex_ui_media_save_failed_v30" formatted="false">"无法保存此媒体文件"</string>
     <string name="waex_ui_media_export_in_progress_v36" formatted="false">"媒体导出已经在进行中"</string>
-    <string name="waex_ui_audio_saved_v36" formatted="false">"音频已保存 (WAEX)"</string>
+    <string name="waex_ui_audio_saved_v36" formatted="false">"音频已保存 (TSWE)"</string>
     <string name="waex_ui_audio_save_failed_v36" formatted="false">"无法保存此音频文件"</string>
     <string name="waex_ui_call_audio_v36" formatted="false">"通话音频"</string>
     <string name="waex_ui_call_audio_if_supported_v36" formatted="false">"如果支持"</string>
@@ -986,11 +986,11 @@
     <string name="waex_l10n_version_check_unavailable">"版本检查不可用"</string>
     <string name="waex_l10n_recipient_unconfirmed">"无法验证聊天接收者"</string>
     <string name="waex_l10n_guard_unsupported">"您的 WhatsApp 版本 (%1$s) 与配置的版本规则不匹配。"</string>
-    <string name="waex_l10n_guard_rules_unavailable">"WAEX 无法从此 WhatsApp 进程读取其版本规则。请检查 WhatsApp 是否可以访问 WAEX 包及其资源。"</string>
-    <string name="waex_l10n_guard_prefs_unavailable">"WAEX 无法读取兼容性设置。请检查首选项桥并重启 WhatsApp。"</string>
-    <string name="waex_l10n_guard_version_unknown">"WAEX 无法确定已安装的 WhatsApp 版本。"</string>
-    <string name="waex_l10n_guard_paused">"为安全起见，WAEX 功能已暂停。这并不表示功能兼容性已确认。"</string>
-    <string name="waex_l10n_guard_review">"打开 WAEX 设置以查看问题。不要仅为隐藏访问错误而启用版本绕过。"</string>
+    <string name="waex_l10n_guard_rules_unavailable">"TSWE 无法从此 WhatsApp 进程读取其版本规则。请检查 WhatsApp 是否可以访问 TSWE 包及其资源。"</string>
+    <string name="waex_l10n_guard_prefs_unavailable">"TSWE 无法读取兼容性设置。请检查首选项桥并重启 WhatsApp。"</string>
+    <string name="waex_l10n_guard_version_unknown">"TSWE 无法确定已安装的 WhatsApp 版本。"</string>
+    <string name="waex_l10n_guard_paused">"为安全起见，TSWE 功能已暂停。这并不表示功能兼容性已确认。"</string>
+    <string name="waex_l10n_guard_review">"打开 TSWE 设置以查看问题。不要仅为隐藏访问错误而启用版本绕过。"</string>
     <string name="waex_l10n_last_report">"上次报告（非当前）：%1$s"</string>
     <string name="waex_l10n_detail_active">"已注入并激活（%1$d/%2$d 钩子激活）"</string>
     <string name="waex_l10n_detail_init">"已注入 • 初始化：%1$s"</string>
@@ -1081,7 +1081,7 @@
     <string name="waex_ui_uses_the_openai_audio_transcriptions_r" formatted="false">"使用 OpenAI /audio/transcriptions 请求格式。"</string>
     <string name="waex_ui_voice_note_is_too_long_to_transcribe" formatted="false">"语音注释太长，无法转录。"</string>
     <string name="waex_ui_voice_note_transcript" formatted="false">"语音笔记转录"</string>
-    <string name="waex_ui_waex_voice_transcripts" formatted="false">"WAEX 语音记录"</string>
+    <string name="waex_ui_waex_voice_transcripts" formatted="false">"TSWE 语音记录"</string>
     <string name="waex_ui_whatsapp_needs_microphone_access_to_di" formatted="false">"WhatsApp 需要麦克风访问权限才能听写。"</string>
     <string name="waex_ui_balanced_speed_and_accuracy" formatted="false">"平衡速度和准确性"</string>
     <string name="waex_ui_cancel" formatted="false">"取消"</string>

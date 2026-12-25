@@ -847,7 +847,7 @@ fun GlobalPrivacySettingsScreen(
                                             verticalAlignment = Alignment.CenterVertically
                                         ) {
                                             Text(
-                                                text = UiText.get(R.string.waex_ui_show_in_3_dots_waex_menu, "Show in 3-dots / WAEX menu"),
+                                                text = UiText.get(R.string.waex_ui_show_in_3_dots_waex_menu, "Show in 3-dots / TSWE menu"),
                                                 style = typography.bodySm,
                                                 color = colors.onSurface,
                                                 modifier = Modifier.weight(1f).padding(end = 8.dp)
@@ -933,7 +933,7 @@ fun GlobalPrivacySettingsScreen(
                                             color = colors.primary
                                         )
                                         listOf(
-                                            Triple(UiText.get(R.string.waex_ui_show_in_3_dots_waex_menu, "Show in 3-dots / WAEX menu"), lockedOpenViaMenu) { checked: Boolean ->
+                                            Triple(UiText.get(R.string.waex_ui_show_in_3_dots_waex_menu, "Show in 3-dots / TSWE menu"), lockedOpenViaMenu) { checked: Boolean ->
                                                 lockedOpenViaMenu = checked
                                                 preferenceManager.putBoolean("locked_open_via_menu", checked)
                                                 if (checked) {
@@ -1180,7 +1180,7 @@ fun GlobalPrivacySettingsScreen(
                                             color = colors.primary
                                         )
                                         Text(
-                                            text = UiText.get(R.string.waex_ui_choose_where_to_show_the_waex_settings, "Choose where to show the WAEX settings entry point"),
+                                            text = UiText.get(R.string.waex_ui_choose_where_to_show_the_waex_settings, "Choose where to show the TSWE settings entry point"),
                                             style = typography.bodyMd,
                                             color = colors.onSurfaceVariant,
                                             fontSize = 11.sp
@@ -1245,7 +1245,7 @@ fun GlobalPrivacySettingsScreen(
                                             color = colors.primary
                                         )
                                         Text(
-                                            text = UiText.get(R.string.waex_ui_how_waex_items_appear_in_whatsapp_s_ho, "How WAEX items appear in WhatsApp's home menu"),
+                                            text = UiText.get(R.string.waex_ui_how_waex_items_appear_in_whatsapp_s_ho, "How TSWE items appear in WhatsApp's home menu"),
                                             style = typography.bodyMd,
                                             color = colors.onSurfaceVariant,
                                             fontSize = 11.sp

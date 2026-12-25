@@ -191,7 +191,7 @@ public final class DiagnosticsJournal {
                     + "Module version: " + safeVersion + "\n"
                     + "Android SDK: " + Math.max(0, sdk) + "\n"
                     + "Generated epoch ms: " + Math.max(0L, now) + "\n"
-                    + "Scope: WAEX manager crashes, screen types, changed setting keys, "
+                    + "Scope: TSWE manager crashes, screen types, changed setting keys, "
                     + "authenticated hook startup health and failure counts.\n"
                     + "Optional advanced capture: WhatsApp-owned Android process exit reasons "
                     + "reported on a later startup, only for events after explicit consent "

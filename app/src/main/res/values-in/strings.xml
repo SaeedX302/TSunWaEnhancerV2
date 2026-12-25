@@ -33,7 +33,7 @@
     <string name="nav_search">Cari</string>
     <string name="module_settings_title">Pengaturan Modul</string>
     <string name="app_theme_title">Tema Aplikasi</string>
-    <string name="app_theme_desc">Pilih tampilan WAEX</string>
+    <string name="app_theme_desc">Pilih tampilan TSWE</string>
     <string name="choose_app_theme">Pilih tema aplikasi</string>
     <string name="theme_follow_system">Ikuti sistem</string>
     <string name="theme_light">Ringan</string>
@@ -154,7 +154,7 @@
     <string name="feat_show_dndmode_desc">Tampilkan tombol untuk Mode DND pada toolbar layar beranda</string>
     <string name="feat_restartbutton_title">Aktifkan Tombol Mulai Ulang</string>
     <string name="feat_restartbutton_desc">Tombol Tambah di Layar Beranda untuk Memulai Ulang Aplikasi</string>
-    <string name="feat_open_wae_title">Aktifkan Tombol WAEX</string>
+    <string name="feat_open_wae_title">Aktifkan Tombol TSWE</string>
     <string name="feat_open_wae_desc">Tombol Tambah di Layar Utama atau Pengaturan WhatsApp untuk membuka Wa Enhancer</string>
     <string name="feat_message_bomber_title">Pembom Pesan</string>
     <string name="feat_message_bomber_desc">Kirim rangkaian pesan singkat dan tertunda dari dalam obrolan WhatsApp</string>
@@ -440,7 +440,7 @@
     <string name="waex_ui_github_rate_limited_desc" formatted="false">Batas API GitHub tercapai. Tarik untuk menyegarkan atau coba lagi dalam beberapa menit.</string>
     <string name="waex_ui_native_igstatus" formatted="false">IGStatus Asli</string>
     <string name="waex_ui_network_timeout_message" formatted="false">Permintaan memakan waktu terlalu lama. Periksa koneksi Anda dan coba lagi.</string>
-    <string name="waex_ui_network_unreachable_message" formatted="false">WAEX tidak dapat menjangkau layanan. Periksa koneksi Anda dan coba lagi.</string>
+    <string name="waex_ui_network_unreachable_message" formatted="false">TSWE tidak dapat menjangkau layanan. Periksa koneksi Anda dan coba lagi.</string>
     <string name="waex_ui_show_as_deleted" formatted="false">Tampilkan sebagai Pesan Dihapus</string>
     <string name="waex_ui_show_as_deleted_desc" formatted="false">Tampilkan pesan yang dihapus menggunakan tata letak pesan dihapus asli WhatsApp</string>
 </resources>

@@ -34,7 +34,7 @@
     <string name="nav_search">Iskanje</string>
     <string name="module_settings_title">Nastavitve modula</string>
     <string name="app_theme_title">Tema aplikacije</string>
-    <string name="app_theme_desc">Izberi videz WAEX-a</string>
+    <string name="app_theme_desc">Izberi videz TSWE-a</string>
     <string name="choose_app_theme">Izberi temo aplikacije</string>
     <string name="theme_follow_system">Sledi sistemu</string>
     <string name="theme_light">Svetla</string>
@@ -155,7 +155,7 @@
     <string name="feat_show_dndmode_desc">Prikazovanje gumba za način Ne moti na orodni vrstici v začetnem pogledu</string>
     <string name="feat_restartbutton_title">Omogoči gumb za ponovni zagon</string>
     <string name="feat_restartbutton_desc">Dodajanje gumba na v začetnem pogledu za ponovni zagon aplikacije</string>
-    <string name="feat_open_wae_title">Omogoči gumb WAEX</string>
+    <string name="feat_open_wae_title">Omogoči gumb TSWE</string>
     <string name="feat_open_wae_desc">Dodajanje gumba v začetnem pogledu ali v nastavitvah WhatsAppa za odpiranje Wa Enhancer-ja X</string>
     <string name="feat_message_bomber_title">Bombardiranje s sporočili</string>
     <string name="feat_message_bomber_desc">Pošiljanje kratkega, časovno zamaknjenega zaporedja sporočil znotraj klepeta v WhatsAppu</string>
@@ -441,7 +441,7 @@
     <string name="waex_ui_github_rate_limited_desc" formatted="false">Dosežena je omejitev API-ja GitHub. Povlecite za osvežitev ali poskusite znova čez nekaj minut.</string>
     <string name="waex_ui_native_igstatus" formatted="false">Izvorni IGStatus</string>
     <string name="waex_ui_network_timeout_message" formatted="false">Zahtevek je trajal predolgo. Preverite povezavo in poskusite znova.</string>
-    <string name="waex_ui_network_unreachable_message" formatted="false">WAEX ni mogel doseči storitve. Preverite povezavo in poskusite znova.</string>
+    <string name="waex_ui_network_unreachable_message" formatted="false">TSWE ni mogel doseči storitve. Preverite povezavo in poskusite znova.</string>
     <string name="waex_ui_show_as_deleted" formatted="false">Prikaži kot izbrisano sporočilo</string>
     <string name="waex_ui_show_as_deleted_desc" formatted="false">Prikaz izbrisanih sporočil z izvorno postavitvijo WhatsApp za izbrisana sporočila</string>
 
@@ -544,7 +544,7 @@
     <string name="report_issue_step_create">Ustvarjanje tvoje prijave</string>
     <string name="report_issue_done">Prijava je ustvarjena!</string>
     <string name="report_issue_done_desc">O napredku te bomo obveščali v Telegramu.</string>
-    <string name="report_issue_logs_failed">Dnevnikov aplikacije %1$s ni bilo mogoče prebrati, zato ni bilo nič poslano. Preveri, ali ima WAEX dostop root in ali se je aplikacija %1$s že vsaj enkrat odprla, nato poskusi znova.</string>
+    <string name="report_issue_logs_failed">Dnevnikov aplikacije %1$s ni bilo mogoče prebrati, zato ni bilo nič poslano. Preveri, ali ima TSWE dostop root in ali se je aplikacija %1$s že vsaj enkrat odprla, nato poskusi znova.</string>
     <string name="report_issue_unconfirmed">Ni bilo mogoče potrditi, da je bilo poročilo poslano. Najprej preveri »Moje prijave«. Če ga tam ni, poskusi znova.</string>
     <string name="report_issue_rejected">Strežnik ni mogel sprejeti tvojega poročila, zato ni bilo nič poslano. Poskusi znova čez nekaj trenutkov.</string>
     <string name="report_issue_title_preview">Prikazano bo kot: %1$s</string>

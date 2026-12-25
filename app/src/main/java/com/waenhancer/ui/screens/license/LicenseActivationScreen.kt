@@ -229,7 +229,7 @@ fun LicenseActivationScreen() {
     if (showRemoveLicenseDialog) {
         WaexConfirmationBottomSheet(
             title = UiText.get(R.string.waex_ui_remove_license_confirmation, "Remove License?"),
-            message = UiText.get(R.string.waex_ui_this_will_unlink_this_device_remove_th, "This will unlink this device, remove the saved license, and return WAEX to the Free tier."),
+            message = UiText.get(R.string.waex_ui_this_will_unlink_this_device_remove_th, "This will unlink this device, remove the saved license, and return TSWE to the Free tier."),
             confirmLabel = UiText.get(R.string.waex_ui_remove_license_action, "Remove License"),
             destructive = true,
             confirmEnabled = !isRemovingLicense,
@@ -492,7 +492,7 @@ fun LicenseActivationScreen() {
                                 ) {
                                     if (licenseKeyInput.isEmpty()) {
                                         Text(
-                                            text = "WAEX-XXXX-XXXX-XXXX",
+                                            text = "TSWE-XXXX-XXXX-XXXX",
                                             style = typography.bodyMd.copy(
                                                 fontFamily = FontFamily.Monospace,
                                                 letterSpacing = 1.sp
@@ -537,7 +537,7 @@ fun LicenseActivationScreen() {
                             onClick = {
                                 val trimmedKey = licenseKeyInput.trim().uppercase(Locale.US)
                                 if (!LicenseManager.isValidLicensePattern(trimmedKey)) {
-                                    errorMessage = UiText.get(R.string.waex_ui_invalid_key_format_expected_waex_xxxx, "Invalid key format. Expected: WAEX-XXXX-XXXX-XXXX")
+                                    errorMessage = UiText.get(R.string.waex_ui_invalid_key_format_expected_waex_xxxx, "Invalid key format. Expected: TSWE-XXXX-XXXX-XXXX")
                                     return@Button
                                 }
                                 isVerifying = true

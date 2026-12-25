@@ -157,7 +157,7 @@
     <string name="waex_ui_check_when_whatsapp_opens" formatted="false">"Preveri, kdaj se odpre WhatsApp"</string>
     <string name="waex_ui_checking_root_access" formatted="false">"Preverjam dostop do korena"</string>
     <string name="waex_ui_choose_color" formatted="false">"Izberi barvo"</string>
-    <string name="waex_ui_choose_where_to_show_the_waex_settings" formatted="false">"Izberi, kje pokazati vstopno točko nastavitev WAEX"</string>
+    <string name="waex_ui_choose_where_to_show_the_waex_settings" formatted="false">"Izberi, kje pokazati vstopno točko nastavitev TSWE"</string>
     <string name="waex_ui_classic_regular" formatted="false">"Klasično (Navadno)"</string>
     <string name="waex_ui_clear_all_custom_rules" formatted="false">"Počistiti vse po meri nastavljene pravila?"</string>
     <string name="waex_ui_clear_all" formatted="false">"Počisti vse"</string>
@@ -255,7 +255,7 @@ Za uporabo sprememb znova zaženite WhatsApp?"</string>
     <string name="waex_ui_dismiss" formatted="false">"Zavrni"</string>
     <string name="waex_ui_display_over_other_apps" formatted="false">"Prikaži čez druge aplikacije"</string>
     <string name="waex_ui_displays_the_custom_privacy_shortcut_i" formatted="false">"Prikazuje bližnjico za zasebnost po meri na obeh mestih"</string>
-    <string name="waex_ui_dissociating_your_current_phone_will_r" formatted="false">"Odklop trenutnega telefona bo WAEX povrnil na brezplačno raven in znova zagnal aplikacijo."</string>
+    <string name="waex_ui_dissociating_your_current_phone_will_r" formatted="false">"Odklop trenutnega telefona bo TSWE povrnil na brezplačno raven in znova zagnal aplikacijo."</string>
     <string name="waex_ui_dnd_off" formatted="false">"DND: IZKLOPLJENO"</string>
     <string name="waex_ui_dnd_on" formatted="false">"DND: VKLOPLJENO"</string>
     <string name="waex_ui_do_you_want_to_send_this_sticker_to_th" formatted="false">"Ali želite poslati ta nalepka v klepet?"</string>
@@ -317,7 +317,7 @@ Extra: sporočilo:Vaš avtomatizirani odgovor tukaj"</string>
     <string name="waex_ui_features" formatted="false">"Funkcije"</string>
     <string name="waex_ui_filter_items" formatted="false">"Filtriraj predmete"</string>
     <string name="waex_ui_filter_view_id" formatted="false">"Filtriraj ID pogleda"</string>
-    <string name="waex_ui_force_waex_hooks_to_run_on_any_version" formatted="false">"Prisilite, da se WAEX hook-i zaženejo v kateri koli različici brez preverjanja (Napredno)"</string>
+    <string name="waex_ui_force_waex_hooks_to_run_on_any_version" formatted="false">"Prisilite, da se TSWE hook-i zaženejo v kateri koli različici brez preverjanja (Napredno)"</string>
     <string name="waex_ui_framework_package" formatted="false">"Paketa ogrodja"</string>
     <string name="waex_ui_framework_version" formatted="false">"Različica ogrodja"</string>
     <string name="waex_ui_free" formatted="false">"Brezplačno"</string>
@@ -352,7 +352,7 @@ Ponovno zaženi WhatsApp, da se spremembe uveljavijo?"</string>
     <string name="waex_ui_groq_api_key" formatted="false">"Groq API ključ"</string>
     <string name="waex_ui_group_1_s_preserved">"Skupina • %1$s ohranjena"</string>
     <string name="waex_ui_grouped" formatted="false">"Združeno"</string>
-    <string name="waex_ui_grouped_under_waex" formatted="false">"Združeno pod WAEX"</string>
+    <string name="waex_ui_grouped_under_waex" formatted="false">"Združeno pod TSWE"</string>
     <string name="waex_ui_groups" formatted="false">"Skupine"</string>
     <string name="waex_ui_hardware_locked_feature_activation" formatted="false">"Aktivacija funkcije, zaklenjene na strojni opremi"</string>
     <string name="waex_ui_hd_upload" formatted="false">"HD nalaganje"</string>
@@ -384,7 +384,7 @@ Ponovno zaženi WhatsApp, da se spremembe uveljavijo?"</string>
     <string name="waex_ui_horizontal_margin" formatted="false">"Horizontalni rob"</string>
     <string name="waex_ui_horizontal_inner_padding" formatted="false">"Horizontalna notranja opura"</string>
     <string name="waex_ui_how_to_configure_rules" formatted="false">"Kako nastaviti pravila"</string>
-    <string name="waex_ui_how_waex_items_appear_in_whatsapp_s_ho" formatted="false">"Kako se WAEX elementi prikažejo v domačem meniju WhatsApp"</string>
+    <string name="waex_ui_how_waex_items_appear_in_whatsapp_s_ho" formatted="false">"Kako se TSWE elementi prikažejo v domačem meniju WhatsApp"</string>
     <string name="waex_ui_hue" formatted="false">"Odtenek"</string>
     <string name="waex_ui_icon_label_spacing" formatted="false">"Razmik med ikono in oznako"</string>
     <string name="waex_ui_icon_size" formatted="false">"Velikost ikone"</string>
@@ -427,7 +427,7 @@ Ponovno zaženi WhatsApp, da se spremembe uveljavijo?"</string>
     <string name="waex_ui_instant_automated_delivery_via_telegra" formatted="false">"Neposredna samodejna dostava preko bota Telegram"</string>
     <string name="waex_ui_instantly_rejects_and_shows_call_decli" formatted="false">"Takoj zavrne in prikaže klic zavrnjen"</string>
     <string name="waex_ui_integrity_estimate" formatted="false">"Ocena integritete"</string>
-    <string name="waex_ui_invalid_key_format_expected_waex_xxxx" formatted="false">"Neveljavna oblika ključa. Pričakovano: WAEX-XXXX-XXXX-XXXX"</string>
+    <string name="waex_ui_invalid_key_format_expected_waex_xxxx" formatted="false">"Neveljavna oblika ključa. Pričakovano: TSWE-XXXX-XXXX-XXXX"</string>
     <string name="waex_ui_invalid_keybox_1_s">"Neveljaven keybox: %1$s"</string>
     <string name="waex_ui_invalid_value" formatted="false">"Neveljavna vrednost"</string>
     <string name="waex_ui_ios_frosted_glass" formatted="false">"iOS Frosted Glass"</string>
@@ -543,7 +543,7 @@ Tapnite »Dodaj pravilo«, da izberete neprepoznano aplikacijo in samodejno regi
     <string name="waex_ui_open_locked_chats_uppercase" formatted="false">"ODPRI ZAKLENJENE CHATE"</string>
     <string name="waex_ui_open_locked_chats_label" formatted="false">"Odpri zaklenjene chate"</string>
     <string name="waex_ui_open_to_hire" formatted="false">"Na voljo za najem"</string>
-    <string name="waex_ui_open_waex_settings" formatted="false">"Odpri nastavitve WAEX"</string>
+    <string name="waex_ui_open_waex_settings" formatted="false">"Odpri nastavitve TSWE"</string>
     <string name="waex_ui_open_your_github_profile" formatted="false">"Odpri svoj profil GitHub"</string>
     <string name="waex_ui_optional_permissions" formatted="false">"Neobvezna dovoljenja"</string>
     <string name="waex_ui_opus_opus" formatted="false">"Opus (.opus)"</string>
@@ -585,7 +585,7 @@ Tapnite »Dodaj pravilo«, da izberete neprepoznano aplikacijo in samodejno regi
     <string name="waex_ui_pro_yearly" formatted="false">"Pro Letno"</string>
     <string name="waex_ui_profile_photo_download" formatted="false">"Prenos profilne fotografije"</string>
     <string name="waex_ui_profile_photo_is_not_ready_yet" formatted="false">"Profilna fotografija še ni pripravljena"</string>
-    <string name="waex_ui_profile_photo_saved_to_pictures_waex_p" formatted="false">"Profilna fotografija je shranjena v Slike/WAEX/Profilne fotografije"</string>
+    <string name="waex_ui_profile_photo_saved_to_pictures_waex_p" formatted="false">"Profilna fotografija je shranjena v Slike/TSWE/Profilne fotografije"</string>
     <string name="waex_ui_purchase_license_key" formatted="false">"Nakup licenčnega ključa"</string>
     <string name="waex_ui_ready" formatted="false">"Pripravljeno"</string>
     <string name="waex_ui_real_time_preview_of_how_whatsapp_bott" formatted="false">"Predogled v realnem času, kako izgleda WhatsApp spodnji navigacijski gumb"</string>
@@ -681,7 +681,7 @@ Tapnite »Dodaj pravilo«, da izberete neprepoznano aplikacijo in samodejno regi
     <string name="waex_ui_share_selected" formatted="false">"Deli izbrano"</string>
     <string name="waex_ui_shield_heart" formatted="false">"Ščit srce"</string>
     <string name="waex_ui_show_hook_injection_toast" formatted="false">"Prikaži obvestilo o vbrizgavanju hooka"</string>
-    <string name="waex_ui_show_in_3_dots_waex_menu" formatted="false">"Pokaži v meniju s 3 pikami / WAEX"</string>
+    <string name="waex_ui_show_in_3_dots_waex_menu" formatted="false">"Pokaži v meniju s 3 pikami / TSWE"</string>
     <string name="waex_ui_show_it_again_on_the_next_check" formatted="false">"Pokaži to znova ob naslednji preverbi"</string>
     <string name="waex_ui_show_restart_sheet_after_changes" formatted="false">"Pokaži list za ponovni zagon po spremembah"</string>
     <string name="waex_ui_show_the_injecting_hooks_notification" formatted="false">"Pokaži obvestilo o vbrizgavanju vtičnikov, ko se WhatsApp odpre"</string>
@@ -699,7 +699,7 @@ Tapnite »Dodaj pravilo«, da izberete neprepoznano aplikacijo in samodejno regi
     <string name="waex_ui_status" formatted="false">"Status"</string>
     <string name="waex_ui_status_download" formatted="false">"Prenesi status"</string>
     <string name="waex_ui_status_forward" formatted="false">"Posreduj status"</string>
-    <string name="waex_ui_status_saved_to_gallery_waex" formatted="false">"Status shranjen v galerijo (WAEX)"</string>
+    <string name="waex_ui_status_saved_to_gallery_waex" formatted="false">"Status shranjen v galerijo (TSWE)"</string>
     <string name="waex_ui_status_splitter" formatted="false">"Razdelilec statusa"</string>
     <string name="waex_ui_status_text" formatted="false">"Besedilo statusa"</string>
     <string name="waex_ui_stickers" formatted="false">"Nalepke"</string>
@@ -736,7 +736,7 @@ Tapnite »Dodaj pravilo«, da izberete neprepoznano aplikacijo in samodejno regi
     <string name="waex_ui_this_is_a_local_configuration_audit_no" formatted="false">"To je lokalni pregled konfiguracije, ne sodba Googla Play Integrity v živo."</string>
     <string name="waex_ui_this_message_was_sent_via_a_linked_dev" formatted="false">"To sporočilo je bilo poslano preko Povezane naprave (Namizje/Telefon)"</string>
     <string name="waex_ui_this_will_disconnect_1_s_from_your_lic">"To bo odklopilo '%1$s' od vaše licenčne ključnice in sprostilo mesto za napravo."</string>
-    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"To bo odvezalo to napravo, odstranilo shranjeno licenco in vrnilo WAEX v Brezplačni paket."</string>
+    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"To bo odvezalo to napravo, odstranilo shranjeno licenco in vrnilo TSWE v Brezplačni paket."</string>
     <string name="waex_ui_today_1_40_pm" formatted="false">"Danes, 13:40"</string>
     <string name="waex_ui_today_2_15_pm" formatted="false">"Danes, 14:15"</string>
     <string name="waex_ui_today_9_00_am" formatted="false">"Danes, 9:00"</string>
@@ -819,11 +819,11 @@ Posodobljeno: %1$s"</string>
     <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"Vbrizg WaEnhancer X ni uspel"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"NAMESTITEV NASTAVITEV WAENHANCERX"</string>
     <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX podpira samo naprave z root dostopom s potrjenim Xposed okvirjem. Aplikacija ne more nadaljevati, dokler root dostop ni na voljo."</string>
-    <string name="waex_ui_waex_1_s_is_available">"WAEX %1$s je na voljo"</string>
-    <string name="waex_ui_waex_compatibility_notice" formatted="false">"Obvestilo o združljivosti WAEX"</string>
-    <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"Funkcije WAEX so začasno ustavljene zaradi varnosti, da se prepreči nestabilnost aplikacije."</string>
-    <string name="waex_ui_waex_hooks_injected" formatted="false">"Vtičniki WAEX so vbrizgani"</string>
-    <string name="waex_ui_waex_managed_keybox" formatted="false">"WAEX upravljana škatla s ključi"</string>
+    <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s je na voljo"</string>
+    <string name="waex_ui_waex_compatibility_notice" formatted="false">"Obvestilo o združljivosti TSWE"</string>
+    <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"Funkcije TSWE so začasno ustavljene zaradi varnosti, da se prepreči nestabilnost aplikacije."</string>
+    <string name="waex_ui_waex_hooks_injected" formatted="false">"Vtičniki TSWE so vbrizgani"</string>
+    <string name="waex_ui_waex_managed_keybox" formatted="false">"TSWE upravljana škatla s ključi"</string>
     <string name="waex_ui_wait_until_a_newer_release_is_availabl" formatted="false">"Počakajte, da bo na voljo novejša različica"</string>
     <string name="waex_ui_want_to_see_yourself_here" formatted="false">"Si želite videti sebe tukaj?"</string>
     <string name="waex_ui_we_couldn_t_load_the_supporters_right" formatted="false">"Trenutno nismo mogli naložiti podpornikov."</string>
@@ -844,7 +844,7 @@ Znova zaženite WhatsApp, da uporabite spremembe?"</string>
     <string name="waex_ui_year" formatted="false">"/ leto"</string>
     <string name="waex_ui_yes" formatted="false">"Da"</string>
     <string name="waex_ui_you" formatted="false">"Vi:"</string>
-    <string name="waex_ui_you_can_manage_supported_versions_in_w" formatted="false">"Podprte različice lahko upravljate v nastavitvah WAEX."</string>
+    <string name="waex_ui_you_can_manage_supported_versions_in_w" formatted="false">"Podprte različice lahko upravljate v nastavitvah TSWE."</string>
     <string name="waex_ui_you_can_unlink_inactive_devices_here_t" formatted="false">"Neaktivne naprave lahko tukaj odklopite, da sprostite mesta za nove namestitve. Odklop trenutne naprave bo deaktiviral Pro na tem telefonu."</string>
     <string name="waex_ui_your_license_period_has_ended_pro_feat" formatted="false">"Vaše licenčno obdobje se je končalo. Funkcije Pro so trenutno zaklenjene."</string>
     <string name="waex_ui_your_previous_license_has_expired_ente" formatted="false">"Vaša prejšnja licenca je potekla. Vnesite nov ključ za podaljšanje."</string>
@@ -930,7 +930,7 @@ Znova zaženite WhatsApp, da uporabite spremembe?"</string>
     <string name="waex_ui_mute_all_incoming_notifications" formatted="false">"Utišaj vsa dohodna obvestila"</string>
     <string name="waex_ui_hide_online_status_typing_read_receipt" formatted="false">"Skrij status na spletu, tipkanje in potrdila o prebranem"</string>
     <string name="waex_ui_force_close_and_relaunch_whatsapp" formatted="false">"Prisili zapiranje in ponovno zagnanje WhatsApp"</string>
-    <string name="waex_ui_open_waex_settings_and_preferences" formatted="false">"Odpri nastavitve in preference WAEX"</string>
+    <string name="waex_ui_open_waex_settings_and_preferences" formatted="false">"Odpri nastavitve in preference TSWE"</string>
     <string name="waex_ui_deleted" formatted="false">"Izbrisano •"</string>
     <string name="waex_ui_contact" formatted="false">"Kontakt:"</string>
     <string name="waex_ui_number" formatted="false">"Številka:"</string>
@@ -955,9 +955,9 @@ Znova zaženite WhatsApp, da uporabite spremembe?"</string>
     <string name="waex_ui_could_not_reopen_whatsapp" formatted="false">"Ni bilo mogoče znova odpreti WhatsApp"</string>
     <string name="waex_ui_unable_to_restart_whatsapp" formatted="false">"Ni mogoče ponovno zagnati WhatsApp"</string>
     <string name="waex_ui_restart_operation_unavailable" formatted="false">"Operacija ponovnega zagona ni na voljo"</string>
-    <string name="waex_ui_restarting_whatsapp_and_waex" formatted="false">"Ponovni zagon WhatsApp in WAEX..."</string>
+    <string name="waex_ui_restarting_whatsapp_and_waex" formatted="false">"Ponovni zagon WhatsApp in TSWE..."</string>
     <string name="waex_ui_unable_to_restart_apps" formatted="false">"Ne morem znova zagnati aplikacij"</string>
-    <string name="waex_ui_unable_to_relaunch_waex" formatted="false">"Ne morem znova zagnati WAEX"</string>
+    <string name="waex_ui_unable_to_relaunch_waex" formatted="false">"Ne morem znova zagnati TSWE"</string>
     <string name="waex_ui_a_contact" formatted="false">"Stik"</string>
     <string name="waex_ui_no_internet" formatted="false">"Brez interneta"</string>
     <string name="waex_ui_ended" formatted="false">"Končano"</string>
@@ -969,10 +969,10 @@ Znova zaženite WhatsApp, da uporabite spremembe?"</string>
     <string name="waex_ui_channel_recommendations_filter" formatted="false">"Filter priporočil kanalov"</string>
     <string name="waex_ui_anti_edit" formatted="false">"Anti urejanje"</string>
     <string name="waex_ui_media_status" formatted="false">"Status medijev"</string>
-    <string name="waex_ui_media_saved_v30" formatted="false">"Mediji shranjeni (WAEX)"</string>
+    <string name="waex_ui_media_saved_v30" formatted="false">"Mediji shranjeni (TSWE)"</string>
     <string name="waex_ui_media_save_failed_v30" formatted="false">"Ne morem shraniti te medijske datoteke"</string>
     <string name="waex_ui_media_export_in_progress_v36" formatted="false">"Izvoz medijev je že v teku"</string>
-    <string name="waex_ui_audio_saved_v36" formatted="false">"Zvočni posnetek shranjen (WAEX)"</string>
+    <string name="waex_ui_audio_saved_v36" formatted="false">"Zvočni posnetek shranjen (TSWE)"</string>
     <string name="waex_ui_audio_save_failed_v36" formatted="false">"Ni mogoče shraniti te zvočne datoteke"</string>
     <string name="waex_ui_call_audio_v36" formatted="false">"Klicni zvočni posnetek"</string>
     <string name="waex_ui_call_audio_if_supported_v36" formatted="false">"Če je podprto"</string>
@@ -988,11 +988,11 @@ Znova zaženite WhatsApp, da uporabite spremembe?"</string>
     <string name="waex_l10n_version_check_unavailable">"Preverjanje različice ni na voljo"</string>
     <string name="waex_l10n_recipient_unconfirmed">"Ni mogoče preveriti prejemnika klepeta"</string>
     <string name="waex_l10n_guard_unsupported">"Vaša različica WhatsApp (%1$s) ne ustreza konfiguriranim pravilom različic."</string>
-    <string name="waex_l10n_guard_rules_unavailable">"WAEX ni mogel prebrati svojih pravil različic iz tega procesa WhatsApp. Preverite, ali lahko WhatsApp dostopa do paketa WAEX in njegovih virov."</string>
-    <string name="waex_l10n_guard_prefs_unavailable">"WAEX ni mogel prebrati nastavitev združljivosti. Preverite most nastavitev in znova zaženite WhatsApp."</string>
-    <string name="waex_l10n_guard_version_unknown">"WAEX ni mogel določiti nameščene različice WhatsApp."</string>
-    <string name="waex_l10n_guard_paused">"Funkcije WAEX so za varnost začasno ustavljene. To ni potrditev funkcionalne združljivosti."</string>
-    <string name="waex_l10n_guard_review">"Odprite nastavitve WAEX za pregled težave. Ne omogočite zaobidenja različice samo zato, da bi prikrili napako dostopa."</string>
+    <string name="waex_l10n_guard_rules_unavailable">"TSWE ni mogel prebrati svojih pravil različic iz tega procesa WhatsApp. Preverite, ali lahko WhatsApp dostopa do paketa TSWE in njegovih virov."</string>
+    <string name="waex_l10n_guard_prefs_unavailable">"TSWE ni mogel prebrati nastavitev združljivosti. Preverite most nastavitev in znova zaženite WhatsApp."</string>
+    <string name="waex_l10n_guard_version_unknown">"TSWE ni mogel določiti nameščene različice WhatsApp."</string>
+    <string name="waex_l10n_guard_paused">"Funkcije TSWE so za varnost začasno ustavljene. To ni potrditev funkcionalne združljivosti."</string>
+    <string name="waex_l10n_guard_review">"Odprite nastavitve TSWE za pregled težave. Ne omogočite zaobidenja različice samo zato, da bi prikrili napako dostopa."</string>
     <string name="waex_l10n_last_report">"Zadnje poročilo (ni trenutno): %1$s"</string>
     <string name="waex_l10n_detail_active">"Vbrizgano in aktivno (%1$d/%2$d aktivnih ključev)"</string>
     <string name="waex_l10n_detail_init">"Vbrizgano • Inicijalizacija: %1$s"</string>
@@ -1083,7 +1083,7 @@ Znova zaženite WhatsApp, da uporabite spremembe?"</string>
     <string name="waex_ui_uses_the_openai_audio_transcriptions_r" formatted="false">"Uporablja obliko zahteve OpenAI /audio/transcriptions."</string>
     <string name="waex_ui_voice_note_is_too_long_to_transcribe" formatted="false">"Glasovni zapis je predolg za prepis."</string>
     <string name="waex_ui_voice_note_transcript" formatted="false">"Prepis glasovne opombe"</string>
-    <string name="waex_ui_waex_voice_transcripts" formatted="false">"WAEX glasovni prepisi"</string>
+    <string name="waex_ui_waex_voice_transcripts" formatted="false">"TSWE glasovni prepisi"</string>
     <string name="waex_ui_whatsapp_needs_microphone_access_to_di" formatted="false">"WhatsApp potrebuje dostop do mikrofona za narekovanje."</string>
     <string name="waex_ui_balanced_speed_and_accuracy" formatted="false">"Uravnotežena hitrost in natančnost"</string>
     <string name="waex_ui_cancel" formatted="false">"Prekliči"</string>

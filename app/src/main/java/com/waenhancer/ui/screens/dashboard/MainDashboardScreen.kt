@@ -159,7 +159,7 @@ fun MainDashboardScreen(
     }
     val startBackup = {
         val stamp = SimpleDateFormat("yyyyMMdd-HHmm", Locale.US).format(Date())
-        runCatching { backupLauncher.launch("WAEX-settings-$stamp.waex") }
+        runCatching { backupLauncher.launch("TSWE-settings-$stamp.waex") }
             .onFailure { Toast.makeText(context, UiText.get(R.string.waex_ui_could_not_open_file_picker_1_s, "Could not open file picker: %1\$s", it.message), Toast.LENGTH_LONG).show() }
         Unit
     }

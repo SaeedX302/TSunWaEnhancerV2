@@ -337,7 +337,7 @@ public final class VoiceNoteTranscriptionHook extends BaseFeature {
         NotificationManager manager = context.getSystemService(NotificationManager.class);
         if (manager != null && manager.getNotificationChannel(CHANNEL_ID) == null) {
             manager.createNotificationChannel(new NotificationChannel(CHANNEL_ID,
-                    UiText.get(R.string.waex_ui_waex_voice_transcripts, "WAEX voice transcripts"),
+                    UiText.get(R.string.waex_ui_waex_voice_transcripts, "TSWE voice transcripts"),
                     NotificationManager.IMPORTANCE_LOW));
         }
         return CHANNEL_ID;

@@ -597,7 +597,7 @@ public class MainHook implements IXposedHookLoadPackage, IXposedHookZygoteInit {
                         if (!INJECTION_TOAST_SHOWN.compareAndSet(false, true)) return;
                         activity.runOnUiThread(() -> Toast.makeText(
                                 activity,
-                                UiText.get(R.string.waex_ui_waex_hooks_injected, "WAEX hooks injected"),
+                                UiText.get(R.string.waex_ui_waex_hooks_injected, "TSWE hooks injected"),
                                 Toast.LENGTH_SHORT
                         ).show());
                     }

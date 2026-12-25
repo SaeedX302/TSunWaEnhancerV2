@@ -47,7 +47,7 @@ public final class FeatureLoadingNotifier {
                 if (!manager.areNotificationsEnabled()) return false;
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                     NotificationChannel channel = new NotificationChannel(CHANNEL_ID,
-                            UiText.get(R.string.waex_ui_feature_loading_channel, "WAEX feature loading"),
+                            UiText.get(R.string.waex_ui_feature_loading_channel, "TSWE feature loading"),
                             NotificationManager.IMPORTANCE_LOW);
                     channel.setSound(null, null);
                     channel.enableVibration(false);

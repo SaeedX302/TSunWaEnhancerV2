@@ -99,7 +99,7 @@ public final class GalleryMediaExporter {
         values.put(MediaStore.MediaColumns.DISPLAY_NAME, name);
         values.put(MediaStore.MediaColumns.MIME_TYPE, format.mime);
         values.put(MediaStore.MediaColumns.RELATIVE_PATH,
-                (format.video ? Environment.DIRECTORY_MOVIES : Environment.DIRECTORY_PICTURES) + "/WAEX");
+                (format.video ? Environment.DIRECTORY_MOVIES : Environment.DIRECTORY_PICTURES) + "/TSWE");
         values.put(MediaStore.MediaColumns.IS_PENDING, 1);
         Uri collection = format.video ? MediaStore.Video.Media.EXTERNAL_CONTENT_URI
                 : MediaStore.Images.Media.EXTERNAL_CONTENT_URI;
@@ -127,7 +127,7 @@ public final class GalleryMediaExporter {
     private static void exportLegacy(Context context, InputStream in, long expected,
                                      String name, Format format) throws IOException {
         File folder = new File(Environment.getExternalStoragePublicDirectory(
-                format.video ? Environment.DIRECTORY_MOVIES : Environment.DIRECTORY_PICTURES), "WAEX");
+                format.video ? Environment.DIRECTORY_MOVIES : Environment.DIRECTORY_PICTURES), "TSWE");
         if (!folder.isDirectory() && !folder.mkdirs()) throw new IOException("Cannot create export directory");
         File temporary = File.createTempFile(".waex-", ".part", folder);
         File destination = new File(folder, name);
