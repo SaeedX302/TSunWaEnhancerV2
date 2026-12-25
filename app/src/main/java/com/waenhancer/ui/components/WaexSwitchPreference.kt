@@ -7,7 +7,6 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.material3.Icon
 import com.waenhancer.ui.designsystem.WaexTheme
@@ -23,19 +22,12 @@ fun StitchSwitch(
     Switch(
         checked = checked,
         onCheckedChange = onCheckedChange,
-        modifier = modifier.graphicsLayer {
-            scaleX = 0.84f
-            scaleY = 0.84f
-        },
+        modifier = modifier,
         enabled = enabled,
         thumbContent = {
             Icon(
                 imageVector = if (checked) Icons.Rounded.Check else Icons.Rounded.Remove,
-                contentDescription = null,
-                modifier = Modifier.graphicsLayer {
-                    scaleX = 0.72f
-                    scaleY = 0.72f
-                }
+                contentDescription = null
             )
         },
         colors = SwitchDefaults.colors(

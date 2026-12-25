@@ -6,7 +6,7 @@ import com.waenhancer.ui.components.WaexSheetHorizontalMargin
 import com.waenhancer.utils.UiText
 import com.waenhancer.utils.InternalLabels
 
-import android.content.Context
+import android.os.SystemClock
 import android.content.Intent
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -69,6 +69,7 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -214,11 +215,16 @@ fun MainDashboardScreen(
         denylistStatus = report
     }
 
-    // Re-check target apps and diagnostics on resume
+    // Re-check target apps and diagnostics on resume, but not on every flicker.
+    // Low-end phones hitch when root and package scans restart each time the app is shown.
     val lifecycleOwner = LocalLifecycleOwner.current
+    var lastResumeRefresh by remember { mutableLongStateOf(0L) }
     DisposableEffect(lifecycleOwner) {
         val observer = LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_RESUME) {
+                val now = SystemClock.elapsedRealtime()
+                if (now - lastResumeRefresh < 20_000L) return@LifecycleEventObserver
+                lastResumeRefresh = now
                 refreshTrigger++
                 diagnosticsRefreshTrigger++
             }
