@@ -108,7 +108,7 @@
     <string name="waex_ui_base_translation_dictionary_42_mb" formatted="false">"Temel çeviri sözlüğü: 42 MB"</string>
     <string name="waex_ui_basic" formatted="false">"Temel"</string>
     <string name="waex_ui_basic_integrity_supported" formatted="false">"Temel bütünlük destekleniyor"</string>
-    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"Burada öne çıkan ilk destekçi olun, GitHub üzerinde WaEnhancerX'ı yıldızlayarak."</string>
+    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"Burada öne çıkan ilk destekçi olun, GitHub üzerinde TSun Enhancer'ı yıldızlayarak."</string>
     <string name="waex_ui_become_a_supporter" formatted="false">"Destekçi olun"</string>
     <string name="waex_ui_behavior_change_color" formatted="false">"Davranış: Renk Değiştir"</string>
     <string name="waex_ui_behavior" formatted="false">"Davranış"</string>
@@ -189,7 +189,7 @@
     <string name="waex_ui_contact_rules" formatted="false">"İletişim Kuralları"</string>
     <string name="waex_ui_contacts_access" formatted="false">"Kişi Erişimi"</string>
     <string name="waex_ui_contacts_with_custom_privacy_rules_wil" formatted="false">"Özel gizlilik kurallarına sahip kişiler burada görünecektir. Kurallar, bir WhatsApp konuşmasının içinden ayarlanabilir."</string>
-    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"WaEnhancerX'a devam et"</string>
+    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"TSun Enhancer'a devam et"</string>
     <string name="waex_ui_convert_received_voice_notes_to_readab" formatted="false">"Alınan sesli notları okunabilir sohbet balonlarına dönüştür."</string>
     <string name="waex_ui_copied_1_s_to_clipboard">"%1$s panoya kopyalandı"</string>
     <string name="waex_ui_copied_status_text_to_clipboard" formatted="false">"Durum metni panoya kopyalandı"</string>
@@ -298,7 +298,7 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_ui_event_message_received" formatted="false">"Etkinlik: Mesaj Alındı"</string>
     <string name="waex_ui_every_eligible_app_open" formatted="false">"Her uygun uygulama açıldığında"</string>
     <string name="waex_ui_everyone_no_block" formatted="false">"Herkes (Engel Yok)"</string>
-    <string name="waex_ui_exit_waenhancerx" formatted="false">"Çıkış WaEnhancerX"</string>
+    <string name="waex_ui_exit_waenhancerx" formatted="false">"Çıkış TSun Enhancer"</string>
     <string name="waex_ui_expand" formatted="false">"Genişlet"</string>
     <string name="waex_ui_expand_1_s">"Genişlet %1$s"</string>
     <string name="waex_ui_expires" formatted="false">"Süresi Doluyor"</string>
@@ -555,7 +555,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_pending" formatted="false">"BEKLEMEDE"</string>
     <string name="waex_ui_per_contact_privacy" formatted="false">"Kişiye Özel Gizlilik"</string>
     <string name="waex_ui_per_contact_privacy_is_currently_disab" formatted="false">"Kişiye Özel Gizlilik şu anda Yapılandırmada devre dışı."</string>
-    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"WaEnhancerX sürüm hizmetini periyodik olarak kontrol et"</string>
+    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"TSun Enhancer sürüm hizmetini periyodik olarak kontrol et"</string>
     <string name="waex_ui_permissive" formatted="false">"Hoşgörülü"</string>
     <string name="waex_ui_photos_media_storage" formatted="false">"Fotoğraflar ve Medya Depolama"</string>
     <string name="waex_ui_pill_design" formatted="false">"Tablet Tasarımı"</string>
@@ -563,7 +563,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_plan" formatted="false">"Plan"</string>
     <string name="waex_ui_play" formatted="false">"Oynat"</string>
     <string name="waex_ui_playback_error_1_s">"Oynatma hatası: %1$s"</string>
-    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"Lütfen WaEnhancer X'in uygulama yüklemesine izin verin"</string>
+    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"Lütfen TSun Enhancer'in uygulama yüklemesine izin verin"</string>
     <string name="waex_ui_please_enter_your_license_key" formatted="false">"Lütfen lisans anahtarınızı girin."</string>
     <string name="waex_ui_please_wait_until_the_status_finishes" formatted="false">"Durumun indirilmesi bitene kadar lütfen bekleyin, sonra tekrar deneyin"</string>
     <string name="waex_ui_popular_reactions" formatted="false">"Popüler Tepkiler"</string>
@@ -644,7 +644,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_rsa_not_applicable" formatted="false">"RSA geçerli değil"</string>
     <string name="waex_ui_rule_scope" formatted="false">"KURAL KAPSAMI"</string>
     <string name="waex_ui_rules_apply_at_all_times" formatted="false">"Kurallar her zaman geçerlidir"</string>
-    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"WaEnhancerX açıldığında uygun bir güncelleme denetimi çalıştır"</string>
+    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"TSun Enhancer açıldığında uygun bir güncelleme denetimi çalıştır"</string>
     <string name="waex_ui_runtime_api_captured" formatted="false">"Çalışma zamanı API yakalandı"</string>
     <string name="waex_ui_saturation" formatted="false">"Doygunluk"</string>
     <string name="waex_ui_save_33_with_full_pro_access_for_365_d" formatted="false">"Tam Pro erişimi ile 365 gün boyunca %33 tasarruf edin"</string>
@@ -694,7 +694,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_spoofer_runtime" formatted="false">"Taklitçi Çalışma Zamanı"</string>
     <string name="waex_ui_stable" formatted="false">"Kararlı"</string>
     <string name="waex_ui_standard_mic" formatted="false">"Standart Mikrofon"</string>
-    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"Yıldız WaEnhancerX verin GitHub üzerinde ve profiliniz bu destekçiler listesine katılabilir. Ücretsizdir, sadece bir an alır ve daha fazla kişinin projeyi keşfetmesine yardımcı olur. Yeni yıldızların görünmesi biraz zaman alabilir."</string>
+    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"Yıldız TSun Enhancer verin GitHub üzerinde ve profiliniz bu destekçiler listesine katılabilir. Ücretsizdir, sadece bir an alır ve daha fazla kişinin projeyi keşfetmesine yardımcı olur. Yeni yıldızların görünmesi biraz zaman alabilir."</string>
     <string name="waex_ui_start_hour" formatted="false">"Başlangıç Saati"</string>
     <string name="waex_ui_status" formatted="false">"Durum"</string>
     <string name="waex_ui_status_download" formatted="false">"Durum İndir"</string>
@@ -727,7 +727,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_test" formatted="false">"Test"</string>
     <string name="waex_ui_text_deleted" formatted="false">"\"Silindi\" Metni"</string>
     <string name="waex_ui_text_size" formatted="false">"Yazı Boyutu"</string>
-    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"Bir Pro abonesi ve bir WaEnhancerX yıldız izleyicisi olduğunuz için teşekkürler!"</string>
+    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"Bir Pro abonesi ve bir TSun Enhancer yıldız izleyicisi olduğunuz için teşekkürler!"</string>
     <string name="waex_ui_the_full_quality_image_could_not_be_de" formatted="false">"Tam kaliteli görüntü çözümlenemedi"</string>
     <string name="waex_ui_theme_custom_styles" formatted="false">"Tema ve Özel Stiller"</string>
     <string name="waex_ui_this_behavior_requires_pro_license" formatted="false">"Bu davranış Pro lisansı gerektirir."</string>
@@ -736,7 +736,7 @@ Desteklenmeyen bir uygulamayı seçmek ve sürüm dalını otomatik olarak kayde
     <string name="waex_ui_this_is_a_local_configuration_audit_no" formatted="false">"Bu yerel bir yapılandırma denetimidir, canlı bir Google Play Bütünlük kararı değildir."</string>
     <string name="waex_ui_this_message_was_sent_via_a_linked_dev" formatted="false">"Bu mesaj, Bağlı Bir Cihaz (Masaüstü/Telefon) aracılığıyla gönderildi"</string>
     <string name="waex_ui_this_will_disconnect_1_s_from_your_lic">"Bu, '%1$s' cihazını lisans anahtarınızdan ayıracak ve bir cihaz yuvasını boşaltacaktır."</string>
-    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"Bu, bu cihazın bağlantısını kesecek, kaydedilmiş lisansı kaldıracak ve TSWE'i Ücretsiz seviyeye döndürecektir."</string>
+    <string name="waex_ui_this_will_unlink_this_device_remove_th" formatted="false">"Bu, bu cihazın bağlantısını kesecek, kaydedilmiş lisansı kaldıracak ve TSWE'yi Ücretsiz seviyeye döndürecektir."</string>
     <string name="waex_ui_today_1_40_pm" formatted="false">"Bugün, 13:40"</string>
     <string name="waex_ui_today_2_15_pm" formatted="false">"Bugün, 14:15"</string>
     <string name="waex_ui_today_9_00_am" formatted="false">"Bugün, 09:00"</string>
@@ -814,11 +814,11 @@ Güncellendi: %1$s"</string>
     <string name="waex_ui_voice_note_ai_rules" formatted="false">"Sesli Not AI Kuralları"</string>
     <string name="waex_ui_voice_transcription" formatted="false">"Ses Transkripsiyonu"</string>
     <string name="waex_ui_wa_enhancer_settings" formatted="false">"WA Geliştirici Ayarları"</string>
-    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"WaEnhancer X kancalarını yüklemeyi tamamlayamadı."</string>
-    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"WaEnhancer X enjeksiyon hatası"</string>
-    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"WaEnhancer X enjeksiyonu başarısız oldu"</string>
+    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"TSun Enhancer kancalarını yüklemeyi tamamlayamadı."</string>
+    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"TSun Enhancer enjeksiyon hatası"</string>
+    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"TSun Enhancer enjeksiyonu başarısız oldu"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"WAENHANCERX AYAR YERLEŞİMİ"</string>
-    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX yalnızca onaylı Xposed çerçevesine sahip rootlu cihazları destekler. Root erişimi sağlanana kadar uygulama devam edemez."</string>
+    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"TSun Enhancer yalnızca onaylı Xposed çerçevesine sahip rootlu cihazları destekler. Root erişimi sağlanana kadar uygulama devam edemez."</string>
     <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s kullanılabilir"</string>
     <string name="waex_ui_waex_compatibility_notice" formatted="false">"TSWE Uyumluluk Bildirimi"</string>
     <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"TSWE özellikleri, uygulama kararsızlığını önlemek için güvenlik amacıyla geçici olarak duraklatıldı."</string>
@@ -986,7 +986,7 @@ Değişiklikleri uygulamak için WhatsApp yeniden başlatılsın mı?"</string>
     <string name="waex_l10n_version_check_unavailable">"Sürüm kontrolü yapılamıyor"</string>
     <string name="waex_l10n_recipient_unconfirmed">"Sohbet alıcısı doğrulanamıyor"</string>
     <string name="waex_l10n_guard_unsupported">"Sizin WhatsApp sürümünüz (%1$s) yapılandırılmış sürüm kurallarıyla eşleşmiyor."</string>
-    <string name="waex_l10n_guard_rules_unavailable">"TSWE, bu WhatsApp işleminden sürüm kurallarını okuyamadı. WhatsApp'nin TSWE paketine ve kaynaklarına erişebildiğini kontrol edin."</string>
+    <string name="waex_l10n_guard_rules_unavailable">"TSWE, bu WhatsApp işleminden sürüm kurallarını okuyamadı. WhatsApp'nin com.tsunstudio.tsunenhancer paketine ve kaynaklarına erişebildiğini kontrol edin."</string>
     <string name="waex_l10n_guard_prefs_unavailable">"TSWE, uyumluluk ayarlarını okuyamadı. Tercih köprüsünü kontrol edin ve WhatsApp'i yeniden başlatın."</string>
     <string name="waex_l10n_guard_version_unknown">"TSWE, yüklü WhatsApp sürümünü belirleyemedi."</string>
     <string name="waex_l10n_guard_paused">"TSWE özellikleri güvenlik nedeniyle duraklatıldı. Bu, işlevsel uyumluluk doğrulaması değildir."</string>

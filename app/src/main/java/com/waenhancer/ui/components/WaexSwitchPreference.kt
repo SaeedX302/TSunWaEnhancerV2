@@ -3,12 +3,13 @@ package com.waenhancer.ui.components
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Remove
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Icon
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.material3.Icon
 import com.waenhancer.ui.designsystem.WaexTheme
 
 @Composable
@@ -27,7 +28,8 @@ fun StitchSwitch(
         thumbContent = {
             Icon(
                 imageVector = if (checked) Icons.Rounded.Check else Icons.Rounded.Remove,
-                contentDescription = null
+                contentDescription = null,
+                modifier = Modifier.size(SwitchDefaults.IconSize)
             )
         },
         colors = SwitchDefaults.colors(

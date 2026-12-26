@@ -500,7 +500,7 @@ def device(args, out, apk, report):
     denial = command("shell-caller-negative", ["shell", "content", "call", "--user", str(args.user),
         "--uri", "content://" + AUTHORITY, "--method", "create_call_recording", "--extra", "name:s:shell-denied-" + token + ".m4a"], allow_failure=True)
     denial_text = denial.stdout + denial.stderr
-    denied = "SecurityException" in denial_text and "WAEX provider caller is outside the configured hook scope" in denial_text
+    denied = "SecurityException" in denial_text and "TSWE provider caller is outside the configured hook scope" in denial_text
     report["shell_caller_negative"] = {"status": "PASS" if denied else "FAIL", "exit_code": denial.returncode,
                                         "expected": "production caller-scope SecurityException"}
     if not denied:

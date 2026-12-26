@@ -196,9 +196,12 @@ object TargetAppManager {
         }
     }
 
+    private var lastAutoProbeAt = 0L
+
     /**
      * Call when the home screen becomes visible: primes from cache so the UI never starts blank,
      * listens for target reports while visible, and reads fresh state with root.
+     * The root probe is skipped when this process already ran one in the last 20 seconds.
      */
     fun attach(context: Context) {
         val appContext = context.applicationContext
@@ -217,8 +220,12 @@ object TargetAppManager {
                 receiverRegistered = true
             }
         }
-        refresh(appContext)
-        syncHooks(appContext)
+        val now = SystemClock.elapsedRealtime()
+        if (now - lastAutoProbeAt >= 20_000L) {
+            lastAutoProbeAt = now
+            refresh(appContext)
+            syncHooks(appContext)
+        }
     }
 
     /** Call when the home screen is no longer visible: stop listening. */

@@ -108,7 +108,7 @@
     <string name="waex_ui_base_translation_dictionary_42_mb" formatted="false">"Kamus terjemahan dasar: 42 MB"</string>
     <string name="waex_ui_basic" formatted="false">"Dasar"</string>
     <string name="waex_ui_basic_integrity_supported" formatted="false">"Integritas dasar didukung"</string>
-    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"Jadilah pendukung pertama yang tampil di sini dengan membintangi WaEnhancerX di GitHub."</string>
+    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"Jadilah pendukung pertama yang tampil di sini dengan membintangi TSun Enhancer di GitHub."</string>
     <string name="waex_ui_become_a_supporter" formatted="false">"Menjadi pendukung"</string>
     <string name="waex_ui_behavior_change_color" formatted="false">"Perilaku: Berubah Warna"</string>
     <string name="waex_ui_behavior" formatted="false">"Perilaku"</string>
@@ -189,7 +189,7 @@
     <string name="waex_ui_contact_rules" formatted="false">"Aturan Kontak"</string>
     <string name="waex_ui_contacts_access" formatted="false">"Akses Kontak"</string>
     <string name="waex_ui_contacts_with_custom_privacy_rules_wil" formatted="false">"Kontak dengan aturan privasi khusus akan muncul di sini. Aturan dapat diatur dari dalam percakapan WhatsApp."</string>
-    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"Lanjutkan ke WaEnhancerX"</string>
+    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"Lanjutkan ke TSun Enhancer"</string>
     <string name="waex_ui_convert_received_voice_notes_to_readab" formatted="false">"Ubah catatan suara yang diterima menjadi gelembung teks obrolan yang dapat dibaca."</string>
     <string name="waex_ui_copied_1_s_to_clipboard">"Menyalin %1$s ke papan klip"</string>
     <string name="waex_ui_copied_status_text_to_clipboard" formatted="false">"Teks status disalin ke papan klip"</string>
@@ -298,7 +298,7 @@ Mulai ulang WhatsApp untuk menerapkan perubahan?"</string>
     <string name="waex_ui_event_message_received" formatted="false">"Acara: Pesan Diterima"</string>
     <string name="waex_ui_every_eligible_app_open" formatted="false">"Setiap aplikasi yang memenuhi syarat terbuka"</string>
     <string name="waex_ui_everyone_no_block" formatted="false">"Semua Orang (Tanpa Blokir)"</string>
-    <string name="waex_ui_exit_waenhancerx" formatted="false">"Keluar dari WaEnhancerX"</string>
+    <string name="waex_ui_exit_waenhancerx" formatted="false">"Keluar dari TSun Enhancer"</string>
     <string name="waex_ui_expand" formatted="false">"Perluas"</string>
     <string name="waex_ui_expand_1_s">"Perluas %1$s"</string>
     <string name="waex_ui_expires" formatted="false">"Kedaluwarsa"</string>
@@ -555,7 +555,7 @@ Ketuk \"Tambahkan Aturan\" untuk memilih aplikasi yang tidak didukung dan secara
     <string name="waex_ui_pending" formatted="false">"TERTUNDA"</string>
     <string name="waex_ui_per_contact_privacy" formatted="false">"Privasi Per-Kontak"</string>
     <string name="waex_ui_per_contact_privacy_is_currently_disab" formatted="false">"Privasi Per-Kontak saat ini dinonaktifkan di Konfigurasi."</string>
-    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"Periksa layanan rilis WaEnhancerX secara berkala"</string>
+    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"Periksa layanan rilis TSun Enhancer secara berkala"</string>
     <string name="waex_ui_permissive" formatted="false">"Permisif"</string>
     <string name="waex_ui_photos_media_storage" formatted="false">"Penyimpanan Foto &amp; Media"</string>
     <string name="waex_ui_pill_design" formatted="false">"Desain Pil"</string>
@@ -563,7 +563,7 @@ Ketuk \"Tambahkan Aturan\" untuk memilih aplikasi yang tidak didukung dan secara
     <string name="waex_ui_plan" formatted="false">"Rencana"</string>
     <string name="waex_ui_play" formatted="false">"Mainkan"</string>
     <string name="waex_ui_playback_error_1_s">"Kesalahan pemutaran: %1$s"</string>
-    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"Izinkan WaEnhancer X memasang aplikasi"</string>
+    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"Izinkan TSun Enhancer memasang aplikasi"</string>
     <string name="waex_ui_please_enter_your_license_key" formatted="false">"Silakan masukkan kunci lisensi Anda."</string>
     <string name="waex_ui_please_wait_until_the_status_finishes" formatted="false">"Silakan tunggu hingga status selesai diunduh, lalu coba lagi"</string>
     <string name="waex_ui_popular_reactions" formatted="false">"Reaksi Populer"</string>
@@ -644,7 +644,7 @@ Ketuk \"Tambahkan Aturan\" untuk memilih aplikasi yang tidak didukung dan secara
     <string name="waex_ui_rsa_not_applicable" formatted="false">"RSA tidak berlaku"</string>
     <string name="waex_ui_rule_scope" formatted="false">"RUANG LINGKUP PERATURAN"</string>
     <string name="waex_ui_rules_apply_at_all_times" formatted="false">"Aturan berlaku setiap saat"</string>
-    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"Jalankan pemeriksaan pembaruan yang memenuhi syarat ketika WaEnhancerX terbuka"</string>
+    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"Jalankan pemeriksaan pembaruan yang memenuhi syarat ketika TSun Enhancer terbuka"</string>
     <string name="waex_ui_runtime_api_captured" formatted="false">"Waktu proses API ditangkap"</string>
     <string name="waex_ui_saturation" formatted="false">"Saturasi"</string>
     <string name="waex_ui_save_33_with_full_pro_access_for_365_d" formatted="false">"Hemat 33% dengan akses Pro penuh selama 365 hari"</string>
@@ -694,7 +694,7 @@ Ketuk \"Tambahkan Aturan\" untuk memilih aplikasi yang tidak didukung dan secara
     <string name="waex_ui_spoofer_runtime" formatted="false">"Waktu Proses Spoofer"</string>
     <string name="waex_ui_stable" formatted="false">"Stabil"</string>
     <string name="waex_ui_standard_mic" formatted="false">"Mikrofon Standar"</string>
-    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"Bintangi WaEnhancerX di GitHub dan profil Anda dapat bergabung dengan daftar pendukung ini. Gratis, hanya membutuhkan waktu sebentar, dan membantu lebih banyak orang menemukan proyek ini. Bintang-bintang baru mungkin memerlukan waktu beberapa saat untuk muncul."</string>
+    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"Bintangi TSun Enhancer di GitHub dan profil Anda dapat bergabung dengan daftar pendukung ini. Gratis, hanya membutuhkan waktu sebentar, dan membantu lebih banyak orang menemukan proyek ini. Bintang-bintang baru mungkin memerlukan waktu beberapa saat untuk muncul."</string>
     <string name="waex_ui_start_hour" formatted="false">"Jam Mulai"</string>
     <string name="waex_ui_status" formatted="false">"Status"</string>
     <string name="waex_ui_status_download" formatted="false">"Pengunduhan Status"</string>
@@ -727,7 +727,7 @@ Ketuk \"Tambahkan Aturan\" untuk memilih aplikasi yang tidak didukung dan secara
     <string name="waex_ui_test" formatted="false">"Tes"</string>
     <string name="waex_ui_text_deleted" formatted="false">"Teks \"Dihapus\""</string>
     <string name="waex_ui_text_size" formatted="false">"Ukuran Teks"</string>
-    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"Terima kasih telah menjadi pelanggan Pro dan pengamat bintang WaEnhancerX!"</string>
+    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"Terima kasih telah menjadi pelanggan Pro dan pengamat bintang TSun Enhancer!"</string>
     <string name="waex_ui_the_full_quality_image_could_not_be_de" formatted="false">"Gambar berkualitas penuh tidak dapat diterjemahkan"</string>
     <string name="waex_ui_theme_custom_styles" formatted="false">"Tema &amp; Gaya Kustom"</string>
     <string name="waex_ui_this_behavior_requires_pro_license" formatted="false">"Perilaku ini memerlukan lisensi Pro."</string>
@@ -814,11 +814,11 @@ Diperbarui: %1$s"</string>
     <string name="waex_ui_voice_note_ai_rules" formatted="false">"Aturan AI Catatan Suara"</string>
     <string name="waex_ui_voice_transcription" formatted="false">"Transkripsi Suara"</string>
     <string name="waex_ui_wa_enhancer_settings" formatted="false">"Pengaturan Penambah WA"</string>
-    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"WaEnhancer X tidak dapat menyelesaikan pemuatan kaitnya."</string>
-    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"Kesalahan injeksi WaEnhancer X"</string>
-    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"Injeksi WaEnhancer X gagal"</string>
+    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"TSun Enhancer tidak dapat menyelesaikan pemuatan kaitnya."</string>
+    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"Kesalahan injeksi TSun Enhancer"</string>
+    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"Injeksi TSun Enhancer gagal"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"PENEMPATAN PENGATURAN WAENHANCERX"</string>
-    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX hanya mendukung perangkat yang di-rooting dengan kerangka kerja Xposed yang disetujui. Aplikasi tidak dapat melanjutkan sampai akses root tersedia."</string>
+    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"TSun Enhancer hanya mendukung perangkat yang di-rooting dengan kerangka kerja Xposed yang disetujui. Aplikasi tidak dapat melanjutkan sampai akses root tersedia."</string>
     <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s tersedia"</string>
     <string name="waex_ui_waex_compatibility_notice" formatted="false">"TSWE Pemberitahuan Kompatibilitas"</string>
     <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"Fitur TSWE dijeda sementara demi keamanan guna mencegah ketidakstabilan aplikasi."</string>
@@ -986,7 +986,7 @@ Mulai ulang WhatsApp untuk menerapkan perubahan?"</string>
     <string name="waex_l10n_version_check_unavailable">"Pemeriksaan versi tidak tersedia"</string>
     <string name="waex_l10n_recipient_unconfirmed">"Tidak dapat memverifikasi penerima obrolan"</string>
     <string name="waex_l10n_guard_unsupported">"Versi WhatsApp Anda (%1$s) tidak cocok dengan aturan versi yang dikonfigurasi."</string>
-    <string name="waex_l10n_guard_rules_unavailable">"TSWE tidak dapat membaca aturan versinya dari proses WhatsApp ini. Periksa apakah WhatsApp dapat mengakses paket TSWE dan sumber dayanya."</string>
+    <string name="waex_l10n_guard_rules_unavailable">"TSWE tidak dapat membaca aturan versinya dari proses WhatsApp ini. Periksa apakah WhatsApp dapat mengakses paket com.tsunstudio.tsunenhancer dan sumber dayanya."</string>
     <string name="waex_l10n_guard_prefs_unavailable">"TSWE tidak dapat membaca pengaturan kompatibilitas. Periksa jembatan preferensi dan mulai ulang WhatsApp."</string>
     <string name="waex_l10n_guard_version_unknown">"TSWE tidak dapat menentukan versi WhatsApp yang diinstal."</string>
     <string name="waex_l10n_guard_paused">"Fitur TSWE dijeda demi keamanan. Ini bukan konfirmasi kompatibilitas fungsional."</string>

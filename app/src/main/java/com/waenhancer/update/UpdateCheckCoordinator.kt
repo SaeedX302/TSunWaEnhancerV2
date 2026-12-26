@@ -123,7 +123,7 @@ object UpdateCheckCoordinator {
         val manager = NotificationManagerCompat.from(context)
         if (Build.VERSION.SDK_INT >= 26) {
             manager.createNotificationChannel(NotificationChannel(
-                CHANNEL_ID, "WaEnhancerX updates", NotificationManager.IMPORTANCE_DEFAULT))
+                CHANNEL_ID, "TSun Enhancer updates", NotificationManager.IMPORTANCE_DEFAULT))
         }
         val intent = Intent(context, MainActivity::class.java)
             .putExtra("release_tag", release.tagName)

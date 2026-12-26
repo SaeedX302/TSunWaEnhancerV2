@@ -108,7 +108,7 @@
     <string name="waex_ui_base_translation_dictionary_42_mb" formatted="false">"قاموس الترجمة الأساسي: 42 ميجابايت"</string>
     <string name="waex_ui_basic" formatted="false">"الأساسية"</string>
     <string name="waex_ui_basic_integrity_supported" formatted="false">"دعم السلامة الأساسية"</string>
-    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"كن أول الداعمين المميزين هنا من خلال بطولة WaEnhancerX على GitHub."</string>
+    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"كن أول الداعمين المميزين هنا من خلال بطولة TSun Enhancer على GitHub."</string>
     <string name="waex_ui_become_a_supporter" formatted="false">"كن مؤيدا"</string>
     <string name="waex_ui_behavior_change_color" formatted="false">"السلوك: تغيير اللون"</string>
     <string name="waex_ui_behavior" formatted="false">"السلوك"</string>
@@ -189,7 +189,7 @@
     <string name="waex_ui_contact_rules" formatted="false">"قواعد الاتصال"</string>
     <string name="waex_ui_contacts_access" formatted="false">"الوصول إلى جهات الاتصال"</string>
     <string name="waex_ui_contacts_with_custom_privacy_rules_wil" formatted="false">"ستظهر هنا جهات الاتصال ذات قواعد الخصوصية المخصصة. يمكن ضبط القواعد من داخل محادثة WhatsApp."</string>
-    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"المتابعة إلى WaEnhancerX"</string>
+    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"المتابعة إلى TSun Enhancer"</string>
     <string name="waex_ui_convert_received_voice_notes_to_readab" formatted="false">"تحويل الملاحظات الصوتية المستلمة إلى فقاعات نصية للدردشة قابلة للقراءة."</string>
     <string name="waex_ui_copied_1_s_to_clipboard">"تم نسخ %1$s إلى الحافظة"</string>
     <string name="waex_ui_copied_status_text_to_clipboard" formatted="false">"تم نسخ نص الحالة إلى الحافظة"</string>
@@ -298,7 +298,7 @@
     <string name="waex_ui_event_message_received" formatted="false">"الحدث: تم استلام الرسالة"</string>
     <string name="waex_ui_every_eligible_app_open" formatted="false">"كل تطبيق مؤهل مفتوح"</string>
     <string name="waex_ui_everyone_no_block" formatted="false">"الجميع (بدون حظر)"</string>
-    <string name="waex_ui_exit_waenhancerx" formatted="false">"خروج WaEnhancerX"</string>
+    <string name="waex_ui_exit_waenhancerx" formatted="false">"خروج TSun Enhancer"</string>
     <string name="waex_ui_expand" formatted="false">"توسيع"</string>
     <string name="waex_ui_expand_1_s">"قم بتوسيع %1$s"</string>
     <string name="waex_ui_expires" formatted="false">"تنتهي"</string>
@@ -555,7 +555,7 @@
     <string name="waex_ui_pending" formatted="false">"معلق"</string>
     <string name="waex_ui_per_contact_privacy" formatted="false">"الخصوصية لكل جهة اتصال"</string>
     <string name="waex_ui_per_contact_privacy_is_currently_disab" formatted="false">"الخصوصية لكل جهة اتصال معطلة حاليًا في التكوين."</string>
-    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"تحقق دوريًا من خدمة إصدار WaEnhancerX"</string>
+    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"تحقق دوريًا من خدمة إصدار TSun Enhancer"</string>
     <string name="waex_ui_permissive" formatted="false">"متساهل"</string>
     <string name="waex_ui_photos_media_storage" formatted="false">"تخزين الصور والوسائط"</string>
     <string name="waex_ui_pill_design" formatted="false">"تصميم حبوب منع الحمل"</string>
@@ -563,7 +563,7 @@
     <string name="waex_ui_plan" formatted="false">"خطة"</string>
     <string name="waex_ui_play" formatted="false">"العب"</string>
     <string name="waex_ui_playback_error_1_s">"خطأ في التشغيل: %1$s"</string>
-    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"يرجى السماح لـ WaEnhancer X بتثبيت التطبيقات"</string>
+    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"يرجى السماح لـ TSun Enhancer بتثبيت التطبيقات"</string>
     <string name="waex_ui_please_enter_your_license_key" formatted="false">"الرجاء إدخال مفتاح الترخيص الخاص بك."</string>
     <string name="waex_ui_please_wait_until_the_status_finishes" formatted="false">"يرجى الانتظار حتى انتهاء تنزيل الحالة، ثم حاول مرة أخرى"</string>
     <string name="waex_ui_popular_reactions" formatted="false">"ردود الفعل الشعبية"</string>
@@ -644,7 +644,7 @@
     <string name="waex_ui_rsa_not_applicable" formatted="false">"RSA لا ينطبق"</string>
     <string name="waex_ui_rule_scope" formatted="false">"نطاق القاعدة"</string>
     <string name="waex_ui_rules_apply_at_all_times" formatted="false">"تنطبق القواعد في جميع الأوقات"</string>
-    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"قم بإجراء فحص تحديث مؤهل عند فتح WaEnhancerX"</string>
+    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"قم بإجراء فحص تحديث مؤهل عند فتح TSun Enhancer"</string>
     <string name="waex_ui_runtime_api_captured" formatted="false">"تم التقاط وقت التشغيل API"</string>
     <string name="waex_ui_saturation" formatted="false">"التشبع"</string>
     <string name="waex_ui_save_33_with_full_pro_access_for_365_d" formatted="false">"وفر 33% wمع إمكانية الوصول الاحترافي الكامل لمدة 365 يومًا"</string>
@@ -694,7 +694,7 @@
     <string name="waex_ui_spoofer_runtime" formatted="false">"وقت تشغيل Spoofer"</string>
     <string name="waex_ui_stable" formatted="false">"مستقر"</string>
     <string name="waex_ui_standard_mic" formatted="false">"ميكروفون قياسي"</string>
-    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"قم بتمييز WaEnhancerX على GitHub ويمكن لملفك الشخصي الانضمام إلى قائمة الداعمين هذه. إنه مجاني، ولا يستغرق سوى لحظة واحدة، ويساعد المزيد من الأشخاص على اكتشاف المشروع. قد يستغرق ظهور النجوم الجديدة بعض الوقت."</string>
+    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"قم بتمييز TSun Enhancer على GitHub ويمكن لملفك الشخصي الانضمام إلى قائمة الداعمين هذه. إنه مجاني، ولا يستغرق سوى لحظة واحدة، ويساعد المزيد من الأشخاص على اكتشاف المشروع. قد يستغرق ظهور النجوم الجديدة بعض الوقت."</string>
     <string name="waex_ui_start_hour" formatted="false">"ساعة البداية"</string>
     <string name="waex_ui_status" formatted="false">"الحالة"</string>
     <string name="waex_ui_status_download" formatted="false">"تنزيل الحالة"</string>
@@ -727,7 +727,7 @@
     <string name="waex_ui_test" formatted="false">"اختبار"</string>
     <string name="waex_ui_text_deleted" formatted="false">"النص \"محذوف\""</string>
     <string name="waex_ui_text_size" formatted="false">"حجم النص"</string>
-    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"شكرًا لكونك مشتركًا محترفًا ومراقب نجوم WaEnhancerX!"</string>
+    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"شكرًا لكونك مشتركًا محترفًا ومراقب نجوم TSun Enhancer!"</string>
     <string name="waex_ui_the_full_quality_image_could_not_be_de" formatted="false">"لا يمكن فك تشفير الصورة ذات الجودة الكاملة"</string>
     <string name="waex_ui_theme_custom_styles" formatted="false">"الموضوع والأنماط المخصصة"</string>
     <string name="waex_ui_this_behavior_requires_pro_license" formatted="false">"يتطلب هذا السلوك ترخيص Pro."</string>
@@ -814,11 +814,11 @@
     <string name="waex_ui_voice_note_ai_rules" formatted="false">"قواعد الذكاء الاصطناعي للملاحظة الصوتية"</string>
     <string name="waex_ui_voice_transcription" formatted="false">"النسخ الصوتي"</string>
     <string name="waex_ui_wa_enhancer_settings" formatted="false">"إعدادات محسن WA"</string>
-    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"لم يتمكن WaEnhancer X من إنهاء تحميل خطافاته."</string>
-    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"خطأ في حقن WaEnhancer X"</string>
-    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"فشل حقن WaEnhancer X"</string>
+    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"لم يتمكن TSun Enhancer من إنهاء تحميل خطافاته."</string>
+    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"خطأ في حقن TSun Enhancer"</string>
+    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"فشل حقن TSun Enhancer"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"موضع إعدادات WAENHANCERX"</string>
-    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX يدعم الأجهزة ذات الجذر باستخدام إطار عمل Xposed المعتمد فقط. لا يمكن للتطبيق الاستمرار حتى يتوفر الوصول إلى الجذر."</string>
+    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"TSun Enhancer يدعم الأجهزة ذات الجذر باستخدام إطار عمل Xposed المعتمد فقط. لا يمكن للتطبيق الاستمرار حتى يتوفر الوصول إلى الجذر."</string>
     <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s متاح"</string>
     <string name="waex_ui_waex_compatibility_notice" formatted="false">"TSWE إشعار التوافق"</string>
     <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"تم إيقاف ميزات TSWE مؤقتًا لأسباب تتعلق بالأمان ولمنع عدم استقرار التطبيق."</string>
@@ -986,7 +986,7 @@
     <string name="waex_l10n_version_check_unavailable">"التحقق من الإصدار غير متاح"</string>
     <string name="waex_l10n_recipient_unconfirmed">"لا يمكن التحقق من مستلم الدردشة"</string>
     <string name="waex_l10n_guard_unsupported">"إصدار WhatsApp الخاص بك (%1$s) لا يتطابق مع قواعد الإصدار التي تم تكوينها."</string>
-    <string name="waex_l10n_guard_rules_unavailable">"تعذر على TSWE قراءة قواعد الإصدار الخاصة به من عملية WhatsApp هذه. تأكد من أن WhatsApp يمكنه الوصول إلى حزمة TSWE ومواردها."</string>
+    <string name="waex_l10n_guard_rules_unavailable">"تعذر على TSWE قراءة قواعد الإصدار الخاصة به من عملية WhatsApp هذه. تأكد من أن WhatsApp يمكنه الوصول إلى حزمة com.tsunstudio.tsunenhancer ومواردها."</string>
     <string name="waex_l10n_guard_prefs_unavailable">"TSWE لم يتمكن من قراءة إعدادات التوافق. تحقق من جسر التفضيل وأعد تشغيل WhatsApp."</string>
     <string name="waex_l10n_guard_version_unknown">"تعذر على TSWE تحديد إصدار WhatsApp المثبت."</string>
     <string name="waex_l10n_guard_paused">"تم إيقاف ميزات TSWE مؤقتًا لأسباب تتعلق بالسلامة. هذا ليس تأكيدًا للتوافق الوظيفي."</string>

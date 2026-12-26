@@ -174,7 +174,7 @@
     <string name="feat_restartbutton_title">Enable Restart Button</string>
     <string name="feat_restartbutton_desc">Add button in Home Screen to Restart App</string>
     <string name="feat_open_wae_title">Enable TSun Button</string>
-    <string name="feat_open_wae_desc">Add button in Home Screen or WhatsApp Settings to open Wa Enhancer</string>
+    <string name="feat_open_wae_desc">Add button in Home Screen or WhatsApp Settings to open TSun Enhancer</string>
     <string name="feat_message_bomber_title">Message Bomber</string>
     <string name="feat_message_bomber_desc">Send a short, delayed sequence of messages from inside a WhatsApp chat</string>
     <string name="feat_anti_edit_messages_title">Show Edited Message History</string>

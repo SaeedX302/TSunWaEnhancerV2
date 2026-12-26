@@ -155,7 +155,7 @@
     <string name="feat_restartbutton_title">Включить кнопку перезагрузки</string>
     <string name="feat_restartbutton_desc">Добавьте кнопку на главный экран для перезапуска приложения.</string>
     <string name="feat_open_wae_title">Кнопка включения TSWE</string>
-    <string name="feat_open_wae_desc">Добавьте кнопку на главный экран или в настройки WhatsApp, чтобы открыть Wa Enhancer.</string>
+    <string name="feat_open_wae_desc">Добавьте кнопку на главный экран или в настройки WhatsApp, чтобы открыть TSun Enhancer.</string>
     <string name="feat_message_bomber_title">Бомбардировщик сообщений</string>
     <string name="feat_message_bomber_desc">Отправьте короткую последовательность сообщений с задержкой из чата WhatsApp.</string>
     <string name="feat_anti_edit_messages_title">Показывать историю изменений</string>
@@ -390,7 +390,7 @@
     <string name="waex_ui_unselected_icon_color">Цвет невыбранного значка</string>
     <string name="waex_ui_using_app_default_color">Используется цвет по умолчанию приложения</string>
 
-    <!-- WaEnhancerX 2.0.6 strings -->
+    <!-- TSun Enhancer 2.0.6 strings -->
     <string name="config_mode_desc">Настройка параметров глобально или отдельно для каждого целевого приложения</string>
     <string name="config_mode_per_target_app">Для каждого приложения</string>
     <string name="config_mode_per_target_app_desc">Настраивайте функции и параметры независимо для каждого целевого приложения.</string>

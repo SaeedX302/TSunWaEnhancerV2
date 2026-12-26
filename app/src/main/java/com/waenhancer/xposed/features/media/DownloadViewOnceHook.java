@@ -499,7 +499,7 @@ public class DownloadViewOnceHook extends BaseFeature {
     }
 
     /**
-     * Saves the media File into the device Gallery (Pictures/WAEX or Movies/WAEX).
+     * Saves the media File into the device Gallery (Pictures/TSWE or Movies/TSWE).
      */
     private void saveMediaFile(Context ctx, File srcFile) {
         try {

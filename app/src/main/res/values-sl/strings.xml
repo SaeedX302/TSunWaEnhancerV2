@@ -156,7 +156,7 @@
     <string name="feat_restartbutton_title">Omogoči gumb za ponovni zagon</string>
     <string name="feat_restartbutton_desc">Dodajanje gumba na v začetnem pogledu za ponovni zagon aplikacije</string>
     <string name="feat_open_wae_title">Omogoči gumb TSWE</string>
-    <string name="feat_open_wae_desc">Dodajanje gumba v začetnem pogledu ali v nastavitvah WhatsAppa za odpiranje Wa Enhancer-ja X</string>
+    <string name="feat_open_wae_desc">Dodajanje gumba v začetnem pogledu ali v nastavitvah WhatsAppa za odpiranje TSun Enhancer</string>
     <string name="feat_message_bomber_title">Bombardiranje s sporočili</string>
     <string name="feat_message_bomber_desc">Pošiljanje kratkega, časovno zamaknjenega zaporedja sporočil znotraj klepeta v WhatsAppu</string>
     <string name="feat_anti_edit_messages_title">Prikaži zgodovino urejenih sporočil</string>
@@ -335,7 +335,7 @@
     <string name="diag_hma_sheet_desc">Pregled pravil izolacije Hide My Applist, ki vplivajo na ciljne pakete in vidnost modulov.</string>
     <string name="diag_btn_fix">Popravek</string>
     <string name="diag_hma_fix_title">Popravek izolacije aplikacij</string>
-    <string name="diag_hma_fix_message">S tem se bo posodobila konfiguracija Hide My Applist, da se odstranijo pravila blokiranja modulov in prednastavitve iz %1$s, kar bo omogočilo pravilno delovanje WaEnhancerX-ja.</string>
+    <string name="diag_hma_fix_message">S tem se bo posodobila konfiguracija Hide My Applist, da se odstranijo pravila blokiranja modulov in prednastavitve iz %1$s, kar bo omogočilo pravilno delovanje TSun Enhancer-ja.</string>
     <string name="diag_hma_fix_success">Pravila izolacije aplikacij so bila uspešno posodobljena</string>
     <string name="diag_hma_fix_failed">Posodobitev konfiguracije HMA ni uspela</string>
     <string name="diag_label_android">Android</string>
@@ -391,7 +391,7 @@
     <string name="waex_ui_unselected_icon_color">Barva neizbranih ikon</string>
     <string name="waex_ui_using_app_default_color">Uporablja privzeto barvo aplikacije</string>
 
-    <!-- WaEnhancerX 2.0.6 strings -->
+    <!-- TSun Enhancer 2.0.6 strings -->
     <string name="config_mode_desc">Konfigurirajte nastavitve globalno ali ločeno za vsako ciljno aplikacijo</string>
     <string name="config_mode_per_target_app">Za vsako ciljno aplikacijo</string>
     <string name="config_mode_per_target_app_desc">Prilagodite funkcije in nastavitve neodvisno za vsako ciljno aplikacijo.</string>

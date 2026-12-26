@@ -108,7 +108,7 @@
     <string name="waex_ui_base_translation_dictionary_42_mb" formatted="false">"基础翻译词典：42 MB"</string>
     <string name="waex_ui_basic" formatted="false">"基础"</string>
     <string name="waex_ui_basic_integrity_supported" formatted="false">"支持基本完整性"</string>
-    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"成为第一位支持者，在 GitHub 上为 WaEnhancerX 点星。"</string>
+    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"成为第一位支持者，在 GitHub 上为 TSun Enhancer 点星。"</string>
     <string name="waex_ui_become_a_supporter" formatted="false">"成为支持者"</string>
     <string name="waex_ui_behavior_change_color" formatted="false">"行为：更改颜色"</string>
     <string name="waex_ui_behavior" formatted="false">"行为"</string>
@@ -189,7 +189,7 @@
     <string name="waex_ui_contact_rules" formatted="false">"联系规则"</string>
     <string name="waex_ui_contacts_access" formatted="false">"联系人访问"</string>
     <string name="waex_ui_contacts_with_custom_privacy_rules_wil" formatted="false">"自定义隐私规则的联系人将显示在此处。规则可以从 WhatsApp 会话内设置。"</string>
-    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"继续前往 WaEnhancerX"</string>
+    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"继续前往 TSun Enhancer"</string>
     <string name="waex_ui_convert_received_voice_notes_to_readab" formatted="false">"将收到的语音备注转换为可读的聊天文本气泡。"</string>
     <string name="waex_ui_copied_1_s_to_clipboard">"已将 %1$s 复制到剪贴板"</string>
     <string name="waex_ui_copied_status_text_to_clipboard" formatted="false">"已将状态文本复制到剪贴板"</string>
@@ -298,7 +298,7 @@
     <string name="waex_ui_event_message_received" formatted="false">"事件: 消息已接收"</string>
     <string name="waex_ui_every_eligible_app_open" formatted="false">"每次符合条件的应用打开"</string>
     <string name="waex_ui_everyone_no_block" formatted="false">"每个人（无阻止）"</string>
-    <string name="waex_ui_exit_waenhancerx" formatted="false">"退出 WaEnhancerX"</string>
+    <string name="waex_ui_exit_waenhancerx" formatted="false">"退出 TSun Enhancer"</string>
     <string name="waex_ui_expand" formatted="false">"展开"</string>
     <string name="waex_ui_expand_1_s">"展开 %1$s"</string>
     <string name="waex_ui_expires" formatted="false">"过期"</string>
@@ -555,7 +555,7 @@
     <string name="waex_ui_pending" formatted="false">"待定"</string>
     <string name="waex_ui_per_contact_privacy" formatted="false">"按联系人隐私"</string>
     <string name="waex_ui_per_contact_privacy_is_currently_disab" formatted="false">"按联系人隐私当前在配置中已禁用。"</string>
-    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"定期检查 WaEnhancerX 发布服务"</string>
+    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"定期检查 TSun Enhancer 发布服务"</string>
     <string name="waex_ui_permissive" formatted="false">"宽松的"</string>
     <string name="waex_ui_photos_media_storage" formatted="false">"照片和媒体存储"</string>
     <string name="waex_ui_pill_design" formatted="false">"药丸设计"</string>
@@ -563,7 +563,7 @@
     <string name="waex_ui_plan" formatted="false">"计划"</string>
     <string name="waex_ui_play" formatted="false">"播放"</string>
     <string name="waex_ui_playback_error_1_s">"播放错误：%1$s"</string>
-    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"请允许 WaEnhancer X 安装应用程序"</string>
+    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"请允许 TSun Enhancer 安装应用程序"</string>
     <string name="waex_ui_please_enter_your_license_key" formatted="false">"请输入您的许可密钥。"</string>
     <string name="waex_ui_please_wait_until_the_status_finishes" formatted="false">"请等待状态下载完成，然后重试"</string>
     <string name="waex_ui_popular_reactions" formatted="false">"热门反应"</string>
@@ -644,7 +644,7 @@
     <string name="waex_ui_rsa_not_applicable" formatted="false">"RSA 不适用"</string>
     <string name="waex_ui_rule_scope" formatted="false">"规则范围"</string>
     <string name="waex_ui_rules_apply_at_all_times" formatted="false">"规则始终适用"</string>
-    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"当WaEnhancerX打开时运行合格的更新检查"</string>
+    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"当TSun Enhancer打开时运行合格的更新检查"</string>
     <string name="waex_ui_runtime_api_captured" formatted="false">"捕获运行时 API"</string>
     <string name="waex_ui_saturation" formatted="false">"饱和度"</string>
     <string name="waex_ui_save_33_with_full_pro_access_for_365_d" formatted="false">"享受365天全Pro访问权限，立省33%"</string>
@@ -694,7 +694,7 @@
     <string name="waex_ui_spoofer_runtime" formatted="false">"模拟器运行时"</string>
     <string name="waex_ui_stable" formatted="false">"稳定"</string>
     <string name="waex_ui_standard_mic" formatted="false">"标准麦克风"</string>
-    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"在 GitHub 上给 WaEnhancerX 点星，您的个人资料可以加入这个支持者列表。它是免费的，只需片刻，并有助于更多人发现该项目。新星标可能需要一些时间才能显示。"</string>
+    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"在 GitHub 上给 TSun Enhancer 点星，您的个人资料可以加入这个支持者列表。它是免费的，只需片刻，并有助于更多人发现该项目。新星标可能需要一些时间才能显示。"</string>
     <string name="waex_ui_start_hour" formatted="false">"开始时间"</string>
     <string name="waex_ui_status" formatted="false">"状态"</string>
     <string name="waex_ui_status_download" formatted="false">"状态下载"</string>
@@ -727,7 +727,7 @@
     <string name="waex_ui_test" formatted="false">"测试"</string>
     <string name="waex_ui_text_deleted" formatted="false">"文本“已删除”"</string>
     <string name="waex_ui_text_size" formatted="false">"文本大小"</string>
-    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"感谢您成为专业订阅用户和 WaEnhancerX 的关注者！"</string>
+    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"感谢您成为专业订阅用户和 TSun Enhancer 的关注者！"</string>
     <string name="waex_ui_the_full_quality_image_could_not_be_de" formatted="false">"无法解码完整质量图像"</string>
     <string name="waex_ui_theme_custom_styles" formatted="false">"主题与自定义样式"</string>
     <string name="waex_ui_this_behavior_requires_pro_license" formatted="false">"此操作需要专业版许可。"</string>
@@ -814,11 +814,11 @@
     <string name="waex_ui_voice_note_ai_rules" formatted="false">"语音笔记 AI 规则"</string>
     <string name="waex_ui_voice_transcription" formatted="false">"语音转录"</string>
     <string name="waex_ui_wa_enhancer_settings" formatted="false">"WA 增强器设置"</string>
-    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"WaEnhancer X 无法完成挂钩加载。"</string>
-    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"WaEnhancer X 注入错误"</string>
-    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"WaEnhancer X 注入失败"</string>
+    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"TSun Enhancer 无法完成挂钩加载。"</string>
+    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"TSun Enhancer 注入错误"</string>
+    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"TSun Enhancer 注入失败"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"WAENHANCERX 设置位置"</string>
-    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX 仅支持具有已批准的 Xposed 框架的已root设备。在获取root权限之前，应用无法继续。"</string>
+    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"TSun Enhancer 仅支持具有已批准的 Xposed 框架的已root设备。在获取root权限之前，应用无法继续。"</string>
     <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s 可用"</string>
     <string name="waex_ui_waex_compatibility_notice" formatted="false">"TSWE 兼容性通知"</string>
     <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"为防止应用不稳定，TSWE 功能已暂时暂停。"</string>
@@ -986,7 +986,7 @@
     <string name="waex_l10n_version_check_unavailable">"版本检查不可用"</string>
     <string name="waex_l10n_recipient_unconfirmed">"无法验证聊天接收者"</string>
     <string name="waex_l10n_guard_unsupported">"您的 WhatsApp 版本 (%1$s) 与配置的版本规则不匹配。"</string>
-    <string name="waex_l10n_guard_rules_unavailable">"TSWE 无法从此 WhatsApp 进程读取其版本规则。请检查 WhatsApp 是否可以访问 TSWE 包及其资源。"</string>
+    <string name="waex_l10n_guard_rules_unavailable">"TSWE 无法从此 WhatsApp 进程读取其版本规则。请检查 WhatsApp 是否可以访问 com.tsunstudio.tsunenhancer及其资源。"</string>
     <string name="waex_l10n_guard_prefs_unavailable">"TSWE 无法读取兼容性设置。请检查首选项桥并重启 WhatsApp。"</string>
     <string name="waex_l10n_guard_version_unknown">"TSWE 无法确定已安装的 WhatsApp 版本。"</string>
     <string name="waex_l10n_guard_paused">"为安全起见，TSWE 功能已暂停。这并不表示功能兼容性已确认。"</string>

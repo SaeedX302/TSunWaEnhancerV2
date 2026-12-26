@@ -155,7 +155,7 @@
     <string name="feat_restartbutton_title">Aktifkan Tombol Mulai Ulang</string>
     <string name="feat_restartbutton_desc">Tombol Tambah di Layar Beranda untuk Memulai Ulang Aplikasi</string>
     <string name="feat_open_wae_title">Aktifkan Tombol TSWE</string>
-    <string name="feat_open_wae_desc">Tombol Tambah di Layar Utama atau Pengaturan WhatsApp untuk membuka Wa Enhancer</string>
+    <string name="feat_open_wae_desc">Tombol Tambah di Layar Utama atau Pengaturan WhatsApp untuk membuka TSun Enhancer</string>
     <string name="feat_message_bomber_title">Pembom Pesan</string>
     <string name="feat_message_bomber_desc">Kirim rangkaian pesan singkat dan tertunda dari dalam obrolan WhatsApp</string>
     <string name="feat_anti_edit_messages_title">Tampilkan riwayat pengeditan</string>
@@ -390,7 +390,7 @@
     <string name="waex_ui_unselected_icon_color">Warna ikon tidak terpilih</string>
     <string name="waex_ui_using_app_default_color">Menggunakan warna default aplikasi</string>
 
-    <!-- WaEnhancerX 2.0.6 strings -->
+    <!-- TSun Enhancer 2.0.6 strings -->
     <string name="config_mode_desc">Konfigurasikan preferensi secara global atau terpisah untuk setiap aplikasi target</string>
     <string name="config_mode_per_target_app">Per Aplikasi Target</string>
     <string name="config_mode_per_target_app_desc">Sesuaikan fitur dan preferensi secara independen untuk setiap aplikasi target.</string>

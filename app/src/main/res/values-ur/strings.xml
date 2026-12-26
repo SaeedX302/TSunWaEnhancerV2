@@ -155,7 +155,7 @@
     <string name="feat_restartbutton_title">ری اسٹارٹ بٹن کو فعال کریں۔</string>
     <string name="feat_restartbutton_desc">ایپ کو دوبارہ شروع کرنے کے لیے ہوم اسکرین میں بٹن شامل کریں۔</string>
     <string name="feat_open_wae_title">TSWE بٹن کو فعال کریں۔</string>
-    <string name="feat_open_wae_desc">Wa Enhancer کھولنے کے لیے ہوم اسکرین یا واٹس ایپ سیٹنگز میں بٹن شامل کریں۔</string>
+    <string name="feat_open_wae_desc">TSun Enhancer کھولنے کے لیے ہوم اسکرین یا واٹس ایپ سیٹنگز میں بٹن شامل کریں۔</string>
     <string name="feat_message_bomber_title">پیغام بمبار</string>
     <string name="feat_message_bomber_desc">واٹس ایپ چیٹ کے اندر سے پیغامات کی ایک مختصر، تاخیر سے ترتیب بھیجیں</string>
     <string name="feat_anti_edit_messages_title">ترمیم کی تاریخ دکھائیں</string>
@@ -390,7 +390,7 @@
     <string name="waex_ui_unselected_icon_color">غیر منتخب آئیکن کا رنگ</string>
     <string name="waex_ui_using_app_default_color">ایپ کا ڈیفالٹ رنگ استعمال ہو رہا ہے</string>
 
-    <!-- WaEnhancerX 2.0.6 strings -->
+    <!-- TSun Enhancer 2.0.6 strings -->
     <string name="config_mode_desc">ترجیحات کو عالمی سطح پر یا ہر ہدف ایپ کے لیے الگ سے ترتیب دیں</string>
     <string name="config_mode_per_target_app">فی ہدف ایپ</string>
     <string name="config_mode_per_target_app_desc">ہر ہدف ایپ کے لیے خصوصیات اور ترجیحات کو الگ الگ حسب ضرورت بنائیں۔</string>

@@ -106,7 +106,7 @@
     <string name="waex_ui_base_translation_dictionary_42_mb" formatted="false">"Diccionario base de traducción: 42 MB"</string>
     <string name="waex_ui_basic" formatted="false">"Básico"</string>
     <string name="waex_ui_basic_integrity_supported" formatted="false">"Compatible con integridad básica"</string>
-    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"Sé la primera persona en aparecer aquí: marca WaEnhancerX con una estrella en GitHub."</string>
+    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"Sé la primera persona en aparecer aquí: marca TSun Enhancer con una estrella en GitHub."</string>
     <string name="waex_ui_become_a_supporter" formatted="false">"Apoyar el proyecto"</string>
     <string name="waex_ui_behavior_change_color" formatted="false">"Acción: cambiar el color"</string>
     <string name="waex_ui_behavior" formatted="false">"Acción"</string>
@@ -187,7 +187,7 @@
     <string name="waex_ui_contact_rules" formatted="false">"Reglas por contacto"</string>
     <string name="waex_ui_contacts_access" formatted="false">"Acceso a los contactos"</string>
     <string name="waex_ui_contacts_with_custom_privacy_rules_wil" formatted="false">"Aquí aparecerán los contactos con reglas de privacidad personalizadas. Puedes configurarlas desde una conversación de WhatsApp."</string>
-    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"Continuar a WaEnhancerX"</string>
+    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"Continuar a TSun Enhancer"</string>
     <string name="waex_ui_convert_received_voice_notes_to_readab" formatted="false">"Convierte las notas de voz recibidas en texto dentro de las conversaciones."</string>
     <string name="waex_ui_copied_1_s_to_clipboard">"Se copió %1$s al portapapeles"</string>
     <string name="waex_ui_copied_status_text_to_clipboard" formatted="false">"Se copió el texto del estado al portapapeles"</string>
@@ -294,7 +294,7 @@
     <string name="waex_ui_event_message_received" formatted="false">"Evento: mensaje recibido"</string>
     <string name="waex_ui_every_eligible_app_open" formatted="false">"Cada vez que se abre una aplicación habilitada"</string>
     <string name="waex_ui_everyone_no_block" formatted="false">"Todos (sin bloqueo)"</string>
-    <string name="waex_ui_exit_waenhancerx" formatted="false">"Salir de WaEnhancerX"</string>
+    <string name="waex_ui_exit_waenhancerx" formatted="false">"Salir de TSun Enhancer"</string>
     <string name="waex_ui_expand" formatted="false">"Expandir"</string>
     <string name="waex_ui_expand_1_s">"Expandir %1$s"</string>
     <string name="waex_ui_expires" formatted="false">"Vencimiento"</string>
@@ -532,7 +532,7 @@
     <string name="waex_ui_pending" formatted="false">"Pendiente"</string>
     <string name="waex_ui_per_contact_privacy" formatted="false">"Privacidad por contacto"</string>
     <string name="waex_ui_per_contact_privacy_is_currently_disab" formatted="false">"La privacidad por contacto está desactivada en Configuración."</string>
-    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"Consulta periódicamente el servicio de actualizaciones de WaEnhancerX"</string>
+    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"Consulta periódicamente el servicio de actualizaciones de TSun Enhancer"</string>
     <string name="waex_ui_permissive" formatted="false">"Permisivo"</string>
     <string name="waex_ui_photos_media_storage" formatted="false">"Fotos y archivos multimedia"</string>
     <string name="waex_ui_pill_design" formatted="false">"Diseño en forma de cápsula"</string>
@@ -540,7 +540,7 @@
     <string name="waex_ui_plan" formatted="false">"Plan"</string>
     <string name="waex_ui_play" formatted="false">"Reproducir"</string>
     <string name="waex_ui_playback_error_1_s">"Error de reproducción: %1$s"</string>
-    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"Permite que Wa Enhancer X instale aplicaciones"</string>
+    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"Permite que TSun Enhancer X instale aplicaciones"</string>
     <string name="waex_ui_please_enter_your_license_key" formatted="false">"Ingresa tu clave de licencia."</string>
     <string name="waex_ui_please_wait_until_the_status_finishes" formatted="false">"Espera a que se termine de descargar el estado y vuelve a intentarlo"</string>
     <string name="waex_ui_popular_reactions" formatted="false">"Reacciones frecuentes"</string>
@@ -619,7 +619,7 @@
     <string name="waex_ui_rsa_attestation_chain" formatted="false">"Cadena de atestación RSA"</string>
     <string name="waex_ui_rule_scope" formatted="false">"VIGENCIA DE LAS REGLAS"</string>
     <string name="waex_ui_rules_apply_at_all_times" formatted="false">"Las reglas se aplican en todo momento"</string>
-    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"Busca actualizaciones al abrir WaEnhancerX, según la frecuencia configurada"</string>
+    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"Busca actualizaciones al abrir TSun Enhancer, según la frecuencia configurada"</string>
     <string name="waex_ui_runtime_api_captured" formatted="false">"API de ejecución detectada"</string>
     <string name="waex_ui_saturation" formatted="false">"Saturación"</string>
     <string name="waex_ui_save_33_with_full_pro_access_for_365_d" formatted="false">"Ahorra un 33 %: acceso Pro completo durante 365 días"</string>
@@ -669,7 +669,7 @@
     <string name="waex_ui_spoofer_runtime" formatted="false">"Estado de ejecución de la simulación"</string>
     <string name="waex_ui_stable" formatted="false">"Estable"</string>
     <string name="waex_ui_standard_mic" formatted="false">"Micrófono estándar"</string>
-    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"Dale una estrella a WaEnhancerX en GitHub para que tu perfil pueda aparecer en la lista. Es gratis, toma un momento y ayuda a que más personas descubran el proyecto. Las nuevas estrellas pueden tardar en aparecer."</string>
+    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"Dale una estrella a TSun Enhancer en GitHub para que tu perfil pueda aparecer en la lista. Es gratis, toma un momento y ayuda a que más personas descubran el proyecto. Las nuevas estrellas pueden tardar en aparecer."</string>
     <string name="waex_ui_start_hour" formatted="false">"Hora de inicio"</string>
     <string name="waex_ui_status" formatted="false">"Estado"</string>
     <string name="waex_ui_status_download" formatted="false">"Descargar estados"</string>
@@ -702,7 +702,7 @@
     <string name="waex_ui_test" formatted="false">"Probar"</string>
     <string name="waex_ui_text_deleted" formatted="false">"Texto «Eliminado»"</string>
     <string name="waex_ui_text_size" formatted="false">"Tamaño del texto"</string>
-    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"¡Gracias por suscribirte a Pro y darle una estrella a WaEnhancerX en GitHub!"</string>
+    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"¡Gracias por suscribirte a Pro y darle una estrella a TSun Enhancer en GitHub!"</string>
     <string name="waex_ui_the_full_quality_image_could_not_be_de" formatted="false">"No se pudo decodificar la imagen en calidad original"</string>
     <string name="waex_ui_theme_custom_styles" formatted="false">"Temas y estilos personalizados"</string>
     <string name="waex_ui_this_behavior_requires_pro_license" formatted="false">"Esta acción requiere una licencia Pro."</string>
@@ -788,11 +788,11 @@
     <string name="waex_ui_voice_note_ai_rules" formatted="false">"Reglas de IA para notas de voz"</string>
     <string name="waex_ui_voice_transcription" formatted="false">"Transcripción de voz"</string>
     <string name="waex_ui_wa_enhancer_settings" formatted="false">"Ajustes de WA Enhancer"</string>
-    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"WaEnhancer X no pudo terminar de cargar sus interceptores.\n\n"</string>
-    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"Error de carga de interceptores de WaEnhancer X"</string>
-    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"No se pudieron cargar los interceptores de WaEnhancer X"</string>
+    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"TSun Enhancer no pudo terminar de cargar sus interceptores.\n\n"</string>
+    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"Error de carga de interceptores de TSun Enhancer"</string>
+    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"No se pudieron cargar los interceptores de TSun Enhancer"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"UBICACIÓN DE LOS AJUSTES DE WAENHANCERX"</string>
-    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX solo es compatible con dispositivos con acceso de superusuario y un entorno Xposed admitido. La aplicación no puede continuar hasta que ese acceso esté disponible."</string>
+    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"TSun Enhancer solo es compatible con dispositivos con acceso de superusuario y un entorno Xposed admitido. La aplicación no puede continuar hasta que ese acceso esté disponible."</string>
     <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s está disponible"</string>
     <string name="waex_ui_waex_compatibility_notice" formatted="false">"Aviso de compatibilidad de TSWE"</string>
     <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"Las funciones de TSWE están en pausa por seguridad para evitar que la aplicación se vuelva inestable.\n\n"</string>
@@ -958,7 +958,7 @@
     <string name="waex_l10n_version_check_unavailable">"Comprobación de versión no disponible"</string>
     <string name="waex_l10n_recipient_unconfirmed">"No se pudo verificar el destinatario del chat"</string>
     <string name="waex_l10n_guard_unsupported">"Tu versión de WhatsApp (%1$s) no cumple las reglas de versión configuradas."</string>
-    <string name="waex_l10n_guard_rules_unavailable">"TSWE no pudo leer sus reglas de versión desde este proceso de WhatsApp. Comprueba que WhatsApp pueda acceder al paquete y a los recursos de TSWE."</string>
+    <string name="waex_l10n_guard_rules_unavailable">"TSWE no pudo leer sus reglas de versión desde este proceso de WhatsApp. Comprueba que WhatsApp pueda acceder al paquete com.tsunstudio.tsunenhancer y a sus recursos."</string>
     <string name="waex_l10n_guard_prefs_unavailable">"TSWE no pudo leer los ajustes de compatibilidad. Revisa la conexión de preferencias y reinicia WhatsApp."</string>
     <string name="waex_l10n_guard_version_unknown">"TSWE no pudo determinar la versión de WhatsApp instalada."</string>
     <string name="waex_l10n_guard_paused">"Las funciones de TSWE están en pausa por seguridad. Esto no confirma que sean compatibles."</string>
@@ -1065,7 +1065,7 @@
     <string name="waex_ui_uses_the_openai_audio_transcriptions_r" formatted="false">"Utiliza el formato de solicitud OpenAI /audio/transcripciones."</string>
     <string name="waex_ui_voice_note_is_too_long_to_transcribe" formatted="false">"La nota de voz es demasiado larga para transcribirla."</string>
     <string name="waex_ui_voice_note_transcript" formatted="false">"Transcripción de notas de voz"</string>
-    <string name="waex_ui_waex_voice_transcripts" formatted="false">"TSWE transcripciones de voz"</string>
+    <string name="waex_ui_waex_voice_transcripts" formatted="false">"Transcripciones de voz de TSWE"</string>
     <string name="waex_ui_whatsapp_needs_microphone_access_to_di" formatted="false">"WhatsApp necesita acceso al micrófono para dictar."</string>
     <string name="waex_ui_balanced_speed_and_accuracy" formatted="false">"Velocidad y precisión equilibradas"</string>
     <string name="waex_ui_cancel" formatted="false">"Cancelar"</string>
@@ -1204,7 +1204,7 @@
 
     <!-- Feature-loading notifications -->
     <string name="waex_ui_feature_loading_channel" formatted="false">"Carga de funciones de TSWE"</string>
-    <string name="waex_ui_feature_loading_title" translatable="false">"WaEnhancer X"</string>
+    <string name="waex_ui_feature_loading_title" translatable="false">"TSun Enhancer"</string>
     <string name="waex_ui_feature_loading_progress">"Preparando las funciones después de una actualización… %1$d/%2$d"</string>
 
     <string name="waex_ui_update_channel" formatted="false">Canal de actualizaciones</string>
