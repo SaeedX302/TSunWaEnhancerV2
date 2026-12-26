@@ -155,7 +155,7 @@
     <string name="feat_restartbutton_title">显示快速重启按钮</string>
     <string name="feat_restartbutton_desc">在 WhatsApp 首页添加快速重启按钮，用于结束并重新启动应用，使设置更改生效</string>
     <string name="feat_open_wae_title">显示 TSWE 入口按钮</string>
-    <string name="feat_open_wae_desc">在 WhatsApp 首页或设置页面添加打开 Wa Enhancer 的按钮</string>
+    <string name="feat_open_wae_desc">在 WhatsApp 首页或设置页面添加打开 TSun Enhancer 的按钮</string>
     <string name="feat_message_bomber_title">连续发送消息</string>
     <string name="feat_message_bomber_desc">在 WhatsApp 聊天中按时间间隔连续发送一小组消息</string>
     <string name="feat_anti_edit_messages_title">显示消息编辑历史</string>
@@ -325,7 +325,7 @@
     <string name="diag_hma_sheet_desc">影响目标软件包和模块可见性的 Hide My Applist 隔离规则概览。</string>
     <string name="diag_btn_fix">修复</string>
     <string name="diag_hma_fix_title">修复应用隔离</string>
-    <string name="diag_hma_fix_message">这将更新 Hide My Applist 配置，从 %1$s 中移除模块阻止规则和预设，确保 WaEnhancerX 正常运行。</string>
+    <string name="diag_hma_fix_message">这将更新 Hide My Applist 配置，从 %1$s 中移除模块阻止规则和预设，确保 TSun Enhancer 正常运行。</string>
     <string name="diag_hma_fix_success">应用隔离规则更新成功</string>
     <string name="diag_hma_fix_failed">更新 HMA 配置失败</string>
     <string name="diag_label_android">Android</string>
@@ -390,7 +390,7 @@
     <string name="waex_ui_unselected_icon_color">未选图标颜色</string>
     <string name="waex_ui_using_app_default_color">使用应用默认颜色</string>
 
-    <!-- WaEnhancerX 2.0.6 strings -->
+    <!-- TSun Enhancer 2.0.6 strings -->
     <string name="config_mode_desc">全局或为每个目标应用单独配置偏好设置</string>
     <string name="config_mode_per_target_app">按目标应用</string>
     <string name="config_mode_per_target_app_desc">独立为每个目标应用自定义功能和偏好设置。</string>

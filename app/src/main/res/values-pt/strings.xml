@@ -155,7 +155,7 @@
     <string name="feat_restartbutton_title">Habilitar botão reiniciar</string>
     <string name="feat_restartbutton_desc">Adicionar botão na tela inicial para reiniciar o aplicativo</string>
     <string name="feat_open_wae_title">Habilitar botão TSWE</string>
-    <string name="feat_open_wae_desc">Adicionar botão na tela inicial ou nas configurações do WhatsApp para abrir o Wa Enhancer</string>
+    <string name="feat_open_wae_desc">Adicionar botão na tela inicial ou nas configurações do WhatsApp para abrir o TSun Enhancer</string>
     <string name="feat_message_bomber_title">Bombardeiro de mensagens</string>
     <string name="feat_message_bomber_desc">Envie uma sequência curta e atrasada de mensagens de dentro de um bate-papo do WhatsApp</string>
     <string name="feat_anti_edit_messages_title">Mostrar histórico de edições</string>
@@ -390,7 +390,7 @@
     <string name="waex_ui_unselected_icon_color">Cor do ícone não selecionado</string>
     <string name="waex_ui_using_app_default_color">Usando a cor padrão do aplicativo</string>
 
-    <!-- WaEnhancerX 2.0.6 strings -->
+    <!-- TSun Enhancer 2.0.6 strings -->
     <string name="config_mode_desc">Configurar preferências globalmente ou separadamente para cada aplicativo de destino</string>
     <string name="config_mode_per_target_app">Por aplicativo de destino</string>
     <string name="config_mode_per_target_app_desc">Personalize recursos e preferências de forma independente para cada aplicativo de destino.</string>

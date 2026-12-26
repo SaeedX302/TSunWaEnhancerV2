@@ -243,6 +243,7 @@ fun AboutScreen() {
     // Contributions details view state
     var showContributionsView by remember { mutableStateOf(false) }
     var contributionsStats by remember { mutableStateOf<RepoStats?>(null) }
+    var statsFailed by remember { mutableStateOf(false) }
     var isLoadingStats by remember { mutableStateOf(false) }
 
     val coroutineScope = rememberCoroutineScope()
@@ -327,6 +328,7 @@ fun AboutScreen() {
     // Function to load repo contribution stats
     fun loadContributionStats(login: String) {
         isLoadingStats = true
+        statsFailed = false
         showContributionsView = true
 
         coroutineScope.launch(Dispatchers.IO) {
@@ -338,6 +340,7 @@ fun AboutScreen() {
                 val stats = parseStats(cachedJson, login)
                 withContext(Dispatchers.Main) {
                     contributionsStats = stats
+                    statsFailed = stats == null
                     isLoadingStats = false
                 }
                 return@launch
@@ -366,14 +369,20 @@ fun AboutScreen() {
                     val stats = parseStats(cachedJson, login)
                     withContext(Dispatchers.Main) {
                         contributionsStats = stats
+                        statsFailed = stats == null
                     }
+                } else {
+                    withContext(Dispatchers.Main) { statsFailed = true }
                 }
             } catch (e: Exception) {
                 if (cachedJson != null) {
                     val stats = parseStats(cachedJson, login)
                     withContext(Dispatchers.Main) {
                         contributionsStats = stats
+                        statsFailed = stats == null
                     }
+                } else {
+                    withContext(Dispatchers.Main) { statsFailed = true }
                 }
             } finally {
                 withContext(Dispatchers.Main) {
@@ -993,6 +1002,22 @@ fun AboutScreen() {
                                 color = colors.primary,
                                 strokeWidth = 3.dp
                             )
+                        }
+                    } else if (statsFailed || contributionsStats == null) {
+                        Column(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Text(
+                                text = stringResource(R.string.waex_ui_could_not_load_contributions),
+                                style = typography.bodyLg,
+                                color = colors.onSurfaceVariant,
+                                textAlign = TextAlign.Center
+                            )
+                            OutlinedButton(onClick = { loadContributionStats(user.login) }) {
+                                Text(stringResource(R.string.waex_ui_retry))
+                            }
                         }
                     } else {
                         val stats = contributionsStats

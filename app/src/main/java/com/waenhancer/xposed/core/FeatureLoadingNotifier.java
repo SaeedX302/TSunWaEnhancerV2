@@ -117,7 +117,7 @@ public final class FeatureLoadingNotifier {
                     "Preparing features after an update… %1$d/%2$d", loaded, total);
             NotificationCompat.Builder builder = new NotificationCompat.Builder(target, CHANNEL_ID)
                     .setSmallIcon(smallIcon(target))
-                    .setContentTitle(UiText.get(R.string.waex_ui_feature_loading_title, "WaEnhancer X"))
+                    .setContentTitle(UiText.get(R.string.waex_ui_feature_loading_title, "TSun Enhancer"))
                     .setContentText(text)
                     .setProgress(total, loaded, false)
                     .setOngoing(true)

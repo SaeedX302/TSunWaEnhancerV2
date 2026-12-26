@@ -415,7 +415,7 @@ fun MainContainerScreen() {
     }
 
     val title = when (currentScreen) {
-        Screen.MainDashboard -> "TSun Enhancer"
+        Screen.MainDashboard -> stringResource(R.string.app_name)
         Screen.SystemHealth -> stringResource(R.string.title_system_health)
         Screen.BootloaderSpoofer -> stringResource(R.string.title_bootloader_spoofer)
         Screen.GlobalPrivacySettings -> stringResource(R.string.nav_controls)
@@ -423,7 +423,7 @@ fun MainContainerScreen() {
         Screen.AutomationTasker -> stringResource(R.string.nav_automation)
         Screen.StylesSettings -> stringResource(R.string.nav_styles)
         Screen.PerContactPrivacyList -> stringResource(R.string.title_per_contact_privacy)
-        else -> "TSun Enhancer"
+        else -> stringResource(R.string.app_name)
     }
 
     // Config Mode & Target App Selection

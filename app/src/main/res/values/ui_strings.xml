@@ -107,7 +107,7 @@
     <string name="waex_ui_base_translation_dictionary_42_mb" formatted="false">"Base translation dictionary: 42 MB"</string>
     <string name="waex_ui_basic" formatted="false">"Basic"</string>
     <string name="waex_ui_basic_integrity_supported" formatted="false">"Basic integrity supported"</string>
-    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"Be the first supporter featured here by starring WaEnhancerX on GitHub."</string>
+    <string name="waex_ui_be_the_first_supporter_featured_here_b" formatted="false">"Be the first supporter featured here by starring TSun Enhancer on GitHub."</string>
     <string name="waex_ui_become_a_supporter" formatted="false">"Become a supporter"</string>
     <string name="waex_ui_behavior_change_color" formatted="false">"Behavior: Change Color"</string>
     <string name="waex_ui_behavior" formatted="false">"Behavior"</string>
@@ -188,7 +188,7 @@
     <string name="waex_ui_contact_rules" formatted="false">"Contact Rules"</string>
     <string name="waex_ui_contacts_access" formatted="false">"Contacts Access"</string>
     <string name="waex_ui_contacts_with_custom_privacy_rules_wil" formatted="false">"Contacts with custom privacy rules will appear here. Rules can be set from inside a WhatsApp conversation."</string>
-    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"Continue to WaEnhancerX"</string>
+    <string name="waex_ui_continue_to_waenhancerx" formatted="false">"Continue to TSun Enhancer"</string>
     <string name="waex_ui_convert_received_voice_notes_to_readab" formatted="false">"Convert received voice notes to readable chat text bubbles."</string>
     <string name="waex_ui_copied_1_s_to_clipboard">"Copied %1$s to clipboard"</string>
     <string name="waex_ui_copied_status_text_to_clipboard" formatted="false">"Copied status text to clipboard"</string>
@@ -295,7 +295,7 @@
     <string name="waex_ui_event_message_received" formatted="false">"Event: Message Received"</string>
     <string name="waex_ui_every_eligible_app_open" formatted="false">"Every eligible app open"</string>
     <string name="waex_ui_everyone_no_block" formatted="false">"Everyone (No Block)"</string>
-    <string name="waex_ui_exit_waenhancerx" formatted="false">"Exit WaEnhancerX"</string>
+    <string name="waex_ui_exit_waenhancerx" formatted="false">"Exit TSun Enhancer"</string>
     <string name="waex_ui_expand" formatted="false">"Expand"</string>
     <string name="waex_ui_expand_1_s">"Expand %1$s"</string>
     <string name="waex_ui_expires" formatted="false">"Expires"</string>
@@ -545,7 +545,7 @@
     <string name="waex_ui_pending" formatted="false">"PENDING"</string>
     <string name="waex_ui_per_contact_privacy" formatted="false">"Per-Contact Privacy"</string>
     <string name="waex_ui_per_contact_privacy_is_currently_disab" formatted="false">"Per-Contact Privacy is currently disabled in Configuration."</string>
-    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"Periodically check the WaEnhancerX release service"</string>
+    <string name="waex_ui_periodically_check_the_waenhancerx_rel" formatted="false">"Periodically check the TSun Enhancer release service"</string>
     <string name="waex_ui_permissive" formatted="false">"Permissive"</string>
     <string name="waex_ui_photos_media_storage" formatted="false">"Photos &amp; Media Storage"</string>
     <string name="waex_ui_pill_design" formatted="false">"Pill Design"</string>
@@ -553,7 +553,7 @@
     <string name="waex_ui_plan" formatted="false">"Plan"</string>
     <string name="waex_ui_play" formatted="false">"Play"</string>
     <string name="waex_ui_playback_error_1_s">"Playback error: %1$s"</string>
-    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"Please allow WaEnhancer X to install apps"</string>
+    <string name="waex_ui_please_allow_waenhancer_x_to_install_a" formatted="false">"Please allow TSun Enhancer to install apps"</string>
     <string name="waex_ui_please_enter_your_license_key" formatted="false">"Please enter your license key."</string>
     <string name="waex_ui_please_wait_until_the_status_finishes" formatted="false">"Please wait until the status finishes downloading, then try again"</string>
     <string name="waex_ui_popular_reactions" formatted="false">"Popular Reactions"</string>
@@ -623,6 +623,7 @@
     <string name="waex_ui_restore_failed_1_s">"Restore failed: %1$s"</string>
     <string name="waex_ui_retain_messages_locally_when_delete_fo" formatted="false">"Retain messages locally when Delete for Me is pressed"</string>
     <string name="waex_ui_retry" formatted="false">"Retry"</string>
+    <string name="waex_ui_could_not_load_contributions" formatted="false">"Couldn't load contribution stats."</string>
     <string name="waex_ui_root_access_is_required" formatted="false">"Root access is required"</string>
     <string name="waex_ui_root_access_is_required_to_enable_sile" formatted="false">"Root access is required to enable silent installation"</string>
     <string name="waex_ui_root_access_is_required_to_enable_vers" formatted="false">"Root access is required to enable version downgrades"</string>
@@ -635,7 +636,7 @@
     <string name="waex_ui_rsa_not_applicable" formatted="false">"RSA not applicable"</string>
     <string name="waex_ui_rule_scope" formatted="false">"RULE SCOPE"</string>
     <string name="waex_ui_rules_apply_at_all_times" formatted="false">"Rules apply at all times"</string>
-    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"Run an eligible update check when WaEnhancerX opens"</string>
+    <string name="waex_ui_run_an_eligible_update_check_when_waen" formatted="false">"Run an eligible update check when TSun Enhancer opens"</string>
     <string name="waex_ui_runtime_api_captured" formatted="false">"Runtime API captured"</string>
     <string name="waex_ui_saturation" formatted="false">"Saturation"</string>
     <string name="waex_ui_save_33_with_full_pro_access_for_365_d" formatted="false">"Save 33% with full Pro access for 365 days"</string>
@@ -685,7 +686,7 @@
     <string name="waex_ui_spoofer_runtime" formatted="false">"Spoofer Runtime"</string>
     <string name="waex_ui_stable" formatted="false">"Stable"</string>
     <string name="waex_ui_standard_mic" formatted="false">"Standard Mic"</string>
-    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"Star WaEnhancerX on GitHub and your profile can join this supporters list. It’s free, takes only a moment, and helps more people discover the project. New stars may take a little while to appear."</string>
+    <string name="waex_ui_star_waenhancerx_on_github_and_your_pr" formatted="false">"Star TSun Enhancer on GitHub and your profile can join this supporters list. It’s free, takes only a moment, and helps more people discover the project. New stars may take a little while to appear."</string>
     <string name="waex_ui_start_hour" formatted="false">"Start Hour"</string>
     <string name="waex_ui_status" formatted="false">"Status"</string>
     <string name="waex_ui_status_download" formatted="false">"Status Download"</string>
@@ -718,7 +719,7 @@
     <string name="waex_ui_test" formatted="false">"Test"</string>
     <string name="waex_ui_text_deleted" formatted="false">"Text \"Deleted\""</string>
     <string name="waex_ui_text_size" formatted="false">"Text Size"</string>
-    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"Thank you for being a Pro subscriber and a WaEnhancerX stargazer!"</string>
+    <string name="waex_ui_thank_you_for_being_a_pro_subscriber_a" formatted="false">"Thank you for being a Pro subscriber and a TSun Enhancer stargazer!"</string>
     <string name="waex_ui_the_full_quality_image_could_not_be_de" formatted="false">"The full-quality image could not be decoded"</string>
     <string name="waex_ui_theme_custom_styles" formatted="false">"Theme &amp; Custom Styles"</string>
     <string name="waex_ui_this_behavior_requires_pro_license" formatted="false">"This behavior requires Pro license."</string>
@@ -854,11 +855,11 @@
     <string name="waex_ui_voice_note_ai_rules" formatted="false">"Voice Note AI Rules"</string>
     <string name="waex_ui_voice_transcription" formatted="false">"Voice Transcription"</string>
     <string name="waex_ui_wa_enhancer_settings" formatted="false">"WA Enhancer Settings"</string>
-    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"WaEnhancer X could not finish loading its hooks.\n\n"</string>
-    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"WaEnhancer X injection error"</string>
-    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"WaEnhancer X injection failed"</string>
+    <string name="waex_ui_waenhancer_x_could_not_finish_loading" formatted="false">"TSun Enhancer could not finish loading its hooks.\n\n"</string>
+    <string name="waex_ui_waenhancer_x_injection_error" formatted="false">"TSun Enhancer injection error"</string>
+    <string name="waex_ui_waenhancer_x_injection_failed" formatted="false">"TSun Enhancer injection failed"</string>
     <string name="waex_ui_waenhancerx_settings_placement" formatted="false">"WAENHANCERX SETTINGS PLACEMENT"</string>
-    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"WaEnhancerX supports rooted devices with an approved Xposed framework only. The app cannot continue until root access is available."</string>
+    <string name="waex_ui_waenhancerx_supports_rooted_devices_wi" formatted="false">"TSun Enhancer supports rooted devices with an approved Xposed framework only. The app cannot continue until root access is available."</string>
     <string name="waex_ui_waex_1_s_is_available">"TSWE %1$s is available"</string>
     <string name="waex_ui_waex_compatibility_notice" formatted="false">"TSWE Compatibility Notice"</string>
     <string name="waex_ui_waex_features_are_temporarily_paused_f" formatted="false">"TSWE features are temporarily paused for safety to prevent app instability.\n\n"</string>
@@ -1029,7 +1030,7 @@
     <string name="waex_l10n_version_check_unavailable">"Version check unavailable"</string>
     <string name="waex_l10n_recipient_unconfirmed">"Cannot verify chat recipient"</string>
     <string name="waex_l10n_guard_unsupported">"Your WhatsApp version (%1$s) does not match the configured version rules."</string>
-    <string name="waex_l10n_guard_rules_unavailable">"TSWE could not read its version rules from this WhatsApp process. Check that WhatsApp can access the TSWE package and its resources."</string>
+    <string name="waex_l10n_guard_rules_unavailable">"TSWE could not read its version rules from this WhatsApp process. Check that WhatsApp can access com.tsunstudio.tsunenhancer and its resources."</string>
     <string name="waex_l10n_guard_prefs_unavailable">"TSWE could not read the compatibility settings. Check the preference bridge and restart WhatsApp."</string>
     <string name="waex_l10n_guard_version_unknown">"TSWE could not determine the installed WhatsApp version."</string>
     <string name="waex_l10n_guard_paused">"TSWE features are paused for safety. This is not confirmation of functional compatibility."</string>
@@ -1163,7 +1164,7 @@
     <string name="waex_ui_native_floating_navigation_bg_color" formatted="false">"Background color"</string>
     <string name="waex_ui_native_floating_navigation_selection_color" formatted="false">"Selection color"</string>
     <string name="waex_ui_feature_loading_channel" formatted="false">"TSWE feature loading"</string>
-    <string name="waex_ui_feature_loading_title" translatable="false">"WaEnhancer X"</string>
+    <string name="waex_ui_feature_loading_title" translatable="false">"TSun Enhancer"</string>
     <string name="waex_ui_feature_loading_progress">"Preparing features after an update… %1$d/%2$d"</string>
     <string name="waex_ui_choose_version" formatted="false">"Choose a version"</string>
     <string name="waex_ui_pick_version_title" formatted="false">"Choose a version"</string>

@@ -155,7 +155,7 @@
     <string name="feat_restartbutton_title">रीस्टार्ट बटन सक्षम करें</string>
     <string name="feat_restartbutton_desc">ऐप को रीस्टार्ट करने के लिए होम स्क्रीन में बटन जोड़ें</string>
     <string name="feat_open_wae_title">TSWE बटन सक्षम करें</string>
-    <string name="feat_open_wae_desc">वा एन्हांसर खोलने के लिए होम स्क्रीन या व्हाट्सएप सेटिंग्स में बटन जोड़ें</string>
+    <string name="feat_open_wae_desc">TSun Enhancer खोलने के लिए होम स्क्रीन या व्हाट्सएप सेटिंग्स में बटन जोड़ें</string>
     <string name="feat_message_bomber_title">संदेश बॉम्बर</string>
     <string name="feat_message_bomber_desc">व्हाट्सएप चैट के अंदर से संदेशों का एक संक्षिप्त, विलंबित क्रम भेजें</string>
     <string name="feat_anti_edit_messages_title">संपादन इतिहास दिखाएँ</string>
@@ -390,7 +390,7 @@
     <string name="waex_ui_unselected_icon_color">अचयनित आइकन रंग</string>
     <string name="waex_ui_using_app_default_color">ऐप का डिफ़ॉल्ट रंग उपयोग कर रहे हैं</string>
 
-    <!-- WaEnhancerX 2.0.6 strings -->
+    <!-- TSun Enhancer 2.0.6 strings -->
     <string name="config_mode_desc">प्राथमिकताओं को वैश्विक रूप से या प्रत्येक लक्षित ऐप के लिए अलग से कॉन्फ़िगर करें</string>
     <string name="config_mode_per_target_app">प्रति लक्षित ऐप</string>
     <string name="config_mode_per_target_app_desc">प्रत्येक लक्षित ऐप के लिए सुविधाओं और प्राथमिकताओं को स्वतंत्र रूप से कस्टमाइज़ करें।</string>

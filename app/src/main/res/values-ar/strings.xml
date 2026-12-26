@@ -155,7 +155,7 @@
     <string name="feat_restartbutton_title">تمكين زر إعادة التشغيل</string>
     <string name="feat_restartbutton_desc">إضافة زر في الشاشة الرئيسية لإعادة تشغيل التطبيق</string>
     <string name="feat_open_wae_title">تمكين زر TSWE</string>
-    <string name="feat_open_wae_desc">إضافة زر في الشاشة الرئيسية أو إعدادات الواتساب لفتح Wa Enhancer</string>
+    <string name="feat_open_wae_desc">إضافة زر في الشاشة الرئيسية أو إعدادات الواتساب لفتح TSun Enhancer</string>
     <string name="feat_message_bomber_title">رسالة منفذها</string>
     <string name="feat_message_bomber_desc">إرسال سلسلة قصيرة ومؤجلة من الرسائل من داخل دردشة الواتس اب</string>
     <string name="feat_anti_edit_messages_title">إظهار سجل التعديلات</string>
@@ -325,7 +325,7 @@
     <string name="diag_hma_sheet_desc">نظرة عامة على قواعد عزل Hide My Applist التي تؤثر على حزم الأهداف وظهور الموديول.</string>
     <string name="diag_btn_fix">إصلاح</string>
     <string name="diag_hma_fix_title">إصلاح عزل التطبيقات</string>
-    <string name="diag_hma_fix_message">سيؤدي هذا إلى تعديل إعدادات Hide My Applist لإزالة قواعد حظر الموديول والإعدادات المسبقة من %1$s، مما يسمح لـ WaEnhancerX بالعمل بشكل صحيح.</string>
+    <string name="diag_hma_fix_message">سيؤدي هذا إلى تعديل إعدادات Hide My Applist لإزالة قواعد حظر الموديول والإعدادات المسبقة من %1$s، مما يسمح لـ TSun Enhancer بالعمل بشكل صحيح.</string>
     <string name="diag_hma_fix_success">تم تحديث قواعد عزل التطبيقات بنجاح</string>
     <string name="diag_hma_fix_failed">فشل تحديث إعدادات HMA</string>
     <string name="diag_label_android">أندرويد</string>
@@ -390,7 +390,7 @@
     <string name="waex_ui_unselected_icon_color">لون الأيقونة غير المحددة</string>
     <string name="waex_ui_using_app_default_color">استخدام اللون الافتراضي للتطبيق</string>
 
-    <!-- WaEnhancerX 2.0.6 strings -->
+    <!-- TSun Enhancer 2.0.6 strings -->
     <string name="config_mode_desc">تكوين التفضيلات بشكل عام أو منفصل لكل تطبيق مستهدف</string>
     <string name="config_mode_per_target_app">لكل تطبيق مستهدف</string>
     <string name="config_mode_per_target_app_desc">تخصيص الميزات والتفضيلات بشكل مستقل لكل تطبيق مستهدف.</string>

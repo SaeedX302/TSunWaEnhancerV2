@@ -155,7 +155,7 @@
     <string name="feat_restartbutton_title">Schaltfläche „Neustart“ aktivieren</string>
     <string name="feat_restartbutton_desc">Schaltfläche im Startbildschirm hinzufügen, um die App neu zu starten</string>
     <string name="feat_open_wae_title">TSWE-Taste aktivieren</string>
-    <string name="feat_open_wae_desc">Schaltfläche „Hinzufügen“ im Startbildschirm oder in den WhatsApp-Einstellungen, um Wa Enhancer zu öffnen</string>
+    <string name="feat_open_wae_desc">Schaltfläche „Hinzufügen“ im Startbildschirm oder in den WhatsApp-Einstellungen, um TSun Enhancer zu öffnen</string>
     <string name="feat_message_bomber_title">Nachrichtenbomber</string>
     <string name="feat_message_bomber_desc">Senden Sie eine kurze, verzögerte Nachrichtenfolge aus einem WhatsApp-Chat heraus</string>
     <string name="feat_anti_edit_messages_title">Bearbeitungsverlauf anzeigen</string>
@@ -390,7 +390,7 @@
     <string name="waex_ui_unselected_icon_color">Farbe des nicht ausgewählten Symbols</string>
     <string name="waex_ui_using_app_default_color">App-Standardfarbe verwenden</string>
 
-    <!-- WaEnhancerX 2.0.6 strings -->
+    <!-- TSun Enhancer 2.0.6 strings -->
     <string name="config_mode_desc">Einstellungen global oder separat für jede Ziel-App konfigurieren</string>
     <string name="config_mode_per_target_app">Pro Ziel-App</string>
     <string name="config_mode_per_target_app_desc">Funktionen und Einstellungen für jede Ziel-App unabhängig anpassen.</string>
